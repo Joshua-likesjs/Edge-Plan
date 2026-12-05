@@ -6,7 +6,7 @@
  *   npx tsx scripts/seed-exams.ts                     # processa todos os JSONs
  *   npx tsx scripts/seed-exams.ts data/exams/foo.json # processa um arquivo
  *
- * Variáveis de ambiente:
+ * Variáveis de ambiente (carregadas automaticamente de .env.local):
  *   NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY
  *   (fallback: SUPABASE_URL / SUPABASE_ANON_KEY)
  *
@@ -30,6 +30,10 @@ import type {
   SeedExam,
   QuestionInsert,
 } from '../src/types/database';
+import { loadEnvLocal } from './load-env-local';
+
+// Garante que .env.local esteja em process.env mesmo sem export manual.
+loadEnvLocal();
 
 /* ------------------------------------------------------------------ */
 /* Ambiente e cliente                                                  */

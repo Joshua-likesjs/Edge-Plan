@@ -1,7 +1,14 @@
 skills/
 node_modules/
+
+# ambiente — nunca versionar
 .env
+.env*
+**/.env
+**/.env.local
+
+# build
 .next/
-edge-plan/.next/
-edge-plan/node_modules/
+**/.next/
 *.tsbuildinfo
+next-env.d.ts
