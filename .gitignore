@@ -1,0 +1,7 @@
+skills/
+node_modules/
+.env
+.next/
+edge-plan/.next/
+edge-plan/node_modules/
+*.tsbuildinfo

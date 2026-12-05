@@ -1,0 +1,56 @@
+{
+  "slug": "inteli-2027-sample",
+  "title": "Processo Seletivo Inteli 2027 — Amostra de Validação (Bloco 1)",
+  "exam_type": "simulado",
+  "duration_minutes": 30,
+  "questions": [
+    {
+      "external_code": "INTELI-2027-B1-Q01",
+      "chapter_code": "RAC-V1-C02",
+      "subtopic_name": "Princípio Fundamental da Contagem",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": ["contagem", "análise combinatória", "raciocínio quantitativo"],
+      "statement_md": "Uma comissão de 3 pessoas será formada a partir de um grupo de 7 engenheiros e 5 designers. O número de **comissões distintas** em que participam exatamente 2 engenheiros e 1 designer é:\n\n*Dica: use a fórmula $\\binom{n}{k} = \\dfrac{n!}{k!\\,(n-k)!}$.*",
+      "options": [
+        { "key": "A", "text_md": "$\\binom{7}{2} \\cdot \\binom{5}{1} = 105$" },
+        { "key": "B", "text_md": "$\\binom{12}{3} = 220$" },
+        { "key": "C", "text_md": "$\\binom{7}{2} + \\binom{5}{1} = 26$" },
+        { "key": "D", "text_md": "$7 \\cdot 5 \\cdot 6 = 210$" },
+        { "key": "E", "text_md": "$\\binom{12}{2} \\cdot \\binom{5}{1} = 330$" }
+      ],
+      "correct_option": "A",
+      "distractor_traps": [
+        { "option_key": "B", "trap": "Ignora a restrição de composição (2 engenheiros + 1 designer) e combina todos os 12 como se fossem iguais." },
+        { "option_key": "C", "trap": "Confunde o princípio multiplicativo com o aditivo: soma em vez de multiplicar as escolhas independentes." },
+        { "option_key": "D", "trap": "Conta arranjos ordenados (7 escolhas para o 1º engenheiro, etc.) esquecendo que a ordem dentro da comissão não importa." },
+        { "option_key": "E", "trap": "Usa 12 no primeiro fatorial (engenheiros + designers juntos) em vez de apenas os 7 engenheiros." }
+      ],
+      "solution_md": "Escolhas **independentes** ⇒ princípio multiplicativo:\n\n$$\\binom{7}{2} \\cdot \\binom{5}{1} = \\frac{7!}{2!\\,5!} \\cdot \\frac{5!}{1!\\,4!} = 21 \\cdot 5 = 105$$\n\n**Por que a ordem não importa:** a comissão $\\{A, B, C\\}$ é a mesma que $\\{B, A, C\\}$ — usamos combinação ($C_n^k$), não arranjo. A pegadinha clássica (alternativa D) surge quando o candidato conta $7 \\times 6$ para os engenheiros esquecendo de dividir por $2!$."
+    },
+    {
+      "external_code": "INTELI-2027-B1-Q02",
+      "chapter_code": "RAC-V1-C04",
+      "subtopic_name": "Probabilidade Condicional e Teorema de Bayes",
+      "block_number": 1,
+      "difficulty_tag": "dificil",
+      "tags": ["probabilidade", "bayes", "raciocínio quantitativo"],
+      "statement_md": "Um teste de aptidão detecta o perfil **Inventor** em 95% dos casos em que o candidato realmente tem o perfil (sensibilidade) e apresenta 8% de falso-positivo. Sabendo que 4% da população de candidatos tem o perfil **Inventor**, a probabilidade de um candidato com teste **positivo** realmente ter o perfil é **aproximadamente**:",
+      "options": [
+        { "key": "A", "text_md": "Aproximadamente $33\\%$" },
+        { "key": "B", "text_md": "Aproximadamente $95\\%$" },
+        { "key": "C", "text_md": "Aproximadamente $87\\%$" },
+        { "key": "D", "text_md": "Aproximadamente $4\\%$" },
+        { "key": "E", "text_md": "Aproximadamente $50\\%$" }
+      ],
+      "correct_option": "A",
+      "distractor_traps": [
+        { "option_key": "B", "trap": "Confunde $P(\\text{positivo} \\mid \\text{Inventor}) = 0{,}95$ com $P(\\text{Inventor} \\mid \\text{positivo})$ — a inversão da condicional é o erro clássico do Teorema de Bayes." },
+        { "option_key": "C", "trap": "Calcula $1 - P(\\text{falso-positivo}) = 0{,}92$ e aproxima para baixo, ignorando por completo a prevalência de 4%." },
+        { "option_key": "D", "trap": "Reporta a prevalência $P(\\text{Inventor}) = 0{,}04$ como se o resultado do teste não alterasse a probabilidade (ignora a evidência)." },
+        { "option_key": "E", "trap": "Chuta o valor 'neutro' por achar o problema simétrico — comum quando o candidato não monta a tabela de Bayes." }
+      ],
+      "solution_md": "Montando a tabela de Bayes para 10.000 candidatos:\n\n- Inventores (4% = 400): teste positivo em $95\\% \\Rightarrow 380$ ✓\n- Não inventores (96% = 9.600): falso-positivo em $8\\% \\Rightarrow 768$ ✗\n\n$$P(\\text{Inventor} \\mid +) = \\frac{380}{380 + 768} = \\frac{380}{1148} \\approx 0{,}331 \\approx 33\\%$$\n\n**Insight:** mesmo com teste '95% preciso', a baixa prevalência (4%) faz o falso-positivo dominar. Este é exatamente o tipo de questão em que a **leitura apressada leva à alternativa B** — o candidato vê '95%' no enunciado e o reproduz na resposta."
+    }
+  ]
+}

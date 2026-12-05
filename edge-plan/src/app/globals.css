@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Edge Plan — tema claro minimalista (inspirado Adalove) */
+:root {
+  --background: #ffffff;
+  --surface: #f8fafc;
+  --foreground: #0f172a;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #eab308;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* KaTeX: herda o tamanho do texto e permite quebra em telas estreitas */
+.katex {
+  font-size: 1.05em;
+}
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
