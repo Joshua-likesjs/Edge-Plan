@@ -1,0 +1,292 @@
+{
+  "CAP 1": {
+    "studyPages": [
+      "/chapters/cap-01/study-01.webp",
+      "/chapters/cap-01/study-02.webp",
+      "/chapters/cap-01/study-03.webp",
+      "/chapters/cap-01/study-04.webp",
+      "/chapters/cap-01/study-05.webp",
+      "/chapters/cap-01/study-06.webp",
+      "/chapters/cap-01/study-07.webp",
+      "/chapters/cap-01/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-01/answer-01.webp",
+      "/chapters/cap-01/answer-02.webp",
+      "/chapters/cap-01/answer-03.webp"
+    ]
+  },
+  "CAP 2": {
+    "studyPages": [
+      "/chapters/cap-02/study-01.webp",
+      "/chapters/cap-02/study-02.webp",
+      "/chapters/cap-02/study-03.webp",
+      "/chapters/cap-02/study-04.webp",
+      "/chapters/cap-02/study-05.webp",
+      "/chapters/cap-02/study-06.webp",
+      "/chapters/cap-02/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-02/answer-01.webp",
+      "/chapters/cap-02/answer-02.webp",
+      "/chapters/cap-02/answer-03.webp"
+    ]
+  },
+  "CAP 3": {
+    "studyPages": [
+      "/chapters/cap-03/study-01.webp",
+      "/chapters/cap-03/study-02.webp",
+      "/chapters/cap-03/study-03.webp",
+      "/chapters/cap-03/study-04.webp",
+      "/chapters/cap-03/study-05.webp",
+      "/chapters/cap-03/study-06.webp",
+      "/chapters/cap-03/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-03/answer-01.webp",
+      "/chapters/cap-03/answer-02.webp",
+      "/chapters/cap-03/answer-03.webp"
+    ]
+  },
+  "CAP 4": {
+    "studyPages": [
+      "/chapters/cap-04/study-01.webp",
+      "/chapters/cap-04/study-02.webp",
+      "/chapters/cap-04/study-03.webp",
+      "/chapters/cap-04/study-04.webp",
+      "/chapters/cap-04/study-05.webp",
+      "/chapters/cap-04/study-06.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-04/answer-01.webp",
+      "/chapters/cap-04/answer-02.webp"
+    ]
+  },
+  "CAP 5": {
+    "studyPages": [
+      "/chapters/cap-05/study-01.webp",
+      "/chapters/cap-05/study-02.webp",
+      "/chapters/cap-05/study-03.webp",
+      "/chapters/cap-05/study-04.webp",
+      "/chapters/cap-05/study-05.webp",
+      "/chapters/cap-05/study-06.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-05/answer-01.webp",
+      "/chapters/cap-05/answer-02.webp"
+    ]
+  },
+  "CAP 6": {
+    "studyPages": [
+      "/chapters/cap-06/study-01.webp",
+      "/chapters/cap-06/study-02.webp",
+      "/chapters/cap-06/study-03.webp",
+      "/chapters/cap-06/study-04.webp",
+      "/chapters/cap-06/study-05.webp",
+      "/chapters/cap-06/study-06.webp",
+      "/chapters/cap-06/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-06/answer-01.webp",
+      "/chapters/cap-06/answer-02.webp",
+      "/chapters/cap-06/answer-03.webp"
+    ]
+  },
+  "CAP 7": {
+    "studyPages": [
+      "/chapters/cap-07/study-01.webp",
+      "/chapters/cap-07/study-02.webp",
+      "/chapters/cap-07/study-03.webp",
+      "/chapters/cap-07/study-04.webp",
+      "/chapters/cap-07/study-05.webp",
+      "/chapters/cap-07/study-06.webp",
+      "/chapters/cap-07/study-07.webp",
+      "/chapters/cap-07/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-07/answer-01.webp",
+      "/chapters/cap-07/answer-02.webp",
+      "/chapters/cap-07/answer-03.webp",
+      "/chapters/cap-07/answer-04.webp"
+    ]
+  },
+  "CAP 8": {
+    "studyPages": [
+      "/chapters/cap-08/study-01.webp",
+      "/chapters/cap-08/study-02.webp",
+      "/chapters/cap-08/study-03.webp",
+      "/chapters/cap-08/study-04.webp",
+      "/chapters/cap-08/study-05.webp",
+      "/chapters/cap-08/study-06.webp",
+      "/chapters/cap-08/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-08/answer-01.webp",
+      "/chapters/cap-08/answer-02.webp",
+      "/chapters/cap-08/answer-03.webp"
+    ]
+  },
+  "CAP 9": {
+    "studyPages": [
+      "/chapters/cap-09/study-01.webp",
+      "/chapters/cap-09/study-02.webp",
+      "/chapters/cap-09/study-03.webp",
+      "/chapters/cap-09/study-04.webp",
+      "/chapters/cap-09/study-05.webp",
+      "/chapters/cap-09/study-06.webp",
+      "/chapters/cap-09/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-09/answer-01.webp",
+      "/chapters/cap-09/answer-02.webp",
+      "/chapters/cap-09/answer-03.webp"
+    ]
+  },
+  "CAP 10": {
+    "studyPages": [
+      "/chapters/cap-10/study-01.webp",
+      "/chapters/cap-10/study-02.webp",
+      "/chapters/cap-10/study-03.webp",
+      "/chapters/cap-10/study-04.webp",
+      "/chapters/cap-10/study-05.webp",
+      "/chapters/cap-10/study-06.webp",
+      "/chapters/cap-10/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-10/answer-01.webp",
+      "/chapters/cap-10/answer-02.webp",
+      "/chapters/cap-10/answer-03.webp"
+    ]
+  },
+  "CAP 11": {
+    "studyPages": [
+      "/chapters/cap-11/study-01.webp",
+      "/chapters/cap-11/study-02.webp",
+      "/chapters/cap-11/study-03.webp",
+      "/chapters/cap-11/study-04.webp",
+      "/chapters/cap-11/study-05.webp",
+      "/chapters/cap-11/study-06.webp",
+      "/chapters/cap-11/study-07.webp",
+      "/chapters/cap-11/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-11/answer-01.webp",
+      "/chapters/cap-11/answer-02.webp",
+      "/chapters/cap-11/answer-03.webp"
+    ]
+  },
+  "CAP 12": {
+    "studyPages": [
+      "/chapters/cap-12/study-01.webp",
+      "/chapters/cap-12/study-02.webp",
+      "/chapters/cap-12/study-03.webp",
+      "/chapters/cap-12/study-04.webp",
+      "/chapters/cap-12/study-05.webp",
+      "/chapters/cap-12/study-06.webp",
+      "/chapters/cap-12/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-12/answer-01.webp",
+      "/chapters/cap-12/answer-02.webp",
+      "/chapters/cap-12/answer-03.webp"
+    ]
+  },
+  "CAP 13": {
+    "studyPages": [
+      "/chapters/cap-13/study-01.webp",
+      "/chapters/cap-13/study-02.webp",
+      "/chapters/cap-13/study-03.webp",
+      "/chapters/cap-13/study-04.webp",
+      "/chapters/cap-13/study-05.webp",
+      "/chapters/cap-13/study-06.webp",
+      "/chapters/cap-13/study-07.webp",
+      "/chapters/cap-13/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-13/answer-01.webp",
+      "/chapters/cap-13/answer-02.webp",
+      "/chapters/cap-13/answer-03.webp"
+    ]
+  },
+  "CAP 14": {
+    "studyPages": [
+      "/chapters/cap-14/study-01.webp",
+      "/chapters/cap-14/study-02.webp",
+      "/chapters/cap-14/study-03.webp",
+      "/chapters/cap-14/study-04.webp",
+      "/chapters/cap-14/study-05.webp",
+      "/chapters/cap-14/study-06.webp",
+      "/chapters/cap-14/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-14/answer-01.webp",
+      "/chapters/cap-14/answer-02.webp",
+      "/chapters/cap-14/answer-03.webp"
+    ]
+  },
+  "CAP 15": {
+    "studyPages": [
+      "/chapters/cap-15/study-01.webp",
+      "/chapters/cap-15/study-02.webp",
+      "/chapters/cap-15/study-03.webp",
+      "/chapters/cap-15/study-04.webp",
+      "/chapters/cap-15/study-05.webp",
+      "/chapters/cap-15/study-06.webp",
+      "/chapters/cap-15/study-07.webp",
+      "/chapters/cap-15/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-15/answer-01.webp",
+      "/chapters/cap-15/answer-02.webp",
+      "/chapters/cap-15/answer-03.webp"
+    ]
+  },
+  "CAP 16": {
+    "studyPages": [
+      "/chapters/cap-16/study-01.webp",
+      "/chapters/cap-16/study-02.webp",
+      "/chapters/cap-16/study-03.webp",
+      "/chapters/cap-16/study-04.webp",
+      "/chapters/cap-16/study-05.webp",
+      "/chapters/cap-16/study-06.webp",
+      "/chapters/cap-16/study-07.webp",
+      "/chapters/cap-16/study-08.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-16/answer-01.webp",
+      "/chapters/cap-16/answer-02.webp"
+    ]
+  },
+  "CAP 17": {
+    "studyPages": [
+      "/chapters/cap-17/study-01.webp",
+      "/chapters/cap-17/study-02.webp",
+      "/chapters/cap-17/study-03.webp",
+      "/chapters/cap-17/study-04.webp",
+      "/chapters/cap-17/study-05.webp",
+      "/chapters/cap-17/study-06.webp",
+      "/chapters/cap-17/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-17/answer-01.webp",
+      "/chapters/cap-17/answer-02.webp",
+      "/chapters/cap-17/answer-03.webp"
+    ]
+  },
+  "CAP 18": {
+    "studyPages": [
+      "/chapters/cap-18/study-01.webp",
+      "/chapters/cap-18/study-02.webp",
+      "/chapters/cap-18/study-03.webp",
+      "/chapters/cap-18/study-04.webp",
+      "/chapters/cap-18/study-05.webp",
+      "/chapters/cap-18/study-06.webp",
+      "/chapters/cap-18/study-07.webp"
+    ],
+    "answerPages": [
+      "/chapters/cap-18/answer-01.webp",
+      "/chapters/cap-18/answer-02.webp",
+      "/chapters/cap-18/answer-03.webp"
+    ]
+  }
+}
