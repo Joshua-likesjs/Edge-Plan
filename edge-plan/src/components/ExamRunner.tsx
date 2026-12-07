@@ -52,6 +52,8 @@ interface ExamRunnerProps {
   mode?: 'real' | 'treino';
   /** IDs da bateria focada (modo treino); undefined no simulado completo. */
   questionIds?: string[];
+  /** Tarefa 2: false desabilita a passada de descarte (ex.: difficulty_drill). */
+  allowDiscard?: boolean;
 }
 
 interface AnswerState {
@@ -81,6 +83,7 @@ export default function ExamRunner({
   blockConfig,
   mode = 'real',
   questionIds,
+  allowDiscard = true,
 }: ExamRunnerProps) {
   const router = useRouter();
   const isTreino = mode === 'treino';
@@ -501,27 +504,29 @@ export default function ExamRunner({
           </ul>
 
           {/* Ações da questão */}
-          <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
-            {answer.is_discarded ? (
-              <button
-                type="button"
-                onClick={() => setAnswer(currentQuestion.id, { is_discarded: false })}
-                className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
-              >
-                <XCircle className="h-4 w-4" aria-hidden />
-                Desfazer descarte
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => discardQuestion(currentQuestion.id)}
-                className="inline-flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-4 py-2 text-sm font-medium text-red-600 hover:border-red-400"
-              >
-                <XCircle className="h-4 w-4" aria-hidden />
-                Não quero responder esta questão
-              </button>
-            )}
-          </div>
+          {allowDiscard && (
+            <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
+              {answer.is_discarded ? (
+                <button
+                  type="button"
+                  onClick={() => setAnswer(currentQuestion.id, { is_discarded: false })}
+                  className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+                >
+                  <XCircle className="h-4 w-4" aria-hidden />
+                  Desfazer descarte
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => discardQuestion(currentQuestion.id)}
+                  className="inline-flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-4 py-2 text-sm font-medium text-red-600 hover:border-red-400"
+                >
+                  <XCircle className="h-4 w-4" aria-hidden />
+                  Não quero responder esta questão
+                </button>
+              )}
+            </div>
+          )}
 
           {/* Badge de descarte */}
           {answer.is_discarded && (

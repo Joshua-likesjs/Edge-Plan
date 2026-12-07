@@ -17,7 +17,7 @@ export default async function SimuladoPage({ params }: SimuladoPageProps) {
   // Exame por slug + questões ordenadas por bloco e código externo.
   const { data: exam } = await supabase
     .from('exams')
-    .select('id, slug, title, exam_type, duration_minutes')
+    .select('id, slug, title, exam_type, mode, allow_discard, duration_minutes')
     .eq('slug', slug)
     .maybeSingle();
 
@@ -64,6 +64,7 @@ export default async function SimuladoPage({ params }: SimuladoPageProps) {
       }}
       questions={normalizedQuestions}
       blockConfig={BLOCK_CONFIG}
+      allowDiscard={exam.allow_discard !== false}
     />
   );
 }

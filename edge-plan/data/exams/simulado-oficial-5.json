@@ -1,0 +1,847 @@
+{
+  "slug": "simulado-oficial-5",
+  "title": "Simulado Oficial 5 — Formato Edital 2027 (24 questões · 4 blocos)",
+  "exam_type": "simulado",
+  "mode": "official",
+  "allow_discard": true,
+  "duration_minutes": 90,
+  "questions": [
+    {
+      "external_code": "INTELI-2022-1-S2-Q19",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2"
+      ],
+      "statement_md": "As fazendas verticais estão se tornando uma saída para a produção de alimentos nos grandes centros urbanos. Em ambientes fechados e automatizados, o cultivo é feito por hidroponia e aeroponia em camadas empilhadas verticalmente. Dessa forma, em uma fazenda vertical, foi possível plantar 36 000 mudas em 8 fileiras, com 3 andares em cada fileira.\n\nMantendo-se essa mesma proporção em uma fazenda vertical composta por 10 fileiras, com 7 andares em cada, será\npossível plantar quantas mudas?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "12 343."
+        },
+        {
+          "key": "B",
+          "text_md": "45 000."
+        },
+        {
+          "key": "C",
+          "text_md": "67 200."
+        },
+        {
+          "key": "D",
+          "text_md": "84 000."
+        },
+        {
+          "key": "E",
+          "text_md": "105 000."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q06",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 16",
+        "CAP 13"
+      ],
+      "statement_md": "A vida útil dos equipamentos da TI é extremamente importante para as empresas planejarem seus investimentos de forma mais rentável. Conhecer o ciclo de vida desses equipamentos otimiza os negócios, o que favorece a produtividade e possibilita investimentos mais eficazes. Portanto, procurar entender o que impacta na depreciação de computadores, por exemplo, possibilita planejar por quanto tempo esse equipamento poderá ser usado. Um campo de pesquisa bastante importante é o de produzir equipamentos com maior vida útil.\n\nSuponha que, ao testar a depreciação de um equipamento, tenha sido verificado que sua capacidade de atendimento, calculado percentualmente em relação ao equipamento novo, variou, em função do tempo, de forma linear durante o período de teste, conforme este gráfico:\n\nConsiderando que essa depreciação se mantenha constante, em quantos dias, a partir de um equipamento novo, ele estará completamente depreciado?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2 100 dias."
+        },
+        {
+          "key": "B",
+          "text_md": "3 000 dias."
+        },
+        {
+          "key": "C",
+          "text_md": "4 500 dias."
+        },
+        {
+          "key": "D",
+          "text_md": "5 200 dias."
+        },
+        {
+          "key": "E",
+          "text_md": "6 300 dias."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "PPáággiinnaa | 6 11"
+    },
+    {
+      "external_code": "INTELI-2024-Q52",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 4",
+        "CAP 7"
+      ],
+      "statement_md": "Como as startups são diferentes, é necessário permutar, ou seja, multiplicar por 4! = 24.\nEntão, o número de formas de alocar as startups seria 45 × 24 = 1.080.\n\nFaltando agora, alocar as 6 pessoas nas startups sem que nenhuma fique vazia.\n\nPor serem 6 pessoas podemos distribuir das seguintes formas:\n\n1º caso: 3/1/1/1: 4 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,3 ∙ 𝐶3,1 ∙ 𝐶2,1 ∙ 𝐶1,1 = 20 × 3 × 2 × 1 = 120\nNesse caso então temos: 120 × 4 = 480 possibilidades de distribuir as pessoas\n\n2º caso: 2/2/1/1: 6 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,2 ∙ 𝐶4,2 ∙ 𝐶2,1 ∙ 𝐶1,1 = 15 × 6 × 2 × 1 = 180\nNesse caso então temos: 6 × 180 = 1080 possibilidades de distribuir as pessoas\nSomando os casos: 1.080 + 480 = 1.560 formas de distribuir as pessoas nas startups.\n\nAssim, o número pedido é 1080 × 1560 = 1.684.800.\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nUm complexo formado por 6 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, com centro no segmento A̅̅ ̅̅B, está identificada pela linha tracejada que contém exatamente dois pontos do complexo, conforme mostra a planta baixa a seguir.\n\nA\n.\n\nB\n\nNessa planta, os prédios são todos em formato de quadrados, sendo que o maior deles tem lado 40 m e os cinco menores têm lado 20 m. Nessas condições, qual é o percentual da área de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "50%"
+        },
+        {
+          "key": "B",
+          "text_md": "47,82%"
+        },
+        {
+          "key": "C",
+          "text_md": "45,86%"
+        },
+        {
+          "key": "D",
+          "text_md": "42,71%"
+        },
+        {
+          "key": "E",
+          "text_md": "38,23%"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q07",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2",
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Uma grande empresa de cosméticos está lançando um novo produto para o público de jovens adultos, e decidiu concentrar todo o seu investimento em marketing em duas redes sociais, A e B. A equipe de marketing da empresa realizou dois ciclos de testes de uma semana cada, para verificar qual das redes sociais apresentava um maior engajamento a uma determinada publicação, potencializando o resultado financeiro.\n\nNo primeiro teste, investiu-se R$ 50 mil na plataforma A e R$ 25 mil na rede B, tendo chegado a um total de 20 mil visualizações ao final da semana. Já no segundo teste, foram invertidos os valores de investimento, ou seja, R$ 25 mil em A e R$ 50 mil na rede B, e, ao final da semana, foi visto um resultado somado de 25 mil visualizações.\n\nDe posse desses resultados, sabendo que o número de visualizações, em ambas as redes sociais, é diretamente proporcional ao valor investido em publicidade, é\npossível afirmar que cada mil reais investidos na rede social B gera um retorno de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "200"
+        },
+        {
+          "key": "B",
+          "text_md": "300"
+        },
+        {
+          "key": "C",
+          "text_md": "400"
+        },
+        {
+          "key": "D",
+          "text_md": "500"
+        },
+        {
+          "key": "E",
+          "text_md": "600"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Sejam 𝑎 e 𝑏 o retorno em visualizações gerados por mil reais de investimentos nas redes sociais A e B, respectivamente, temos o seguinte sistema: 50𝑎 + 25𝑏 = 20.000\n{\n25𝑎 + 50𝑏 = 25.000\nMultiplicando a 2ª equação por 2, e subtraindo uma da outra: 75𝑏 = 30.000 ⇒ 𝑏 = 400"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q16",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 8",
+        "CAP 9"
+      ],
+      "statement_md": "Softwares de recuperação física de dados tentam fazer a leitura de um mesmo setor danificado várias vezes. Sob certas condições, é razoável assumir que leituras iguais correspondem ao conteúdo correto daquele setor, de modo que aquela informação será, então, copiada para uma área não danificada de armazenamento.\n\nConsidere que um setor, ao ser lido, tem 40% de probabilidade de ter sua leitura feita com sucesso (S) e 60% de probabilidade de fracasso (F). Em um ciclo, o software tentará ler o setor danificado cinco vezes e necessita de três sucessos, no mínimo, para considerar que a informação pode ser recuperada.\n\nDiante dessas informações, pode-se afirmar que a probabilidade de a informação ser recuperada em um ciclo é de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,43  0,62 ."
+        },
+        {
+          "key": "B",
+          "text_md": "0,6 + 10  0,4   0,6 + 10  0,4   0,6 ."
+        },
+        {
+          "key": "C",
+          "text_md": "10  0,43  0,62 ."
+        },
+        {
+          "key": "D",
+          "text_md": "0,6 + 5  0,4   0,6 + 0,4 ."
+        },
+        {
+          "key": "E",
+          "text_md": "0,4  3 + 0,6  2 ."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q22",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3"
+      ],
+      "statement_md": "Uma empresa de streaming de música deseja entender melhor a relação entre a duração das músicas e o número de vezes que elas são reproduzidas.\n\nA empresa coletou dados de várias músicas populares e registrou o tempo de duração de cada música em minutos e o número de vezes que cada música foi reproduzida por diferentes usuários.\n\nAqui estão os dados amostrais: • Duração das Músicas (em minutos): (3, 4, 2, 5, 6)\n• Número de Reproduções: (100, 120, 80, 150, 200)\n\nAgora, eles querem calcular a covariância entre a duração das músicas e o número de reproduções para avaliar como essas duas variáveis estão relacionadas. Sabe-se que a covariância é obtida pela média dos produtos dos desvios das amostras, ou seja,\n\n∑(𝑋𝑖 − 𝑋̅)(𝑌𝑖 − 𝑌̅)\n𝑐𝑜𝑣(𝑋, 𝑌) =\n\n𝑛\n\nonde 𝑋̅ é a média de uma amostra, neste caso, média da duração das músicas, e 𝑌̅ a média da outra amostra, neste caso, média do número de reproduções.\n\nNa fórmula, 𝑋𝑖 − 𝑋̅ é a diferença entre o tempo de duração da música 𝑖 e a média de duração de todas as músicas, 𝑌𝑖 − 𝑌̅ é a diferença entre o número de reproduções da música 𝑖 e a média do número de reproduções de todas as músicas. Assim, calcula-se essas diferenças para as cinco músicas, multiplica-se os respectivos valores e determina-se a média desses cinco produtos.\n\nUma correlação positiva indica que as grandezas variam no mesmo sentido, ou seja, a tendência\né que quando um valor aumente (ou diminua) o outro também aumente (ou diminua). Já uma correlação negativa indica que as grandezas variam em sentidos opostos.\n\nNo caso desta empresa, a covariância calculada foi igual a:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "30"
+        },
+        {
+          "key": "B",
+          "text_md": "58"
+        },
+        {
+          "key": "C",
+          "text_md": "5"
+        },
+        {
+          "key": "D",
+          "text_md": "−3"
+        },
+        {
+          "key": "E",
+          "text_md": "−10"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q23",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "Solução 3+4+2+5+6 100+120+80+150+200\n\nCalcular as médias:  𝑋̅ = = 4  e  𝑌̅ = = 130 5 5\n\nOs desvios são as diferenças entre os dados da amostra e sua respectiva média.\n\n(𝑋𝑖 − 𝑋) → (3 − 4, 4 − 4, 2 − 4, 5 − 4, 6 − 4) = (−1, 0, −2, 1, 2)\n\n(𝑌𝑖 − 𝑌) → (100 − 130, 120 − 130, 80 − 130, 150 − 130, 200 − 130) = (−30, −10, −50, 20, 70)\n\nProduto: (𝑋𝑖 − 𝑋)(𝑌𝑖 − 𝑌) → (30, 0, 100, 20, 140)\n\n30+0+100+20+140\nA covariância é a média desses valores: 𝐶𝑜𝑣(𝑋, 𝑌) = = 58.\n\n5\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nNo hall de entrada do Inteli, Instituto de Tecnologia e Liderança, encontra-se um dos pontos mais procurados pelos visitantes para tirar fotos ou gravarem vídeos para suas mídias sociais.\n\nComo pode ser visto na foto, esta entrada consiste em dois lances de escadas e uma arquibancada, local onde os alunos podem acompanhar de um telão tudo que está acontecendo dentro do auditório.\n\nUma criança de 1 m encontra-se ao pé da escada, e deseja ouvir o som que sai da base do totem instalado ao final do primeiro lance de escadas. Esse lance de escadas tem 7 m de altura e 8 m de profundidade.\n\nA seguinte figura geométrica descreve a situação\n\n1 m\n\nEsta é uma vista lateral onde o triângulo ABC representa o primeiro lance de escadas. O\nsegmento 𝐴𝐷 = 1 m representa a criança ao pé da escada, e C é o ponto de onde parte o som do totem.\n\nQual o tempo, aproximadamente, que o som emitido pelo totem leva para chegar até à criança, em milissegundos, sabendo que o som se propaga em linha reta com velocidade de 343 m/s?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "24"
+        },
+        {
+          "key": "B",
+          "text_md": "29"
+        },
+        {
+          "key": "C",
+          "text_md": "37"
+        },
+        {
+          "key": "D",
+          "text_md": "81"
+        },
+        {
+          "key": "E",
+          "text_md": "200"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Seja E o pé da perpendicular traçada por D.\n𝐸𝐷 = 𝐴𝐵 = 8 m e 𝐸𝐶 = 𝐶𝐵 − 𝐸𝐵 = 7 − 1 = 6 m, portando o triângulo ECD é pitagórico e 𝐶𝐷 = 10 m.\nA velocidade média é a razão entre deslocamento e tempo: ∆𝑠 10\n𝑉𝑚 = = ≅ 0,029 s = 29 ms.\n∆𝑡 343"
+    },
+    {
+      "external_code": "INTELI-2024-Q28",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3"
+      ],
+      "statement_md": "Uma empresa de comércio eletrônico pretende usar a estatística para trazer maior satisfação de seus clientes. Ao calcular o tempo previsto para a entrega de uma compra, essa empresa exibirá\nno site a seguinte mensagem:\n\n“Tempo de entrega previsto: D dias”\n\nPara calcular D, o sistema acessará todos os pedidos anteriores para a mesma cidade e somará\na média dos tempos de entrega com três vezes o desvio padrão dos mesmos tempos. Caso D não resulte em um número inteiro, será informado o número inteiro imediatamente superior.\n\nCom isso, é sabido que 99% dos pedidos serão entregues dentro do prazo informado.\n\nPara determinada cidade, os tempos dos pedidos anteriores são estes:\n\nAssim, é possível afirmar que a empresa, no sétimo pedido, mostrará a seguinte mensagem:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Tempo de entrega previsto: 3 dias."
+        },
+        {
+          "key": "B",
+          "text_md": "Tempo de entrega previsto: 10 dias."
+        },
+        {
+          "key": "C",
+          "text_md": "Tempo de entrega previsto: 13 dias."
+        },
+        {
+          "key": "D",
+          "text_md": "Tempo de entrega previsto: 16 dias."
+        },
+        {
+          "key": "E",
+          "text_md": "Tempo de entrega previsto: 19 dias."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Solução: 10+6+12+15+10+7\nCálculo da média: 𝑥̅ = = 10 6\nCálculo do desvio padrão: (10−10)2+(6−10)2+(12−10)2+(15−10)2+(10−10)2+(7−10)2 0+16+4+25+0+9\n𝜎 = √ = √ = √9 = 3.\n6 6\nIntervalo de confiança: (𝑥̅ − 3𝜎, 𝑥̅ + 3𝜎) = (1,19). O problema pede o limite superior, ou seja, 19 dias."
+    },
+    {
+      "external_code": "INTELI-2024-Q51",
+      "chapter_code": "CAP 7",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7"
+      ],
+      "statement_md": "3𝜋 √2 √2\n𝑡 = :  − = 0  (ok)\n\n4 2 2\n\n𝑡 = 𝜋:  0 − 1 = 1  (absurdo)\n\n3𝜋\n𝑡 = : − 1 + 0 = −1  (ok)\n\n2\n\n7𝜋 √2 √2\n𝑡 = : − + = 0  (ok)\n\n4 2 2\n\n3𝜋 3𝜋 7𝜋\nTemos então as seguintes respostas: 𝑡 = 0, , , , ou seja, 4 soluções.\n\n4 2 4\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nEm uma feira de inovação tecnológica, há um setor que contém 12 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 12 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1.684.800"
+        },
+        {
+          "key": "B",
+          "text_md": "224.640"
+        },
+        {
+          "key": "C",
+          "text_md": "9.360"
+        },
+        {
+          "key": "D",
+          "text_md": "1.080"
+        },
+        {
+          "key": "E",
+          "text_md": "720"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Primeiro será definido apenas o local das startups. Olhando da esquerda para a direita, chame os estandes ocupados de 1, 2, 3 e 4, na ordem que forem sendo ocupados (conforme a figura do enunciado).\nComo o estande 1 não pode ficar isolado, a sua direita sempre teremos o estande 2.\nComo o estande 4 não pode ficar isolado, a sua esquerda sempre teremos o estande 3.\nAssim, existe o bloco 12 e o bloco 34 que podem estar juntos ou separados.\nSeja 𝑥 o número de estandes vazios antes do bloco 12, 𝑦 o número de estandes vazios entre os blocos 12 e 34 e 𝑧 a quantidade de estandes vazios depois do bloco 34, então: 𝑥 + 𝑦 + 𝑧 = 8 (total de estandes vazios) 10!\nO número de soluções inteiras não-negativas dessa equação é: 𝐶𝑅3,8 = = 45 8!2!"
+    },
+    {
+      "external_code": "INTELI-2025-Q24",
+      "chapter_code": "CAP 7",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Em computação, é muito comum desenvolver soluções baseadas em números binários.\nOs circuitos digitais são construídos utilizando essa base numérica, mas as aplicações vão muito além, cobrindo casos como redes neurais, manipulação de bits e criptografia.\nParticularmente em criptografia, uma aplicação de números binários é na chamada cifra de chave única ou cifra de uso único, uma técnica de criptografia que é considerada inquebrável. Nessa técnica, as chaves são usadas apenas uma vez e precisam ser descartadas logo em seguida.\n\nPara desenvolver o algoritmo da cifra de chave única, é utilizado um operador chamado 𝑿𝑶𝑹, também conhecido por ou exclusivo. Esse operador é usado para combinar dois valores binários com mesmo número de algarismos. Para cada algarismo, o resultado da operação é 0 se eles forem iguais entre si, e 1 se forem diferentes entre si. Ou seja:\n\n1 𝑋𝑂𝑅 0 =  1\n\n1 𝑋𝑂𝑅 1 =  0\n\n0 𝑋𝑂𝑅 1 =  1\n\n0 𝑋𝑂𝑅 0 =  0\n\nUma empresa de segurança cibernética usa o algoritmo de cifra de chave única para criptografar imagens sensíveis. Para um teste realizado, um analista júnior da empresa combinou duas imagens fornecidas em base decimal, 𝑨 = 𝟔 e 𝑩 = 𝟑, através de uma operação de soma, e então aplicou a criptografia utilizando uma chave 𝑪 = 𝟏𝟎𝟏𝟏𝟏.\n\nSabendo desses valores, qual é o resultado da operação (𝑨 + 𝑩) 𝑿𝑶𝑹 𝑪?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "11111"
+        },
+        {
+          "key": "B",
+          "text_md": "11110"
+        },
+        {
+          "key": "C",
+          "text_md": "00000"
+        },
+        {
+          "key": "D",
+          "text_md": "00111"
+        },
+        {
+          "key": "E",
+          "text_md": "10101"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Podemos calcular 𝐴 + 𝐵 na base 10 para depois passar o resultado para base 2.\n𝐴 + 𝐵 = 6 + 3 = 9 = (1001)2\nPara utilizar o operador a quantidade de dígitos deve ser igual, ou seja, 𝐴 + 𝐵 = (01001)2.\nNote que entre 𝐴 + 𝐵 e 𝐶 apenas o quinto algarismo é igual, portanto, (𝐴 + 𝐵) 𝑋𝑂𝑅 𝐶 = 11110"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q15",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8",
+        "CAP 6"
+      ],
+      "statement_md": "O aprendizado das máquinas – machine learning – é um dos ramos de desenvolvimento da inteligência artificial mais importantes da última década. Uma exemplificação de aplicabilidade é o corretor ortográfico presente na maioria dos smartphones para correção e ajuste de sentenças digitadas com grafias incorretas ou com vocábulos não identificados nos dicionários da máquina. O processo de correção ortográfica se fundamenta, principalmente, em análises probabilísticas feitas pela máquina e pela recorrência da correção realizada pelo usuário.\n\nConsidere que um indivíduo tenha a correção ortográfica automática habilitada e digite esta frase:\n\nAqui no Inteli, no lugar de discupilnas, há proets.\n\nSupondo que a correção ocorra somente após o término da digitação da frase, a máquina consultará seu banco de dados para correção e verificará quatro possibilidades, junto às suas probabilidades de correção, para cada vocábulo incorreto.\nDessa forma, considera-se:\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 desculpinhas desculpas disciplinas discussões\n\ndiscupilnas 33% 24% 37% 6%\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 projetor profetas profeta projetos\n\nproets 15% 32% 15% 38%\n\nDessa forma, pode-se afirmar que a probabilidade de correção para a frase “Aqui no Inteli, no lugar de disciplinas, há\nprojetos” é de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "11,84%."
+        },
+        {
+          "key": "B",
+          "text_md": "14,06%."
+        },
+        {
+          "key": "C",
+          "text_md": "37,50%."
+        },
+        {
+          "key": "D",
+          "text_md": "56,00%."
+        },
+        {
+          "key": "E",
+          "text_md": "75,00%."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S1-Q23",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Determinada empresa de tecnologia, em multiparceria publicitária com algumas marcas de hardware, realizará o sorteio virtual de um computador. No ato da inscrição, recebe-se um Ticket de participação, entretanto, se o participante cumprir determinadas condições, receberá mais Tickets, elevando sua probabilidade de seleção.\n\nAs condições são as seguintes:\n\nCondição Quantidade de recebidos\n\nSeguir a página da empresa nas redes sociais + 4\nSeguir a página da marca do Processador nas redes sociais + 1\nSeguir a página da marca da Placa Mãe nas redes sociais + 1\nSeguir a página da marca da Placa de Vídeo nas redes sociais + 1\nSeguir a página da marca da Memória RAM nas redes sociais + 1\nSeguir a página da marca da Fonte nas redes sociais + 1\n\nConsiderando-se que a probabilidade de um participante, que cumpriu todas as condições após se inscrever, ganhar o sorteio é de 0,005%, é correto afirmar que a quantidade total de Tickets distribuídos é igual a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 800."
+        },
+        {
+          "key": "B",
+          "text_md": "2 000."
+        },
+        {
+          "key": "C",
+          "text_md": "20 000."
+        },
+        {
+          "key": "D",
+          "text_md": "180 000."
+        },
+        {
+          "key": "E",
+          "text_md": "200 000."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "PágPiángian a2 446"
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q04",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Impulsionado pela euforia de mercado acerca das NFT’s, um investidor decidiu direcionar seu dinheiro para a coleção Bored Ape, devido à divulgação realizada por diversas celebridades brasileiras que colocaram essas artes digitais como foto de perfil em suas redes sociais.\n\nPara mapear o comportamento de mercado, o investidor acessou uma plataforma de negociação de diferentes NFT’s e organizou o seguinte quadro:\n\nPreço (em Ether) 50 ETH 100 ETH 150 ETH 200 ETH 250 ETH 300 ETH 350 ETH\n\nQuantidade de exemplares 2 212 174 90 64 53 20\n\nCom base nas informações e no espaço amostral apresentados, qual é o preço médio aproximado de uma peça dessa coleção?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "88 ETH."
+        },
+        {
+          "key": "B",
+          "text_md": "144 ETH."
+        },
+        {
+          "key": "C",
+          "text_md": "158 ETH."
+        },
+        {
+          "key": "D",
+          "text_md": "170 ETH."
+        },
+        {
+          "key": "E",
+          "text_md": "200 ETH."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q19",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Diversos jogos modernos utilizam uma geração de mapas de forma procedural. Essa técnica envolve a construção de mapas aleatórios, de forma a incrementar a experiência de quem estiver jogando, possibilitando assim uma característica importantíssima na indústria, que é a \"rejogabilidade\".\n\nPara se criar mapas e dados aleatórios em um software, são desenvolvidos algoritmos que utilizam diversas propriedades de números naturais. Uma empresa de jogos está se preparando para lançar o próximo jogo de uma importante franquia.\n\nA sua equipe decidiu desenvolver um novo algoritmo para criar os seus mapas, que calcula a área do mapa a partir de uma função 𝑓(𝑥) = 2𝑥 − 1, onde 𝑥 é o número de divisores positivos da quantidade de experiência que o personagem do jogador possui no momento em que o mapa é carregado.\n\nEm um teste, um personagem possuía uma experiência total de 𝟖𝟒𝟎. Quando o mapa for carregado, qual será o valor da área do mapa?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "7"
+        },
+        {
+          "key": "B",
+          "text_md": "11"
+        },
+        {
+          "key": "C",
+          "text_md": "19"
+        },
+        {
+          "key": "D",
+          "text_md": "63"
+        },
+        {
+          "key": "E",
+          "text_md": "1679"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: Seja 𝛼\n𝑛 = 𝑝 1 𝛼 𝛼\n1 ∙ 𝑝 2 2 ∙ … ∙ 𝑝 𝑘\n𝑘  a fatoração em primos de um natural 𝑛 > 1, seu número de divisores é dado por,\n𝑑(𝑛) = (1 + 𝛼1)(1 + 𝛼2) … (1 + 𝛼𝑘) ⇒\nFatorando 840 = 23 × 3 × 5 × 7, logo\n𝑑(840) = 4 × 2 × 2 × 2 = 32\nAssim, 𝑓(𝑥) = 2 × 32 − 1 = 63."
+    },
+    {
+      "external_code": "INTELI-2024-Q44",
+      "chapter_code": "CAP 1",
+      "block_number": 3,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 4"
+      ],
+      "statement_md": "Um complexo formado por 5 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, está identificada pela linha tracejada que contêm exatamente 12 pontos, conforme mostra a planta baixa a seguir.\n\nOs prédios são todos quadrados, sendo que o maior deles tem lado 60 m. Nessas condições, qual é o percentual da área de cobertura de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "81,25%"
+        },
+        {
+          "key": "B",
+          "text_md": "78,45%"
+        },
+        {
+          "key": "C",
+          "text_md": "73,86%"
+        },
+        {
+          "key": "D",
+          "text_md": "65,58%"
+        },
+        {
+          "key": "E",
+          "text_md": "58,29%"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: A diagonal do quadrado maior é um diâmetro da circunferência. Assim,  2𝑟 = 𝐿√2 = 60√2 ⇒\n𝑟 = 30√2.\nFormando o triângulo retângulo abaixo e usando o teorema de Pitágoras 2\n𝑙 2 𝐿 2 𝐿√\n( ) + ( + 𝑙) = 𝑟2 2\n= ( ) ⇒\n2 2 2 5𝑙2 𝐿2 𝐿2 𝐿2 5𝑙2\n⇒ + + 𝐿𝑙 = ⇒ − 𝐿𝑙 − = 0 ⇒\n4 4 2 4 4\n⇒ 𝐿2 − 4𝑙𝐿 − 5𝑙2 = 0 ⇒\n𝐿\n⇒ 𝐿 = 5𝑙 ou 𝐿 = −𝑙 (impossível) ⇒ 𝑙 = = 12 m 5\nÁrea dos prédios: 602 + 4 × 122 = 4176 m2\nÁrea de cobertura: 𝜋𝑟2 = 3,14 × 1800 = 5652 m2 4176\nPercentual: = 73,86% 5652"
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q14",
+      "chapter_code": "CAP 1",
+      "block_number": 3,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 17",
+        "CAP 8"
+      ],
+      "statement_md": "A blockchain é uma ferramenta de conexão, validação e segurança para negociações online e tráfego de informações. Ela se constitui como uma rede de inúmeros computadores que constantemente verificam a procedência de transações protegidas por criptografia de ponta a ponta. Com isso, essa rede tecnológica é fundamental para o funcionamento da bitcoin e de outras criptomoedas. Entretanto, o fato de o valor da moeda e a necessidade de força computacional aumentarem, o que resulta em um alto nível de poluição devido à alta exigência de consumo de energia elétrica, é uma preocupação que recentemente se intensifica.\n\nO Centro de Finanças Alternativas da Universidade de Cambridge estimou que, em fevereiro de 2021, época de um dos picos de valores da bitcoin, a rede blockchain demandava uma quantia energética de, aproximadamente, 130 Terawatt-\nhora (TWh). A título de comparação, segundo informações da Empresa de Pesquisa Energética (EPE), o consumo de energia elétrica anual de toda região Norte do Brasil em 2014 foi de, aproximadamente, 32,5 mil Gigawatt-hora (GWh).\n\nSabendo que 1 TWh equivale a 1 000 GWh, o percentual de consumo energético da blockchain, em fevereiro de 2021, corresponde a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4% da demanda energética da região Norte em 2014."
+        },
+        {
+          "key": "B",
+          "text_md": "40% da demanda energética da região Norte em 2014."
+        },
+        {
+          "key": "C",
+          "text_md": "400% da demanda energética da região Norte em 2014."
+        },
+        {
+          "key": "D",
+          "text_md": "4 000% da demanda energética da região Norte em 2014."
+        },
+        {
+          "key": "E",
+          "text_md": "40 000% da demanda energética da região Norte em 2014."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q43",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7"
+      ],
+      "statement_md": "Em uma feira de inovação tecnológica, há um setor que contém 6 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 6 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma:\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "224.640"
+        },
+        {
+          "key": "B",
+          "text_md": "9.360"
+        },
+        {
+          "key": "C",
+          "text_md": "1.560"
+        },
+        {
+          "key": "D",
+          "text_md": "720"
+        },
+        {
+          "key": "E",
+          "text_md": "6"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução:  x x x x\nListando as possíveis disposições nos estandes 6 configurações.   x x x x\nPermutando as startups: 4!  =  24 x x  x x x x   x x\nPor serem 6 pessoas podemos distribuir das seguintes formas:   x x  x x 3/1/1/1: 4 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,3 ∙ 𝐶3,1 ∙ 𝐶2,1 ∙ 𝐶1,1 = 20 × 3 × 2 × 1 = 120\nNesse caso então temos: 120 × 4 = 480 possibilidades de distribuir as pessoas 2/2/1/1: 6 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,2 ∙ 𝐶4,2 ∙ 𝐶2,1 ∙ 𝐶1,1 = 15 × 6 × 2 × 1 = 180\nNesse caso então temos: 6 × 180 = 1080 possibilidades de distribuir as pessoas\nSomando os casos: 1.080 + 480 = 1.560 formas de distribuir as pessoas nas startups.\nEntão, o número de distribuições das startups e das pessoas será: 6 × 24 × 1.560 = 224.640"
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q01",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7",
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Os metaversos são espaços virtuais cujo objetivo é criar uma realidade por meio de um mundo virtual –\nusualmente – online, multijogador e compartilhado. Diante disso, uma ferramenta indispensável para esses espaços é a possibilidade de criar e personalizar determinado personagem, adicionando variedade, representatividade e unicidade no universo ficcional.\n\nAdemais, um projeto embrionário de um metaverso tem as seguintes possibilidades para personalização do personagem no ato de sua criação:\n\nTipo de personalização Quantidade de possibilidades\nCabelo 8\n\nCor dos olhos 5\nFormato de rosto 4\n\nBlusa 5\nCalça 8\n\nSapato 7\n\nConsiderando que os desenvolvedores decidam adicionar um novo tipo de personalização para que existam, no mínimo, 200 000 combinações distintas, qual a menor quantidade de possibilidades que deve haver para essa nova categoria?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4 possibilidades."
+        },
+        {
+          "key": "B",
+          "text_md": "5 possibilidades."
+        },
+        {
+          "key": "C",
+          "text_md": "22 possibilidades."
+        },
+        {
+          "key": "D",
+          "text_md": "23 possibilidades."
+        },
+        {
+          "key": "E",
+          "text_md": "41 possibilidades."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q02",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7",
+        "CAP 2"
+      ],
+      "statement_md": "Um programador gera uma lista de todos os anagramas da palavra INTELI e, em seguida, exibe-os um a um, em ordem alfabética, em um letreiro na entrada da faculdade.\n\nA intenção do programador é exibir todos os anagramas, um de cada vez e em intervalos iguais, em um prazo de 6 horas.\nPara isso, cada anagrama deverá ficar exposto por",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 segundo."
+        },
+        {
+          "key": "B",
+          "text_md": "30 segundos."
+        },
+        {
+          "key": "C",
+          "text_md": "60 segundos."
+        },
+        {
+          "key": "D",
+          "text_md": "360 segundos."
+        },
+        {
+          "key": "E",
+          "text_md": "720 segundos."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q02",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Com o desenvolvimento da tecnologia, novas maneiras de fraude foram surgindo e, com isso, as instituições financeiras tiveram que se adequar para garantir mais segurança aos seus clientes. Um sistema gerador de senhas, chamado de token digital, foi criado para gerar senhas temporárias durante transações bancárias por meio da internet ou de aplicativos, em que os clientes recebem um SMS para suas transações serem validadas.\n\nDiante dessas informações, considere que o token de um aplicativo bancário gere senhas de seis dígitos, formadas pelos algarismos de 0 a 9, a cada nova transação bancária. Entretanto, para aumentar ainda mais a segurança, o token foi habilitado para não gerar senhas com 5 ou mais dígitos repetidos. Nessas condições, quantas senhas o token poderá\ngerar?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "999 450."
+        },
+        {
+          "key": "B",
+          "text_md": "999 630."
+        },
+        {
+          "key": "C",
+          "text_md": "999 900."
+        },
+        {
+          "key": "D",
+          "text_md": "999 936."
+        },
+        {
+          "key": "E",
+          "text_md": "1 000 000."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "PágiPnáag i2na | 3"
+    },
+    {
+      "external_code": "INTELI-2024-Q20",
+      "chapter_code": "CAP 2",
+      "block_number": 4,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2",
+        "CAP 8"
+      ],
+      "statement_md": "Nós vivemos na era em que os sonhos de colonizar Marte começam a sair do papel.\n\n“Serão necessários 1.000 espaçonaves e um milhão de toneladas de vitamina C para fazer a vida em Marte sustentáve”l, diz o CEO da SpaceX Elon Musk. ... “Nós precisamos ter uma cidade autossustentável lá.”\n\nDisponível em: https://www.cnbc.com/2020/03/09/spacex-plans-how-elon-musk-see-life-on-mars.html.\nAcesso em: 15 jul. 2023.\n\nOs números de Musk para a colonização de Marte surpreendem pois indicam que serão necessários 1.000.000 de seres humanos para a colonização ser realmente bem-sucedida.\n\nConsidere que a probabilidade de uma colônia em Marte ter sucesso seja diretamente proporcional à raiz quadrada do número 𝑥 de seres humanos da colônia, para valores de 𝑥\nvariando de 0 a 1 milhão. E, adicionalmente, considere que, para 𝑥 =  1.000.000, essa probabilidade seja exatamente 100%.\n\nSendo assim, para que a colônia tenha 25% de probabilidade de sucesso, são necessárias:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "25.000 pessoas"
+        },
+        {
+          "key": "B",
+          "text_md": "62.500 pessoas"
+        },
+        {
+          "key": "C",
+          "text_md": "250.000 pessoas"
+        },
+        {
+          "key": "D",
+          "text_md": "500.000 pessoas"
+        },
+        {
+          "key": "E",
+          "text_md": "625.000 pessoas"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Se a probabilidade de sucesso é diretamente proporcional a raiz da população, então 𝑃 = 𝑘√𝑥, onde 𝑃 é a probabilidade, 𝑥 o tamanho da população e 𝑘 a constante de proporcionalidade.\nCom 1.000.000 a probabilidade é 100%, ou seja, 1 1 = 𝑘√106 ⇒ 𝑘 =\n1.000\nPara a probabilidade ser 25% 1 0,25 = √𝑥 ⇒ √𝑥 = 250 ⇒ 𝑥 = 62.500 1.000"
+    },
+    {
+      "external_code": "INTELI-2024-Q40",
+      "chapter_code": "CAP 1",
+      "block_number": 4,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 4"
+      ],
+      "statement_md": "Um complexo formado por 3 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, está identificada pela linha tracejada que contêm exatamente cinco pontos do complexo, conforme mostra a planta baixa a seguir.\n\nOs prédios são todos quadrados, sendo que os dois maiores têm lado 40 m. Sabe-se que os três quadrados possuem exatamente um ponto de interseção. Nessas condições, qual é o percentual da área de cobertura do Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "65,23%"
+        },
+        {
+          "key": "B",
+          "text_md": "61,15%"
+        },
+        {
+          "key": "C",
+          "text_md": "57,32%"
+        },
+        {
+          "key": "D",
+          "text_md": "52,36%"
+        },
+        {
+          "key": "E",
+          "text_md": "48,18%"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q22",
+      "chapter_code": "CAP 2",
+      "block_number": 4,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2"
+      ],
+      "statement_md": "Os asteroides possuem diversas matérias-primas que estão escassas no planeta Terra, como ferro, ouro, platina, lítio e água. Devido a essa escassez, a ideia da mineração de asteroides é cogitada desde a década de 80, mas nunca foi levada adiante por causa dos altos custos envolvidos no processo. Recentemente, vários empresários bilionários começaram a se interessar por essa possibilidade, o que poderá adiar o esgotamento desses elementos.\n\nAtualmente, as reservas mundiais de lítio parecem enormes: 14 milhões de toneladas. Cada carro elétrico, no entanto, que é grande esperança para reduzir o aquecimento global, usa cerca de 8 quilos de lítio e, no mundo, são produzidos, a cada ano, 71 milhões de carros.\n\nNesse cenário, se todos os carros produzidos fossem elétricos, em quantos anos, aproximadamente, as reservas mundiais de lítio estariam totalmente consumidas?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,025."
+        },
+        {
+          "key": "B",
+          "text_md": "2,5."
+        },
+        {
+          "key": "C",
+          "text_md": "25."
+        },
+        {
+          "key": "D",
+          "text_md": "250."
+        },
+        {
+          "key": "E",
+          "text_md": "2500."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S1-Q04",
+      "chapter_code": null,
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "SUPLEMENTO"
+      ],
+      "statement_md": "Um recurso muito utilizado nas planilhas eletrônicas é chamado de \"alça de preenchimento'', em que é\npossível preencher células a partir de padrões. Esse recurso é indicado por uma “cruzinha” preta que aparece ao posicionar o cursor do mouse no canto inferior direito das células. Para utilizá-lo, basta selecionar as células que possuem determinado padrão, clicar na “cruzinha” e arrastar o cursor do mouse para baixo ou para o lado, dependendo de como elas estão preenchidas, para que, assim, as células sejam completadas automaticamente seguindo esse mesmo padrão.\nConsidere os sete números apresentados na coluna B de uma planilha eletrônica:\n\nA partir das células selecionadas nessa imagem, ao clicar na “cruzinha” e arrastá-la para baixo, o número encontrado na linha 230 dessa planilha eletrônica será",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "904."
+        },
+        {
+          "key": "B",
+          "text_md": "909."
+        },
+        {
+          "key": "C",
+          "text_md": "920."
+        },
+        {
+          "key": "D",
+          "text_md": "925."
+        },
+        {
+          "key": "E",
+          "text_md": "933."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    }
+  ]
+}

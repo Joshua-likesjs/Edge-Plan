@@ -13,6 +13,9 @@ export type DifficultyTag = 'facil' | 'medio' | 'dificil' | 'muito_dificil';
 
 export type AttemptMode = 'real' | 'treino';
 
+/** Modo de geração do exame (Tarefa 2 — geradores dinâmicos). */
+export type ExamMode = 'fixed' | 'official' | 'difficulty_drill';
+
 /** Alternativa de uma questão (contrato JSONB `options`). */
 export type QuestionOption = {
   /** Letra da alternativa: 'A' | 'B' | 'C' | 'D' | 'E' */
@@ -63,6 +66,10 @@ export type Exam = {
   slug: string;
   title: string;
   exam_type: ExamType;
+  /** 'fixed' (seed) | 'official' (24q com descarte) | 'difficulty_drill' (sem descarte). */
+  mode: ExamMode;
+  /** Habilita a passada de descarte do formato Adalove. */
+  allow_discard: boolean;
   duration_minutes: number;
   created_at: string;
 }
@@ -130,6 +137,17 @@ export type AttemptAnswer = {
   created_at: string;
 }
 
+/** Tópico com dificuldade ativa do usuário (Tarefa 2). */
+export type UserTopicDifficulty = {
+  id: string;
+  topic_tag: string;              // 'CAP 1'..'CAP 18' | 'SUPLEMENTO'
+  error_count: number;
+  attempt_count: number;
+  mastery_streak: number;         // >= 3 → dominado (sai do radar)
+  last_seen_at: string;
+  created_at: string;
+}
+
 /* ------------------------------------------------------------------ */
 /* Tipos de inserção (Insert types) — ids/timestamps gerados pelo DB;    */
 /* colunas nullable ou com default no banco são opcionais.              */
@@ -139,13 +157,14 @@ export type ChapterInsert = Omit<Chapter, 'id' | 'created_at' | 'theory_md' | 'f
   & Partial<Pick<Chapter, 'theory_md' | 'formulas_card_md' | 'traps_md' | 'sixty_sec_review_md' | 'real_exam_frequency'>> & { id?: string };
 export type SubtopicInsert = Omit<Subtopic, 'id' | 'created_at' | 'decoder_formula' | 'decoder_tip' | 'is_unprecedented'>
   & Partial<Pick<Subtopic, 'decoder_formula' | 'decoder_tip'>> & { is_unprecedented?: boolean; id?: string };
-export type ExamInsert = Omit<Exam, 'id' | 'created_at'> & { id?: string };
-export type QuestionInsert = Omit<Question, 'id' | 'created_at' | 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>
+export type ExamInsert = Omit<Exam, 'id' | 'created_at'> & { id?: string };export type QuestionInsert = Omit<Question, 'id' | 'created_at' | 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>
   & Partial<Pick<Question, 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>> & { id?: string };
 export type ExamAttemptInsert = Omit<ExamAttempt, 'id' | 'created_at' | 'total_answered' | 'total_correct' | 'penalties_applied'>
   & Partial<Pick<ExamAttempt, 'total_answered' | 'total_correct' | 'penalties_applied'>> & { id?: string };
 export type AttemptAnswerInsert = Omit<AttemptAnswer, 'id' | 'created_at' | 'block_number' | 'selected_option'>
   & Partial<Pick<AttemptAnswer, 'block_number' | 'selected_option'>> & { id?: string };
+export type UserTopicDifficultyInsert = Omit<UserTopicDifficulty, 'id' | 'created_at' | 'error_count' | 'attempt_count' | 'mastery_streak' | 'last_seen_at'>
+  & Partial<Pick<UserTopicDifficulty, 'error_count' | 'attempt_count' | 'mastery_streak' | 'last_seen_at'>> & { id?: string };
 
 /* ------------------------------------------------------------------ */
 /* Schema tipado para o supabase-js                                    */
@@ -189,6 +208,12 @@ export interface Database {
           { foreignKeyName: 'attempt_answers_question_id_fkey'; columns: ['question_id']; referencedRelation: 'questions'; referencedColumns: ['id'] },
         ];
       };
+      user_topic_difficulties: {
+        Row: UserTopicDifficulty;
+        Insert: UserTopicDifficultyInsert;
+        Update: Partial<UserTopicDifficultyInsert>;
+        Relationships: [];
+      };
     };
     // V1 não tem views nem funções: objetos vazios satisfazem o GenericSchema
     // do supabase-js (Record<string, GenericView/Function>).
@@ -229,6 +254,10 @@ export interface SeedExam {
   slug: string;
   title: string;
   exam_type: ExamType;
+  /** Opcional (default 'fixed'): 'official' | 'difficulty_drill' para gerados. */
+  mode?: ExamMode;
+  /** Opcional (default true): false desabilita a passada de descarte. */
+  allow_discard?: boolean;
   duration_minutes: number;
   questions: SeedQuestion[];
 }

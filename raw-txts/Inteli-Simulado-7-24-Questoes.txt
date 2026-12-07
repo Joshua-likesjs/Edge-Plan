@@ -1,0 +1,365 @@
+﻿Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+GABARITANDO A INTELI · SIMULADO 7 · ENSAIO DO FORMATO 2027
+
+Simulado 7 — A Prova Geral
+120 minutos · responda 20 · descarte 4 · recortes integrais dos cadernos oficiais 2022.1 a 2025 · todas as 24 questões inéditas para você ·
+treze capítulos numa prova só
+
+REGRAS DA SIMULAÇÃO · FORMATO 2027 + PROTOCOLO DE DUAS PASSADAS
+1. Cronômetro de 120 minutos — o tempo real do dia 18/10. Ao terminar a primeira passada, anote o tempo antes de seguir para a
+verificação.
+
+2. 24 questões em 4 blocos (8 + 6 + 6 + 4). Em cada bloco, responda todas menos uma e marque um X na coluna de descarte do cartão
+abaixo.
+
+3. PASSADA 1 (esperada: 50–65 min): ritmo natural. Travou numa questão? Não insista — deixe para a Passada 2 ou jogue pro X.
+
+4. PASSADA 2 (a sobra TODA): refaça a aritmética em ordem diferente, teste a magnitude e confira se o seu número não é placa de
+distrator. Ontem ficaram 45 minutos no banco pela segunda vez seguida — e custaram 2–3 questões. Não entregue com tempo no
+banco.
+
+5. O X vai na questão que você tentou e não quebrou — não na que apenas assusta. E quando sobrar tempo, volte para as suas X: as
+três de ontem (7, 13 e 18) eram território sabido que quebrou no meio do caminho — segunda visita derruba esse tipo de porta.
+
+6. Calculadora analógica simples e rascunho liberados, como no dia da prova.
+
+7. Nas questões de 2024 e 2025 as alternativas vêm sem letras: conte de cima para baixo (1ª = A, ..., 5ª = E).
+
+8. Marque o cartão-resposta e confira o gabarito (última página) somente ao terminar as DUAS passadas.
+
+9. Report ao tutor: as 24 casas do cartão (letra ou X) + tempo da Passada 1 + tempo total + erros pegos na Passada 2 + quais das
+quatro da revanche você quebrou (21, 22, 23 e 24) + para onde foi a sobra (segunda visita nas X ou banco parado).
+
+Cartão-resposta (marque exatamente 1 X por bloco)
+BLOCO 1 · responda 7 · descarte 1 BLOCO 3 · responda 5 · descarte 1
+
+Nº A B C D E X Nº A B C D E X
+1 15
+
+2 16
+
+3 17
+
+4 18
+
+5 19
+
+6 20
+
+7 BLOCO 4 · responda 3 · descarte 1
+8 Nº A B C D E X
+
+21
+BLOCO 2 · responda 5 · descarte 1
+
+Nº A B C D E X 22
+
+9 23
+
+10 24
+
+11
+
+12
+
+13
+
+14
+
+Composição desta prova
+24 questões reais (2022.1 a 2025) no desenho exato do edital 2027 — e nenhuma repetida: nada dos seis simulados anteriores, nada do
+ataque de erradas. É a prova mais larga da série, do jeito que você pediu — treze capítulos diferentes numa sentada só. Os Blocos 1 e 2
+trazem o chão leve de sempre (estatística, conjuntos, sistemas, progressões, combinatória, bases, matrizes), mas sem porcentagem e
+sem regra de três: o banco oficial delas se esgotou, então o aquecimento hoje é outro — e é exatamente esse o teste, porque as X de
+ontem (7 e 13) também eram chão leve. O Bloco 3 é o Volume 3 puro, sem tema que concentre o ataque. E o Bloco 4 é a revanche: a 21 é
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+irmã direta do robô que derrubou você ontem (ângulo entre trajetórias — o decoder tan θ = (m₂−m₁)/(1+m₁m₂) que está na sua mesa); a
+22 é irmã do jogo de tiro que você quebrou ontem à noite; e fecham as duas cadeias cabulosas — o índice INTL em x⁴ e a equação com
+raízes, as duas famosas de 2025 que ainda não cruzaram o seu caminho.
+
+O TERMÔMETRO DA PROVA GERAL — O QUE ESTÁ SENDO TESTADO
+Três números saem desta prova. O piso em prova larga: você nunca misturou treze capítulos numa sentada — se as 17 genuínas
+seguram num chão sem o aquecimento de sempre, o colchão de 4–6 questões sobre a linha de aprovação é real no dia 18. A revanche:
+quantas das quatro do Bloco 4 caem com os decoders instalados e ninguém por perto — a 21 usa o mesmo decoder da 22 de ontem, a
+22 repete o cenário que você já quebrou uma vez. A sobra: o relógio hoje não mede velocidade, mede destino — 45 minutos no banco
+duas vezes seguidas é o hábito que esta prova vem quebrar: a sobra volta pras X ou morre no banco, e o report pergunta qual dos dois
+aconteceu. Aviso de estoque: este é o último simulado 100% inédito — restam 17 questões virgens no banco oficial e a circunferência
+está seca desde o Sim 5; os próximos misturam re-exposição das que caíram, e re-exposição marcada é treino, não repetição.
+
+BLOCO 1 · 8 QUESTÕES · RESPONDA 7 · DESCARTE 1
+Aquecimento sem o aquecimento de sempre: o banco oficial de porcentagem e regra de três se esgotou — hoje o chão leve é estatística,
+conjuntos, sistemas lineares, progressões e bases numéricas. É o MESMO tipo de chão das 7 e 13 que você Xou ontem. Velocidade de cruzeiro
+e zero quebra em território sabido: 4+ acertos aqui mandam você para a trilha alta.
+
+QUESTÃO 1 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 2 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 3 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 4 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 5 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 6 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 7 Bloco 1 · 5 pontos
+
+QUESTÃO 8 Bloco 1 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+BLOCO 2 · 6 QUESTÕES · RESPONDA 5 · DESCARTE 1
+Trilha alta: progressões de novo, combinatória em dose dupla, bases, matrizes e a primeira função quadrática — Blocos 1 e 2 têm MAIOR peso
+na nota final. É o território que sustenta o seu piso de 17: erro aqui custa dobrado, e é aqui que a sobra do relógio precisa trabalhar.
+
+QUESTÃO 9 Bloco 2 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 10 Bloco 2 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 11 Bloco 2 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 12 Bloco 2 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 13 Bloco 2 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 14 Bloco 2 · 5 pontos
+
+BLOCO 3 · 6 QUESTÕES · RESPONDA 5 · DESCARTE 1
+O meio pesado: geometria plana, função quadrática, exponencial, geometria analítica em dose dupla e raciocínio lógico — Volume 3 puro,
+sem tema que concentre o ataque. É a ponte: se as 17 genuínas aguentam uma prova larga destas, o colchão para o dia 18 é real.
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 15 Bloco 3 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 16 Bloco 3 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 17 Bloco 3 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 18 Bloco 3 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 19 Bloco 3 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 20 Bloco 3 · 5 pontos
+
+BLOCO 4 · 4 QUESTÕES · RESPONDA 3 · DESCARTE 1
+A REVANCHE: a 21 é irmã direta do robô que derrubou você ontem (ângulo entre trajetórias — decoder tan θ = (m₂−m₁)/(1+m₁m₂) na mesa); a
+22 é irmã do jogo de tiro que você quebrou ontem à noite (mesmo cenário, outro alvo); e fecham as duas cadeias cabulosas — o índice INTL
+em x⁴ e a equação com raízes. Quatro decoders, zero colchão, ninguém por perto.
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 21 Bloco 4 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 22 Bloco 4 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 23 Bloco 4 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+QUESTÃO 24 Bloco 4 · 5 pontos
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10
+
+
+
+Gabaritando a Inteli · Eixo Prova SIMULADO 7 · 120 MIN · 4 BLOCOS
+
+GABARITANDO A INTELI · SIMULADO 7 · DESEMPENHO
+
+Gabarito — Simulado 7 · A Prova Geral
+Só confira depois das DUAS passadas e do cartão-resposta marcado.
+
+Nº Resposta Bloco Tema Revise em
+
+1 B 1 CAP 3 · Estatística: Média, Mediana e Moda Volume 1 · pág. 27
+
+2 A 1 CAP 3 · Estatística: Média, Mediana e Moda Volume 1 · pág. 27
+
+3 C 1 CAP 4 · Conjuntos e Diagramas de Venn Volume 1 · pág. 35
+
+4 D 1 CAP 5 · Sistemas de Equações Lineares Volume 1 · pág. 41
+
+5 B 1 CAP 5 · Sistemas de Equações Lineares Volume 1 · pág. 41
+
+6 C 1 CAP 6 · Progressões: PA e PG Volume 1 · pág. 47
+
+7 B 1 CAP 6 · Progressões: PA e PG Volume 1 · pág. 47
+
+8 C 1 CAP 9 · Sistemas de Numeração e Bases Volume 2 · pág. 79
+
+9 A 2 CAP 6 · Progressões: PA e PG Volume 1 · pág. 47
+
+10 A 2 CAP 7 · Análise Combinatória Volume 2 · pág. 61
+
+11 A 2 CAP 7 · Análise Combinatória Volume 2 · pág. 61
+
+12 B 2 CAP 9 · Sistemas de Numeração e Bases Volume 2 · pág. 79
+
+13 B 2 CAP 10 · Matrizes Volume 2 · pág. 87
+
+14 C 2 CAP 11 · Função Quadrática Volume 2 · pág. 95
+
+15 C 3 CAP 12 · Geometria Plana Volume 2 · pág. 104
+
+16 B 3 CAP 11 · Função Quadrática Volume 2 · pág. 95
+
+17 A 3 CAP 13 · Função Exponencial e Logarítmica Volume 3 · CAP13
+
+18 E 3 CAP 15 · Geometria Analítica: pontos, retas e circunferências Volume 3 · CAP15
+
+19 C 3 CAP 15 · Geometria Analítica: pontos, retas e circunferências Volume 3 · CAP15
+
+20 D 3 CAP 18 · Raciocínio Lógico Matemático Volume 3 · CAP18
+
+21 E 4 CAP 14 · Trigonometria Volume 3 · CAP14
+
+22 C 4 CAP 15 · Geometria Analítica: pontos, retas e circunferências Volume 3 · CAP15
+
+23 C 4 CAP 11 · Função Quadrática Volume 2 · pág. 95
+
+24 E 4 CAP 13 · Função Exponencial e Logarítmica Volume 3 · CAP13
+
+Como pontuar
+Nota = acertos entre as 20 respondidas × 5 (máximo 100). Questões descartadas (X) não pontuam e não erram. Marcar um bloco inteiro
+sem X = 1 questão CORRETA desconsiderada + penalização (item 5.1.1 do edital 2027). Na prova real os blocos 1 e 2 têm peso MAIOR e a
+trilha alta paga mais por questão — trate cada erro do Bloco 1 como evento caro.
+As quatro casas da revanche no cartão: 21, 22, 23 e 24. Conte quantas quebrou — e diga qual das duas cadeias (INTL x⁴ e equação com
+raízes) abriu primeiro.
+Report ao tutor: as 24 casas do cartão (letra ou X) + tempo da Passada 1 + tempo total + erros pegos na Passada 2 + quais das quatro da
+revanche caíram + para onde foi a sobra. Depois do report: 15/10 revisão de erradas · 16–17 descanso e logística (calculadora reserva,
+teste do ambiente) · 18/10 PROVA.
+
+a prova geral · treze capítulos numa prova só · cadernos oficiais 2022–2025 PROVA 18/10

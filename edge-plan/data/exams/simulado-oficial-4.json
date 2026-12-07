@@ -1,0 +1,848 @@
+{
+  "slug": "simulado-oficial-4",
+  "title": "Simulado Oficial 4 — Formato Edital 2027 (24 questões · 4 blocos)",
+  "exam_type": "simulado",
+  "mode": "official",
+  "allow_discard": true,
+  "duration_minutes": 90,
+  "questions": [
+    {
+      "external_code": "INTELI-2022-1-S1-Q17",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2"
+      ],
+      "statement_md": "Uma estudante de algoritmos precisa escrever um programa que, ao receber quatro valores distintos, identifique o maior valor numérico entre os quatro dados. Para isso, ela deverá fazer comparações entre dois valores por vez. Após cada comparação, é possível saber qual é o maior e qual é o menor dos dois valores comparados.\n\nPara garantir que o sistema dela sempre retorne corretamente ao maior valor, o mínimo de comparações necessárias corresponde a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2."
+        },
+        {
+          "key": "B",
+          "text_md": "3."
+        },
+        {
+          "key": "C",
+          "text_md": "4."
+        },
+        {
+          "key": "D",
+          "text_md": "6."
+        },
+        {
+          "key": "E",
+          "text_md": "24."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "PágPáingiana 1 384"
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q15",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 8",
+        "CAP 11"
+      ],
+      "statement_md": "Phishing é uma técnica fortemente utilizada para enganar usuários, cuja intenção é obter informações confidenciais, como CPF, senhas e números de cartões. Um esquema bastante comum consiste em registrar sites com domínios parecidos aos originais e, neles, é feita a alteração de uma letra ou a adição de um caractere. Diante desses sites maliciosos, as pessoas acreditam acessar os domínios corretos, porém a eles são enviados milhares de e-mails com links.\n\nComo a interface dos sites falsos é muito parecida com a dos domínios originais, o usuário acredita na idoneidade da plataforma, porém todas as informações registradas por ele são enviadas para um computador que armazenará e disponibilizará essas informações a terceiros. Portanto, para adicionar segurança e proteção aos seus usuários, é natural que provedores de e-mail se organizem de modo a detectar automaticamente mensagens relacionadas a esquemas de phishing como spam.\n\nConsidere que os provedores tenham 98% de probabilidade de detectar um e-mail malicioso antes de ele chegar ao usuário e que, se esse e-mail conseguir contornar a proteção do provedor, a chance de o usuário abri-lo e divulgar suas informações pessoais seja de 90%. Dessa forma, pode-se afirmar que a probabilidade de o usuário receber um e-mail de phishing, sem este ser detectado como spam, e divulgar suas informações pessoais é de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1,8%."
+        },
+        {
+          "key": "B",
+          "text_md": "2%."
+        },
+        {
+          "key": "C",
+          "text_md": "2,22%."
+        },
+        {
+          "key": "D",
+          "text_md": "88,2%."
+        },
+        {
+          "key": "E",
+          "text_md": "92%."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q03",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1"
+      ],
+      "statement_md": "Um estabelecimento de ensino oferece a seus alunos três opções de curso: robótica (R), desenvolvedor de games (DG) e multimídia (M). Ao se matricular, o aluno deve optar por uma, duas ou pelas três opções disponíveis. A\nquantidade de alunos matriculados está indicada neste quadro:\n\nOpções de curso Quantidade de alunos\nR 46\n\nDG 69\nM 46\n\nR e DG 19\nDG e M 18\nM e R 16\n\nR, DG e M 12\n\nDessa forma, os alunos, ao se matricularem, além das opções escolhidas, devem informar o gênero com o qual se identificam, por exemplo, neutro, masculino ou feminino. No quadro a seguir, está indicada a porcentagem de alunos desse estabelecimento conforme o gênero com o qual se identificam:\n\nGênero Porcentagem\nNeutro 5%\n\nMasculino 60%\nFeminino 35%\n\nNesse estabelecimento, pode-se afirmar que a quantidade de alunos que informou se identificar com o gênero feminino corresponde a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "120."
+        },
+        {
+          "key": "B",
+          "text_md": "72."
+        },
+        {
+          "key": "C",
+          "text_md": "70."
+        },
+        {
+          "key": "D",
+          "text_md": "42."
+        },
+        {
+          "key": "E",
+          "text_md": "6."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "PágPiángain 3a | 5"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q14",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 11",
+        "CAP 2"
+      ],
+      "statement_md": "Uma grande integralização entre o campo estatístico e o machine learning é a criação de bibliotecas, como a scikit-learn, para Python, que possibilita algoritmos capazes de realizar a regressão linear. Ou seja, são criados códigos que quantificam e interpretam uma relação existente entre uma ou mais variáveis dependentes com uma variável independente.\n\nPara precificar terrenos de um condomínio particular que será construído, utilizou-se uma modelagem matemática por meio da regressão linear de valores referentes aos preços a partir do preço por metro quadrado da região. O gráfico expressa o preço futuro f(x) do terreno, em reais, em função de sua metragem, x, em metros quadrados, representada por f (x) = 1 400x – 14 000.\n\nNo escritório de vendas do referido condomínio, está catalogado um terreno com 300 m² cujo preço para venda atual é\nde R$ 350 000,00. Fazendo uma estimativa a partir da função obtida pela regressão linear, o preço desse terreno terá\numa variação percentual igual a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "+ 24% em relação à precificação catalogada."
+        },
+        {
+          "key": "B",
+          "text_md": "+ 20% em relação à precificação catalogada."
+        },
+        {
+          "key": "C",
+          "text_md": "+ 16% em relação à precificação catalogada."
+        },
+        {
+          "key": "D",
+          "text_md": "– 20% em relação à precificação catalogada."
+        },
+        {
+          "key": "E",
+          "text_md": "– 24% em relação à precificação catalogada."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q26",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2",
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Os mecanismos de busca estão cada vez mais rápidos e precisos. São algoritmos que, por meio de engenharias sofisticadas, rastreiam páginas Web e as indexam a grandes bases de dados.\nQuando solicitados, a partir de algum termo ou palavra-chave de busca, ranqueiam certo número delas. Para que os mecanismos sejam ágeis, os dados na base precisam estar ordenados por critérios definidos pelo desenvolvedor.\n\nExistem vários métodos de ordenação que se diferenciam pela rapidez, ou pela robustez, ou pelo uso de memória etc. Diante dessas informações, suponha que um mecanismo de busca, ao realizar a ordenação de uma quantidade 𝑛 de elementos, consiga realizar 𝑛2 operações no pior caso, e 𝑛 · 𝑙𝑜𝑔𝑛 operações no melhor caso.\n\nEm uma lista com 1.000.000 de elementos, a razão entre a quantidade de operações no pior caso e a quantidade de operações no melhor caso é um número:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "igual a 10"
+        },
+        {
+          "key": "B",
+          "text_md": "igual a 105"
+        },
+        {
+          "key": "C",
+          "text_md": "entre 104 e 105"
+        },
+        {
+          "key": "D",
+          "text_md": "entre 105 e 106"
+        },
+        {
+          "key": "E",
+          "text_md": "entre 106 e 107"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: No pior caso, a quantidade de operações será: (106)2 = 1012\nNo melhor caso, a quantidade de operações será: 106 ∙ 𝑙𝑜𝑔106  =  106 ∙ 6 ∙ 𝑙𝑜𝑔10 =  6 ∙ 106 1012 106\nRazão: 𝑟 = ≅ 1,67 ∙ 105 ⇒ 105 < 𝑟 < 106.\n6∙106 =\n6"
+    },
+    {
+      "external_code": "INTELI-2022-1-S1-Q09",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3",
+        "CAP 8"
+      ],
+      "statement_md": "Uma jovem investidora, pensando em expandir seus negócios, decide estudar um pouco sobre criptomoedas. Essas moedas digitais são compradas e vendidas em todo o mundo por meio de um sistema eletrônico, no entanto seus valores são muito oscilantes ao longo do dia.\nPensando nisso, a investidora decidiu analisar os valores máximos atingidos por uma criptomoeda a cada duas horas ao longo de um dia.\n\nHora 2 4 6 8 10 12 14 16 18 20 22 24\nValor máximo da\n\ncriptomoeda em reais (R$) 6,68 6,62 6,55 6,54 6,62 6,66 6,74 6,65 6,86 6,94 6,92 6,98\n\nDiante dessas informações, a mediana dos valores máximos da criptomoeda apresentados nessa tabela corresponde a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "R$ 6,62."
+        },
+        {
+          "key": "B",
+          "text_md": "R$ 6,66."
+        },
+        {
+          "key": "C",
+          "text_md": "R$ 6,67."
+        },
+        {
+          "key": "D",
+          "text_md": "R$ 6,70."
+        },
+        {
+          "key": "E",
+          "text_md": "R$ 6,73."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-S1-Q22",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3"
+      ],
+      "statement_md": "Certa empresa foi contratada para avaliar três marcas de telefones celulares quanto à qualidade e à\ndurabilidade de cada uma. Para isso, foram selecionados cinco exemplares de aparelhos de cada marca e foram registrados a quantidade de dias de funcionamento contínuo que seriam necessários até o aparelho apresentar seu primeiro defeito. Veja os dias de funcionamento contínuo de cada exemplar:\n\nExemplar 01 Exemplar 02 Exemplar 03 Exemplar 04 Exemplar 05\nOrange 519 481 475 492 528\n\nSumsang 513 517 466 489 500\nMotorallo 504 500 480 471\n\nDessa forma, será considerada a melhor marca aquela que obtiver a maior média de dias de funcionamento contínuo sem apresentar defeito.\n\nO exemplar 05 da marca Motorallo começou a ser testado, mas ainda não apresentou seu primeiro defeito. Quantos dias, no mínimo, deve durar o período total de teste desse aparelho para que a Motorallo seja considerada a melhor entre as três?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "529."
+        },
+        {
+          "key": "B",
+          "text_md": "530."
+        },
+        {
+          "key": "C",
+          "text_md": "531."
+        },
+        {
+          "key": "D",
+          "text_md": "540."
+        },
+        {
+          "key": "E",
+          "text_md": "541."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "PáPgáigninaa  2443"
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q05",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3",
+        "CAP 17",
+        "CAP 2"
+      ],
+      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nCom média de 50 Mbps, conexão 5G nos EUA perde para nações asiáticas\n\nRecentes análises da qualidade de conexão da tecnologia 5G evidenciaram disparidades entre nações desenvolvidas. Os EUA apresentaram uma média de velocidade de download consideravelmente menor que de países como a Arábia Saudita e a Coreia do Sul, por exemplo.\n\nDe acordo com o estudo apresentado pela OpenSignal, empresa de análise e estatística de tecnologia, as melhores métricas foram registradas principalmente na Ásia e no Oriente Médio.\n\nComparação da velocidade de download no 4G e no 5G\n\nDisponível em: https://olhardigital.com.br/2020/08/27/noticias/com-media-de-50-mbps-conexao-5g-\nnos-eua-perde-para-nacoes-asiaticas/. Acesso em: 30 mar. 2022.\n\nComparando-se os diversos países apresentados no gráfico, qual é, aproximadamente, a média aritmética entre as velocidades de download (em Mbps) para a tecnologia 5G?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "5,2."
+        },
+        {
+          "key": "B",
+          "text_md": "38."
+        },
+        {
+          "key": "C",
+          "text_md": "161."
+        },
+        {
+          "key": "D",
+          "text_md": "180."
+        },
+        {
+          "key": "E",
+          "text_md": "232."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q52",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Você submeteu uma nova mensagem ao algoritmo de análise e recebeu um resultado positivo. Qual é a probabilidade de a mensagem ser spam?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,29"
+        },
+        {
+          "key": "B",
+          "text_md": "0,33"
+        },
+        {
+          "key": "C",
+          "text_md": "0,37"
+        },
+        {
+          "key": "D",
+          "text_md": "0,41"
+        },
+        {
+          "key": "E",
+          "text_md": "0,45"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: 𝑃(+ | 𝑠𝑝𝑎𝑚) × 𝑃(spam)\n𝑃(spam | +) = =\n𝑃(+) 80% × 15% 80 × 15\n𝑃(spam | +) = = ≅ 0,41 80% × 15% + 20% × (100 − 15)% 80 × 15 + 20 × 85"
+    },
+    {
+      "external_code": "INTELI-2024-Q06",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "Para liberar espaço em seu smartphone, um usuário decide contratar um serviço de armazenamento em nuvem. O serviço a ser contratado deverá comportar 16.384 fotos e 2.048 vídeos, considerando que cada foto possui um tamanho médio de 4 MB e cada vídeo possui um tamanho médio de 16 MB. Sabendo-se que 1 GB = 210 MB, o serviço de armazenamento em nuvem contratado deverá ter, pelo menos:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "18 GB"
+        },
+        {
+          "key": "B",
+          "text_md": "42 GB"
+        },
+        {
+          "key": "C",
+          "text_md": "96 GB"
+        },
+        {
+          "key": "D",
+          "text_md": "128 GB"
+        },
+        {
+          "key": "E",
+          "text_md": "264 GB"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Para facilitar as contas, note que o número de fotos e vídeos é uma potência de 2: • Fotos: 16.384 = 214 ⇒ Tamanho: 214 × 22 = 216 MB\n• Vídeos: 2.048 = 211 ⇒ Tamanho: 211 × 24 = 215 MB\nSomando: 216 + 215 (216 + 215) MB = (\n210 ) GB = (26 + 25) GB = 96 GB"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q20",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "É no disco rígido que fica armazenada a maioria dos arquivos usados em um computador. Atualmente, os discos rígidos podem ser de duas tecnologias, chamadas HDD e SSD. Leia, a seguir, um pequeno texto sobre as diferenças entre elas.\n\nQual é a diferença entre SSD e HDD?\n\nSSDs são dispositivos de armazenamento de dados mais recentes e rápidos. Assim como as\nHDDs, elas podem conter terabytes de dados, mas, ao contrário das HDDs, todos os dados em uma SSD podem ser acessados instantaneamente. Isso significa que, com uma SSD, você pode carregar arquivos grandes em segundos em vez de minutos.\n(...)\nEm uma HDD típica, a cópia de um arquivo grande, como um filme ou um projeto de design gráfico, é feita a uma taxa relativamente comum de 15 MB/s. Uma SSD SATA pode copiar o mesmo arquivo a 500 MB/s, enquanto uma SSD NVMe mais recente atinge velocidades de 3.500 MB/s, ou seja, 3,5 GB por segundo.\n\nDisponível em :https://www.avg.com/pt/signal/ssd-hdd-which-is-best. Acesso em 22 ago. 2022 (Adaptado).\n\nBeatriz tinha em seu laptop um HDD. Com essa tecnologia mais antiga, ela fez a cópia de determinado arquivo em 4 minutos. Contudo, buscando maiores velocidades, ela fará a substituição de seu HDD por um SSD SATA.\n\nPara fazer a cópia desse mesmo arquivo, utilizando o novo dispositivo de armazenamento de dados e considerando as velocidades médias apresentadas no texto, o tempo esperado será de, aproximadamente,",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 segundo."
+        },
+        {
+          "key": "B",
+          "text_md": "7 segundos."
+        },
+        {
+          "key": "C",
+          "text_md": "12 segundos."
+        },
+        {
+          "key": "D",
+          "text_md": "15 minutos."
+        },
+        {
+          "key": "E",
+          "text_md": "133 minutos."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q29",
+      "chapter_code": "CAP 10",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 10"
+      ],
+      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nUm uso bem comum em aplicativos de edição de imagem é o de filtros para intensificar determinadas cores. Os filtros são matrizes numéricas 3 x 3 que são aplicados a cada um dos pixels de uma imagem para gerar o resultado com o efeito desejado. Ou seja:\n\nnovo pixel = pixel × filtro\n\nSe o filtro tem por objetivo intensificar uma das cores primárias (vermelho, verde ou azul), ele será representado através de uma matriz diagonal, como no exemplo abaixo, que intensificará a cor vermelha quando aplicado a uma imagem:\n\n1,5 0 0\n𝑓𝑖𝑙𝑡𝑟𝑜 = [ 0 1 0]\n\n0 0 1\n\nConsiderando o filtro acima, e um pixel de cor [𝟏𝟎𝟎 𝟖𝟎 𝟔𝟎], qual seria a cor do pixel resultante?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "[100  80 60]"
+        },
+        {
+          "key": "B",
+          "text_md": "[150   80 60]"
+        },
+        {
+          "key": "C",
+          "text_md": "[150 120 90]"
+        },
+        {
+          "key": "D",
+          "text_md": "[150    0     0]"
+        },
+        {
+          "key": "E",
+          "text_md": "[1,5    1      1]"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Basta multiplicar as matrizes 1,5 0 0 [100 80 60] ∙ [ 0 1 0] = [150 80 60] 0 0 1"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q21",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "A OpenAI é uma empresa que explora conceitos de manipulação da linguagem humana, desenvolvendo modelos chamados de Generative Pre-Training Transformer (GPT).\n\nO GPT-3, algoritmo mais atual da empresa, é capaz de produzir textos muito semelhantes àquilo que os seres humanos conseguem, sendo possível utilizá-lo para diálogo com o homem, para escrever artigos científicos, notícias e até mesmo induzir o algoritmo à produção de fake news.\n\nEssa capacidade é resultado do treinamento da inteligência artificial, que foi submetida à análise de, aproximadamente, 43 terabytes de texto.\n\nA título de comparação, uma versão textual da Bíblia possui apenas 4 megabytes. Dessa forma, considerando que um terabyte possua 1012 bytes e um megabyte possua 106 bytes, pode-se afirmar que a GPT-3 foi treinada por um material",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 075 vezes maior que a Bíblia."
+        },
+        {
+          "key": "B",
+          "text_md": "3 900 vezes maior que a Bíblia."
+        },
+        {
+          "key": "C",
+          "text_md": "1 000 000 vezes maior que a Bíblia."
+        },
+        {
+          "key": "D",
+          "text_md": "3 900 000 vezes maior que a Bíblia."
+        },
+        {
+          "key": "E",
+          "text_md": "10 750 000 vezes maior que a Bíblia."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "PPáággininaa | 2 411"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q22",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "Um CD antigo, gravado em formato de áudio (com arquivos .wav sem compactação), era capaz de armazenar 720 MB de dados, o que correspondia a, aproximadamente, 64 minutos de música.\n\nNa época do lançamento, esses valores eram quase impensáveis para um mundo que vinha do disquete. Ademais, a velocidade de leitura era bem maior do que a dos outros meios de armazenamento removíveis da época.\n\nPara que a música desse CD possa tocar sem interrupções, a capacidade de leitura de dados, em KB por segundo, do leitor\nótico deverá ser de: (Use: 1 MB = 1 000 KB)",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "no mínimo, 187,5 KB por segundo."
+        },
+        {
+          "key": "B",
+          "text_md": "no máximo, 187,5 KB por segundo."
+        },
+        {
+          "key": "C",
+          "text_md": "no mínimo, 11 250 KB por segundo."
+        },
+        {
+          "key": "D",
+          "text_md": "no máximo, 11 250 KB por segundo."
+        },
+        {
+          "key": "E",
+          "text_md": "no mínimo, 200 KB por segundo."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "PPáággiinnaa | 2 423"
+    },
+    {
+      "external_code": "INTELI-2024-Q39",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 7"
+      ],
+      "statement_md": "Em uma feira de inovação tecnológica, há um setor que contém 8 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 8 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há uma outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma:\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor é:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "360"
+        },
+        {
+          "key": "B",
+          "text_md": "240"
+        },
+        {
+          "key": "C",
+          "text_md": "70"
+        },
+        {
+          "key": "D",
+          "text_md": "60"
+        },
+        {
+          "key": "E",
+          "text_md": "15"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução:   x x x x x x x x\nListando as possíveis disposições nos estandes, x x x x vemos que há 15 configurações     x x x x x x  x x x x   x x\nObservação: Existe uma forma de determinar este valor, x x    x x sem listar. Essa solução é feita na prova P43. x x     x x x x  x x x x   x x\nPermutando as startups: 4! = 24  x x    x x x x  x x x x   x x\nUsando o princípio multiplicativo: 15 × 24 = 360    x x  x x"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q23",
+      "chapter_code": "CAP 9",
+      "block_number": 3,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "Telas flexíveis são realmente uma tecnologia inovadora, mas está surgindo uma tecnologia ainda mais surpreendente: telas que se esticam ou se retraem, permitindo a criação de imagens em relevo. A novidade foi apresentada na Global Tech Korea 2021 e promete revolucionar a experiência do usuário com a projeção de imagens.\n\nComo nas telas convencionais de OLED ou em outras tecnologias que produzem imagens por meio de emissão luminosa, os controladores de vídeo trabalham com o padrão de cores RGB, que utiliza o sistema hexadecimal em sua representação.\n\nNesse sistema de cores, cada dois dígitos representam a intensidade de luz vermelha, verde ou azul, nessa ordem. A cor mostarda, por exemplo, é representada por FFDB58, que, numa representação no sistema de numeração decimal, traduz-\nse por uma terna com valores (255, 219, 88), pois:\n\n(FF)16 = (15 161 + 15 160)10 = (240 + 15)10 = (255)10\n\n(DB)16 = (13 161 + 11 160)10 = (208 + 11)10 = (219)10\n\n(58)16 = (5 161 + 8 160)10 = (80 + 8)10 = (88)10\n\nPara isso, é utilizada uma correspondência entre os dígitos da base hexadecimal com os números da base decimal.\n\nHex (16n) 0 1 2 3 4 5 6 7 8 9 A B C D E F\nDec (10n) 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n\nCom base nessas informações, como seria a representação decimal da cor lightskyblue, que é um tom de azul, cuja representação hexadecimal é 87CEFA?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "(15, 26, 25)."
+        },
+        {
+          "key": "B",
+          "text_md": "(87, 35, 61)."
+        },
+        {
+          "key": "C",
+          "text_md": "(87, 1214, 1510)."
+        },
+        {
+          "key": "D",
+          "text_md": "(135, 206, 250)."
+        },
+        {
+          "key": "E",
+          "text_md": "(152, 255, 102)."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "PPáággiinnaa | 2 435"
+    },
+    {
+      "external_code": "INTELI-2022-1-S3-Q07",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13"
+      ],
+      "statement_md": "No âmbito do desenvolvimento de jogos digitais, mais especificamente no que se refere ao level design dentro de games multijogadores, há uma preocupação em que o jogador evolua cada vez mais devagar, sendo necessários mais pontos de experiência a cada novo nível atingido. De modo simplório, pode-se afirmar que é mais fácil subir 5 níveis no início de um jogo do que subir 1 nível quando se está mais próximo do fim. Para isso, um bom método de evolução e capaz de romper com a linearidade de evolução é o uso do logaritmo para calcular a quantidade de experiência necessária para subir de nível.\n\nA título de exemplificação, considere uma função descrita como f(x) = x + x  log(x) , em que f(x) é a quantidade de experiência necessária para evoluir e x é o nível do jogador.\n\nDessa forma, pode-se afirmar que a diferença de experiência necessária para subir do nível 1 000 e para subir do nível 100 é de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "900."
+        },
+        {
+          "key": "B",
+          "text_md": "2 700."
+        },
+        {
+          "key": "C",
+          "text_md": "3 000."
+        },
+        {
+          "key": "D",
+          "text_md": "3 700."
+        },
+        {
+          "key": "E",
+          "text_md": "9 000."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "PPáággiinnaa | 7 13"
+    },
+    {
+      "external_code": "INTELI-2025-Q50",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 9",
+        "CAP 1"
+      ],
+      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n|log(3𝑥)| + 𝑥 = 0\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação. Sendo assim, o que podemos afirmar sobre esta equação?\n\nObs: log 𝑥 representa o logaritmo de 𝑥 na base 10.\n\nOpções:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Não existe solução real"
+        },
+        {
+          "key": "B",
+          "text_md": "Existe exatamente uma solução real"
+        },
+        {
+          "key": "C",
+          "text_md": "Existem exatamente duas soluções reais"
+        },
+        {
+          "key": "D",
+          "text_md": "Existem exatamente 6 soluções reais"
+        },
+        {
+          "key": "E",
+          "text_md": "Existem infinitas soluções reais"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Pela condição de existência de logaritmos, 𝑥 > 0. Como |log(3𝑥)| ≥ 0, temos\n|log(3𝑥)| + 𝑥 > 0\nLogo, não existe solução real para a equação"
+    },
+    {
+      "external_code": "INTELI-2025-Q02",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Uma corretora de valores utiliza modelos automatizados para estimar o preço de fechamento das ações ao longo do dia, através de funções matemáticas. Para a ação\nINTE3, o preço de fechamento 𝑷 é dado pela seguinte função:\n\n𝑃 = −0,01𝑣2 + 4𝑣 + 100,\n\nonde v é o volume de transações realizadas, em milhares de ações. Por exemplo, se em um dia foram realizadas 50 mil transações, o preço de fechamento estimado é de:\n\n𝑃 = −0,01 × 502 + 4 × 50 + 100 = 275,00\n\nSe o preço de fechamento ao final do dia foi estimado em 𝐑$ 𝟓𝟗, 𝟎𝟎, qual foi o volume de transações (em milhares de ações)?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "400"
+        },
+        {
+          "key": "B",
+          "text_md": "410"
+        },
+        {
+          "key": "C",
+          "text_md": "420"
+        },
+        {
+          "key": "D",
+          "text_md": "430"
+        },
+        {
+          "key": "E",
+          "text_md": "440"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Substituindo na expressão 𝑃 = 59 59 = −0,01𝑣2 + 4𝑣 + 100 ⇒\n⇒ 0,01𝑣2 − 4𝑣 − 41 = 0 ⇒\n⇒ 𝑣 = −10 ou 𝑣 = 410\nComo o volume de transações deve ser positivo, devemos ter 410 mil transações."
+    },
+    {
+      "external_code": "INTELI-2022-1-S2-Q07",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 2"
+      ],
+      "statement_md": "No universo de problemas da computação, existem aqueles considerados intratáveis, que são caracterizados por não admitirem um algoritmo eficiente, seja pelo tempo gasto para a execução completa do programa, seja pelo espaço necessário para gerá-lo.\n\nSuponha que um algoritmo possua seu tempo de execução regido de forma exponencial. Ademais, considere que, para uma entrada numérica , o tempo de execução T(n) do programa seja T(n) = 10n, dado em milissegundos. Devido ao rápido crescimento da função exponencial, se a entrada for consideravelmente grande, o período de execução do programa pode se tornar inviável.\n\nDessa forma, considerando uma entrada n = 9, pode-se afirmar que o período de execução do programa será de, aproximadamente,",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2 dias."
+        },
+        {
+          "key": "B",
+          "text_md": "12 dias."
+        },
+        {
+          "key": "C",
+          "text_md": "28 dias."
+        },
+        {
+          "key": "D",
+          "text_md": "278 dias."
+        },
+        {
+          "key": "E",
+          "text_md": "11 574 dias."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q09",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "Um dos mecanismos de liberação de espaço de armazenamento em um celular é a busca por arquivos duplicados. Uma vez encontrado um arquivo duplicado, ele pode ser excluído para que todo o espaço que ele ocupa seja liberado.\n\nEsse processo pode ser demorado porque o software deve comparar cada arquivo com todos os outros do computador, verificando-se, assim, todos os pares de arquivos possíveis. Ademais, cada par de arquivos só precisa ser verificado uma única vez.\n\nDiante disso, considere que cada operação de comparação entre dois arquivos demanda 0,001 segundo. O tempo necessário para verificar todos os arquivos de um celular com 4.000 arquivos\né de aproximadamente:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4 s"
+        },
+        {
+          "key": "B",
+          "text_md": "8 s"
+        },
+        {
+          "key": "C",
+          "text_md": "133 min"
+        },
+        {
+          "key": "D",
+          "text_md": "266 min"
+        },
+        {
+          "key": "E",
+          "text_md": "400 min"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Para formar todos os pares de arquivos possíveis uma única vez podemos utilizar combinação simples 4000! 4000 × 3999\n𝐶4000,2 = = = 7.998.000 3998! ∙ 2! 2\nCada par demora 0,001 s, assim o tempo necessário será: 7998 7.998.000 × 0,001 = 7998 s =  min = 133,3 min 60"
+    },
+    {
+      "external_code": "INTELI-2025-Q40",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 6",
+        "CAP 7"
+      ],
+      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo 4 deles numéricos (algarismos de 0 até\n9) e 4 deles alfabéticos (26 letras maiúsculas e 26 letras minúsculas disponíveis).\n\nQual o número de hashes possíveis para que todos os caracteres numéricos sejam distintos e apareçam em ordem crescente?\n\nObservação: Uma sequência é dita crescente quando cada termo é maior que o termo anterior da sequência.\n\nExemplos de hashes válidos: AZ01C8d9, B15a8u9b, C0E1C6D7",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "14.700 × 524"
+        },
+        {
+          "key": "B",
+          "text_md": "70 × 524"
+        },
+        {
+          "key": "C",
+          "text_md": "210 × 524"
+        },
+        {
+          "key": "D",
+          "text_md": "104 × 524"
+        },
+        {
+          "key": "E",
+          "text_md": "1.440 × 524"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: I. Escolha da posição dos caracteres: 𝐶4 8!\n8 = = 70 4!4!\nII. Escolha dos algarismos: 1\n𝐶4 0!\n10 = = 210 6!4!\nIII. Ordem dos algarismos: 1 (ordem crescente)\nIV. Letras: 524\nTotal de hashes: 70 × 210 × 524 = 14.700 × 524"
+    },
+    {
+      "external_code": "INTELI-2025-Q46",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 6",
+        "CAP 7"
+      ],
+      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo todos os caracteres um algarismo de 0 até 9.\n\nQual o número de hashes possíveis em que todos os caracteres aparecem em ordem não decrescente?\n\nObservação: Dizemos que uma sequência é não decrescente quando cada termo da sequência é maior ou igual ao termo imediatamente anterior.\n\nExemplos de hashes válidos: 00123345, 23456789, 22222222",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "6.400"
+        },
+        {
+          "key": "B",
+          "text_md": "12.870"
+        },
+        {
+          "key": "C",
+          "text_md": "14.550"
+        },
+        {
+          "key": "D",
+          "text_md": "16.280"
+        },
+        {
+          "key": "E",
+          "text_md": "24.310"
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Solução: Basta definir quantas vezes aparece cada algarismo, uma vez que a ordem já está\ndefinida. Seja 𝑥𝑖  a quantidade de vezes que o algarismo 𝑖 aparece no hash, temos,\n𝑥0 + 𝑥1 + 𝑥2+. . . +𝑥9 = 8\nO número de soluções inteiras não-negativas dessa equação é: 𝑃9,8 17!\n17 = = 24.310 9!8!"
+    },
+    {
+      "external_code": "INTELI-2022-1-S1-Q15",
+      "chapter_code": "CAP 8",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 8",
+        "CAP 10"
+      ],
+      "statement_md": "Uma possibilidade de codificação e decodificação de mensagens via software ocorre a partir do produto de matrizes. Primeiramente, no processo de codificação, converte-se a mensagem para o formato matricial, utilizando o quadro de referência para conversão de mensagens, e, posteriormente, multiplica-se uma matriz aleatória pela matriz obtida, obtendo-se, dessa forma, a matriz codificada.\nA matriz aleatória gerada é armazenada no sistema para que o processo de decodificação seja possível. A mensagem será\ndecodificada ao realizar o produto entre a matriz inversa da matriz aleatória e a matriz codificada.\n\nObserve este quadro de referência de conversão de mensagens:\n\nA B C D E F G H I J\n1 2 3 4 5 6 7 8 9 10\nK L M N O P Q R S T\n\n11 12 13 14 15 16 17 18 19 20\nU V W X Y Z\n21 22 23 24 25 26\n\nSe considerarmos a matriz aleatória como:\n\n,\n\na mensagem “LUXO” pode ser codificada da seguinte forma:\n\nL U X O\n12 21 24 15\n\nA partir disso, reescreve-se a mensagem no formato matricial:\n\nA codificação ocorrerá realizando o produto da matriz aleatória pela matriz que representa a mensagem a ser codificada, resultando na seguinte matriz codificada:\n\nPor fim, para decodificá-la, basta que o receptor da mensagem multiplique a matriz inversa da matriz aleatória pela matriz codificada.\n\nConsidere a matriz aleatória A e a matriz codificada B:\n\ne\n\nDiante disso, é correto afirmar que a mensagem codificada é",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "TIRO."
+        },
+        {
+          "key": "B",
+          "text_md": "FEED."
+        },
+        {
+          "key": "C",
+          "text_md": "DEUS."
+        },
+        {
+          "key": "D",
+          "text_md": "RITO."
+        },
+        {
+          "key": "E",
+          "text_md": "TRIO."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": null
+    }
+  ]
+}

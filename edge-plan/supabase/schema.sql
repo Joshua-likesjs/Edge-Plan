@@ -72,7 +72,17 @@ CREATE TABLE IF NOT EXISTS exams (
   created_at       TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
+-- Extensão Tarefa 2 — geradores dinâmicos:
+--   mode: 'official' (simulado oficial 24q com descarte) |
+--         'difficulty_drill' (bateria das dificuldades do usuário, sem
+--         descarte) | 'fixed' (provas/simulados carregados via seed).
+--   allow_discard: habilita a passada de descarte do formato Adalove.
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS mode TEXT NOT NULL DEFAULT 'fixed'
+  CHECK (mode IN ('fixed', 'official', 'difficulty_drill'));
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS allow_discard BOOLEAN NOT NULL DEFAULT TRUE;
+
 CREATE INDEX IF NOT EXISTS idx_exams_type ON exams (exam_type);
+CREATE INDEX IF NOT EXISTS idx_exams_mode ON exams (mode);
 
 -- --------------------------------------------------------------------------
 -- questions — questões de prova
@@ -152,6 +162,25 @@ CREATE INDEX IF NOT EXISTS idx_answers_flagged ON attempt_answers (attempt_id, f
   WHERE flagged_passada_2;
 
 -- --------------------------------------------------------------------------
+-- user_topic_difficulties — tópicos com dificuldade ativa do usuário
+-- (Tarefa 2: base do "Simulado das Minhas Dificuldades")
+--   mastery_streak < 3  → tópico ainda ativo (sangramento não dominado)
+-- --------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS user_topic_difficulties (
+  id                 UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  topic_tag          TEXT NOT NULL,                  -- 'CAP 1'..'CAP 18' | 'SUPLEMENTO'
+  error_count        INTEGER NOT NULL DEFAULT 0,     -- erros acumulados no tópico
+  attempt_count      INTEGER NOT NULL DEFAULT 0,     -- tentativas acumuladas no tópico
+  mastery_streak     INTEGER NOT NULL DEFAULT 0,     -- acertos consecutivos (>= 3 = dominado)
+  last_seen_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
+  UNIQUE (topic_tag)
+);
+
+CREATE INDEX IF NOT EXISTS idx_utd_active ON user_topic_difficulties (mastery_streak)
+  WHERE mastery_streak < 3;
+
+-- --------------------------------------------------------------------------
 -- RLS — V1 roda com anon key e sem usuários: políticas permissivas para
 -- permitir o uso anônimo do cliente. Quando a autenticação entrar (V2),
 -- trocar por políticas baseadas em auth.uid().
@@ -173,6 +202,10 @@ CREATE POLICY "anon read questions" ON questions       FOR SELECT TO anon, authe
 -- Em V2, escopo por auth.uid() via coluna user_id.
 CREATE POLICY "anon all attempts" ON exam_attempts   FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
 CREATE POLICY "anon all answers"  ON attempt_answers FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
+
+-- Tarefa 2: dificuldades por tópico (MVP anônimo, como attempts/answers).
+ALTER TABLE user_topic_difficulties ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "anon all utd" ON user_topic_difficulties FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
 
 -- --------------------------------------------------------------------------
 -- updated_at opcional (mantém compatibilidade com futuras triggers)
