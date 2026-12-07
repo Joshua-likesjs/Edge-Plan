@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase';
+import { validTopicTags } from '@/lib/difficulty-tracker';
 import type { Database, Question, QuestionOption } from '@/types/database';
 
 export const dynamic = 'force-dynamic';
@@ -76,7 +77,7 @@ export async function POST(_req: NextRequest) {
     .from('questions')
     .select(
       `id, external_code, exam_id, subtopic_id, block_number, difficulty_tag,
-       tags, points_value, statement_md, image_url, options, correct_option,
+       tags, topic_tags, points_value, statement_md, image_url, options, correct_option,
        distractor_traps, solution_md`,
     )
     .limit(2000);
@@ -193,6 +194,9 @@ export async function POST(_req: NextRequest) {
     block_number: block,
     difficulty_tag: q.difficulty_tag,
     tags: q.tags ?? [],
+    // Tarefa 3: herda as topic_tags do catálogo — sem isso o tracker de
+    // dificuldades não tem o que gravar ao finalizar o simulado dinâmico.
+    topic_tags: validTopicTags((q as { topic_tags?: string[] }).topic_tags),
     statement_md: q.statement_md,
     image_url: q.image_url,
     options: (q.options ?? []) as QuestionOption[],
