@@ -43,9 +43,17 @@ export const TOTAL_QUESTIONS = Object.values(BLOCK_CONFIG).reduce((a, b) => a + 
 /** Pontuação dinâmica por dificuldade (quando points_value não é explícito). */
 export const DIFFICULTY_POINTS: Record<DifficultyTag, number> = {
   facil: 4.0,
-  medio: 5.5, // "MÉDIA"
+  media: 5.5,
   dificil: 7.0,
-  muito_dificil: 7.0, // equiparado a DIFÍCIL quando não explícito
+  extra_dificil: 7.0,
+};
+
+/** Meta máxima por dificuldade para contar um acerto como superação. */
+export const DIFFICULTY_TIME_TARGET_SECONDS: Record<DifficultyTag, number> = {
+  facil: 210,
+  media: 270,
+  dificil: 360,
+  extra_dificil: 450,
 };
 
 /** Limite de descartes válidos por bloco. */
@@ -68,6 +76,7 @@ export interface ScorableQuestion {
   points_value: number | null;
   correct_option: string;
   tags?: string[] | null;
+  topic_tags?: string[] | null;
   subtopic_id?: string | null;
 }
 
@@ -77,6 +86,8 @@ export interface AnswerAction {
   selected_option: string | null;
   is_discarded: boolean;
   flagged_passada_2?: boolean;
+  flagged_topic_tags?: string[];
+  time_spent_seconds?: number;
 }
 
 /** Linha de resposta persistida (attempt_answers) — entrada do detector. */
@@ -106,6 +117,10 @@ export interface QuestionResult {
   is_penalized: boolean;
   /** Pontos efetivos (0 se descartada/penalizada/errada). */
   effective_points: number;
+  /** Acerto marcado como dificuldade: entra no bruto, nunca na nota honesta. */
+  is_honesty_voided: boolean;
+  flagged_topic_tags: string[];
+  time_spent_seconds: number;
   tags: string[];
   subtopic_id: string | null;
 }
@@ -129,6 +144,8 @@ export interface AttemptScoreResult {
   penalties_applied: number;
   /** Soma bruta dos acertos antes das penalizações de bloco. */
   gross_score: number;
+  /** Pontuação principal: exclui acertos marcados como dificuldade. */
+  honest_score: number;
   /** Pontos anulados por penalização de bloco. */
   penalty_total: number;
   final_weighted_score: number;
@@ -166,7 +183,7 @@ export function resolvePointsValue(question: ScorableQuestion): number {
     return DIFFICULTY_POINTS[question.difficulty_tag];
   }
   // Sem dificuldade nem valor explícito: default MÉDIA.
-  return DIFFICULTY_POINTS.medio;
+  return DIFFICULTY_POINTS.media;
 }
 
 /* ------------------------------------------------------------------ */
@@ -182,7 +199,9 @@ export function resolvePointsValue(question: ScorableQuestion): number {
 export function scoreAttempt(
   questions: ScorableQuestion[],
   actions: AnswerAction[],
+  options: { allowDiscard?: boolean } = {},
 ): AttemptScoreResult {
+  const allowDiscard = options.allowDiscard ?? true;
   // Última ação por questão.
   const actionByQuestion = new Map<string, AnswerAction>();
   for (const action of actions) {
@@ -197,6 +216,7 @@ export function scoreAttempt(
         ? normalizeKey(action.selected_option)
         : null;
     const isDiscarded = action?.is_discarded ?? false;
+    const flaggedTopicTags = [...new Set(action?.flagged_topic_tags ?? [])];
 
     const isCorrect =
       selected != null && selected === normalizeKey(question.correct_option);
@@ -205,11 +225,14 @@ export function scoreAttempt(
       question_id: question.id,
       block_number: question.block_number ?? null,
       selected_option: selected,
-      is_discarded: isDiscarded,
+      is_discarded: allowDiscard ? isDiscarded : false,
       is_extra_discard: false,
       is_correct: isCorrect,
       is_penalized: false,
       effective_points: 0,
+      is_honesty_voided: isCorrect && flaggedTopicTags.length > 0,
+      flagged_topic_tags: flaggedTopicTags,
+      time_spent_seconds: Math.max(0, Math.round(action?.time_spent_seconds ?? 0)),
       tags: question.tags ?? [],
       subtopic_id: question.subtopic_id ?? null,
     };
@@ -223,6 +246,7 @@ export function scoreAttempt(
 
   // 2ª fase: regras por bloco.
   for (const [blockStr, blockSize] of Object.entries(BLOCK_CONFIG)) {
+    if (!allowDiscard) break;
     const blockNumber = Number(blockStr);
     const inBlock = results.filter((r) => r.block_number === blockNumber);
 
@@ -284,6 +308,7 @@ export function scoreAttempt(
   let totalCorrect = 0;
   let totalDiscarded = 0;
   let grossScore = 0;
+  let honestScore = 0;
   let penaltyTotal = 0;
   const scoreByTag = new Map<string, number>();
 
@@ -297,8 +322,9 @@ export function scoreAttempt(
     if (r.is_correct) totalCorrect += 1;
 
     // Regra 2: pontua apenas acerto + não descartada + não penalizada.
-    const scores = r.is_correct && !r.is_discarded && !r.is_penalized;
+    const scores = r.is_correct && !r.is_discarded && !r.is_penalized && !r.is_honesty_voided;
     if (r.is_correct) grossScore += points; // bruto: todos os acertos
+    if (r.is_correct && !r.is_discarded && !r.is_penalized && !r.is_honesty_voided) honestScore += points;
     if (scores) {
       r.effective_points = round(points);
       for (const tag of r.tags) {
@@ -320,7 +346,8 @@ export function scoreAttempt(
     penalties_applied: penaltiesApplied,
     gross_score: round(grossScore),
     penalty_total: round(penaltyTotal),
-    final_weighted_score: round(grossScore - penaltyTotal),
+    honest_score: round(honestScore),
+    final_weighted_score: round(honestScore),
     blocks,
     results,
     score_by_tag: scoreByTagRecord,

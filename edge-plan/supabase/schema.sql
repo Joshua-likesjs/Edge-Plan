@@ -6,23 +6,20 @@
 -- --------------------------------------------------------------------------
 -- Enums de domínio
 -- --------------------------------------------------------------------------
-CREATE TYPE IF NOT EXISTS exam_type AS ENUM (
-  'prova_anterior',
-  'simulado',
-  'modulo_treino'
-);
+DO $$ BEGIN
+  CREATE TYPE exam_type AS ENUM ('prova_anterior', 'simulado', 'modulo_treino');
+EXCEPTION WHEN duplicate_object THEN NULL;
+END $$;
 
-CREATE TYPE IF NOT EXISTS difficulty_tag AS ENUM (
-  'facil',
-  'medio',
-  'dificil',
-  'muito_dificil'
-);
+DO $$ BEGIN
+  CREATE TYPE difficulty_tag AS ENUM ('facil', 'media', 'dificil', 'extra_dificil');
+EXCEPTION WHEN duplicate_object THEN NULL;
+END $$;
 
-CREATE TYPE IF NOT EXISTS attempt_mode AS ENUM (
-  'real',
-  'treino'
-);
+DO $$ BEGIN
+  CREATE TYPE attempt_mode AS ENUM ('real', 'treino');
+EXCEPTION WHEN duplicate_object THEN NULL;
+END $$;
 
 -- --------------------------------------------------------------------------
 -- chapters — capítulos do edital (teoria, cartão de fórmulas, armadilhas)
@@ -68,11 +65,23 @@ CREATE TABLE IF NOT EXISTS exams (
   slug             TEXT NOT NULL UNIQUE,             -- ex.: 'inteli-2024-prova'
   title            TEXT NOT NULL,
   exam_type        exam_type NOT NULL,
+  mode             TEXT NOT NULL DEFAULT 'official' CHECK (mode IN ('official', 'difficulty_drill')),
+  allow_discard    BOOLEAN NOT NULL DEFAULT TRUE,
   duration_minutes INTEGER NOT NULL CHECK (duration_minutes > 0),
   created_at       TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
+-- Extensão Tarefa 2 — geradores dinâmicos:
+--   mode: 'official' (simulado oficial 24q com descarte) |
+--         'difficulty_drill' (bateria das dificuldades do usuário, sem
+--         descarte) | 'fixed' (provas/simulados carregados via seed).
+--   allow_discard: habilita a passada de descarte do formato Adalove.
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS mode TEXT NOT NULL DEFAULT 'fixed'
+  CHECK (mode IN ('fixed', 'official', 'difficulty_drill'));
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS allow_discard BOOLEAN NOT NULL DEFAULT TRUE;
+
 CREATE INDEX IF NOT EXISTS idx_exams_type ON exams (exam_type);
+CREATE INDEX IF NOT EXISTS idx_exams_mode ON exams (mode);
 
 -- --------------------------------------------------------------------------
 -- questions — questões de prova
@@ -86,6 +95,7 @@ CREATE TABLE IF NOT EXISTS questions (
   subtopic_id     UUID REFERENCES subtopics (id) ON DELETE SET NULL,
   block_number    INTEGER,                           -- bloco da prova (1..4)
   difficulty_tag  difficulty_tag,
+  topic_tags      TEXT[] NOT NULL DEFAULT '{}',     -- CAP 1..18 ou SUPLEMENTO
   tags            TEXT[] DEFAULT '{}',
   points_value    NUMERIC(5,2) NOT NULL DEFAULT 5.50 CHECK (points_value >= 0),
   statement_md    TEXT NOT NULL,                     -- enunciado Markdown + LaTeX
@@ -123,6 +133,8 @@ CREATE TABLE IF NOT EXISTS exam_attempts (
   total_correct           INTEGER NOT NULL DEFAULT 0,
   penalties_applied       INTEGER NOT NULL DEFAULT 0, -- penalizações de bloco (0 descartes)
   final_weighted_score    NUMERIC(8,2),               -- pode ser negativa
+  honest_score            NUMERIC(8,2),               -- exclui acertos marcados como dificuldade
+  gross_score             NUMERIC(8,2),               -- todos os acertos, apenas comparativo
   created_at              TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
@@ -142,6 +154,8 @@ CREATE TABLE IF NOT EXISTS attempt_answers (
   is_penalized      BOOLEAN NOT NULL DEFAULT FALSE,   -- errou após descartar
   is_correct        BOOLEAN NOT NULL DEFAULT FALSE,
   flagged_passada_2 BOOLEAN NOT NULL DEFAULT FALSE,   -- marcada p/ retorno na passada 2
+  flagged_topic_tags TEXT[] NOT NULL DEFAULT '{}',    -- assuntos em que o aluno travou
+  time_spent_seconds INTEGER NOT NULL DEFAULT 0 CHECK (time_spent_seconds >= 0),
   created_at        TIMESTAMPTZ NOT NULL DEFAULT now(),
   UNIQUE (attempt_id, question_id)
 );
@@ -150,6 +164,62 @@ CREATE INDEX IF NOT EXISTS idx_answers_attempt ON attempt_answers (attempt_id);
 CREATE INDEX IF NOT EXISTS idx_answers_question ON attempt_answers (question_id);
 CREATE INDEX IF NOT EXISTS idx_answers_flagged ON attempt_answers (attempt_id, flagged_passada_2)
   WHERE flagged_passada_2;
+
+-- --------------------------------------------------------------------------
+<<<<<<< HEAD
+-- user_topic_difficulties — domínio do aluno por assunto do edital.
+-- V1 é anônimo; V2 substituirá user_id por auth.uid().
+-- --------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS user_topic_difficulties (
+  id              UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id         TEXT NOT NULL DEFAULT 'anonymous',
+  topic_tag       TEXT NOT NULL CHECK (topic_tag ~ '^(CAP ([1-9]|1[0-8])|SUPLEMENTO)$'),
+  mastery_streak  INTEGER NOT NULL DEFAULT 0 CHECK (mastery_streak BETWEEN 0 AND 3),
+  is_active       BOOLEAN NOT NULL DEFAULT TRUE,
+  last_seen_at    TIMESTAMPTZ NOT NULL DEFAULT now(),
+  updated_at      TIMESTAMPTZ NOT NULL DEFAULT now(),
+  UNIQUE (user_id, topic_tag)
+);
+CREATE INDEX IF NOT EXISTS idx_user_topic_difficulties_active
+  ON user_topic_difficulties (user_id, is_active, updated_at DESC);
+
+-- --------------------------------------------------------------------------
+-- Migração idempotente para instalações anteriores a esta versão.
+-- --------------------------------------------------------------------------
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS mode TEXT NOT NULL DEFAULT 'official';
+ALTER TABLE exams ADD COLUMN IF NOT EXISTS allow_discard BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE questions ADD COLUMN IF NOT EXISTS topic_tags TEXT[] NOT NULL DEFAULT '{}';
+CREATE INDEX IF NOT EXISTS idx_questions_topic_tags ON questions USING GIN (topic_tags);
+ALTER TABLE exam_attempts ADD COLUMN IF NOT EXISTS honest_score NUMERIC(8,2);
+ALTER TABLE exam_attempts ADD COLUMN IF NOT EXISTS gross_score NUMERIC(8,2);
+ALTER TABLE attempt_answers ADD COLUMN IF NOT EXISTS flagged_topic_tags TEXT[] NOT NULL DEFAULT '{}';
+ALTER TABLE attempt_answers ADD COLUMN IF NOT EXISTS time_spent_seconds INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE questions ALTER COLUMN difficulty_tag TYPE TEXT USING
+  CASE difficulty_tag::TEXT WHEN 'medio' THEN 'media' WHEN 'muito_dificil' THEN 'extra_dificil' ELSE difficulty_tag::TEXT END;
+ALTER TABLE questions DROP CONSTRAINT IF EXISTS questions_difficulty_tag_check;
+ALTER TABLE questions ADD CONSTRAINT questions_difficulty_tag_check
+  CHECK (difficulty_tag IS NULL OR difficulty_tag IN ('facil', 'media', 'dificil', 'extra_dificil'));
+ALTER TABLE exams DROP CONSTRAINT IF EXISTS exams_mode_check;
+ALTER TABLE exams ADD CONSTRAINT exams_mode_check CHECK (mode IN ('official', 'difficulty_drill'));
+=======
+-- user_topic_difficulties — tópicos com dificuldade ativa do usuário
+-- (Tarefa 2: base do "Simulado das Minhas Dificuldades")
+--   mastery_streak < 3  → tópico ainda ativo (sangramento não dominado)
+-- --------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS user_topic_difficulties (
+  id                 UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  topic_tag          TEXT NOT NULL,                  -- 'CAP 1'..'CAP 18' | 'SUPLEMENTO'
+  error_count        INTEGER NOT NULL DEFAULT 0,     -- erros acumulados no tópico
+  attempt_count      INTEGER NOT NULL DEFAULT 0,     -- tentativas acumuladas no tópico
+  mastery_streak     INTEGER NOT NULL DEFAULT 0,     -- acertos consecutivos (>= 3 = dominado)
+  last_seen_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
+  created_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
+  UNIQUE (topic_tag)
+);
+
+CREATE INDEX IF NOT EXISTS idx_utd_active ON user_topic_difficulties (mastery_streak)
+  WHERE mastery_streak < 3;
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 
 -- --------------------------------------------------------------------------
 -- RLS — V1 roda com anon key e sem usuários: políticas permissivas para
@@ -162,8 +232,13 @@ ALTER TABLE exams           ENABLE ROW LEVEL SECURITY;
 ALTER TABLE questions       ENABLE ROW LEVEL SECURITY;
 ALTER TABLE exam_attempts   ENABLE ROW LEVEL SECURITY;
 ALTER TABLE attempt_answers ENABLE ROW LEVEL SECURITY;
+ALTER TABLE user_topic_difficulties ENABLE ROW LEVEL SECURITY;
 
 -- Leitura anônima de conteúdo (modo claro Adalove: material público do MVP)
+DROP POLICY IF EXISTS "anon read chapters" ON chapters;
+DROP POLICY IF EXISTS "anon read subtopics" ON subtopics;
+DROP POLICY IF EXISTS "anon read exams" ON exams;
+DROP POLICY IF EXISTS "anon read questions" ON questions;
 CREATE POLICY "anon read chapters"  ON chapters        FOR SELECT TO anon, authenticated USING (true);
 CREATE POLICY "anon read subtopics" ON subtopics       FOR SELECT TO anon, authenticated USING (true);
 CREATE POLICY "anon read exams"     ON exams           FOR SELECT TO anon, authenticated USING (true);
@@ -171,8 +246,16 @@ CREATE POLICY "anon read questions" ON questions       FOR SELECT TO anon, authe
 
 -- Tentativas e respostas: leitura e escrita anônimas no MVP (sem usuário).
 -- Em V2, escopo por auth.uid() via coluna user_id.
-CREATE POLICY "anon all attempts" ON exam_attempts   FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
-CREATE POLICY "anon all answers"  ON attempt_answers FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS "anon all attempts" ON exam_attempts;
+DROP POLICY IF EXISTS "anon all answers" ON attempt_answers;
+DROP POLICY IF EXISTS "anon all topic difficulties" ON user_topic_difficulties;
+CREATE POLICY "anon all attempts" ON exam_attempts FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
+CREATE POLICY "anon all answers" ON attempt_answers FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
+CREATE POLICY "anon all topic difficulties" ON user_topic_difficulties FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
+
+-- Tarefa 2: dificuldades por tópico (MVP anônimo, como attempts/answers).
+ALTER TABLE user_topic_difficulties ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "anon all utd" ON user_topic_difficulties FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
 
 -- --------------------------------------------------------------------------
 -- updated_at opcional (mantém compatibilidade com futuras triggers)

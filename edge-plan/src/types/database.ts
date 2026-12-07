@@ -9,9 +9,14 @@
 
 export type ExamType = 'prova_anterior' | 'simulado' | 'modulo_treino';
 
-export type DifficultyTag = 'facil' | 'medio' | 'dificil' | 'muito_dificil';
+export type DifficultyTag = 'facil' | 'media' | 'dificil' | 'extra_dificil';
+export type ExamMode = 'official' | 'difficulty_drill';
+export type TopicTag = `CAP ${number}` | 'SUPLEMENTO';
 
 export type AttemptMode = 'real' | 'treino';
+
+/** Modo de geração do exame (Tarefa 2 — geradores dinâmicos). */
+export type ExamMode = 'fixed' | 'official' | 'difficulty_drill';
 
 /** Alternativa de uma questão (contrato JSONB `options`). */
 export type QuestionOption = {
@@ -63,6 +68,14 @@ export type Exam = {
   slug: string;
   title: string;
   exam_type: ExamType;
+<<<<<<< HEAD
+  mode: ExamMode;
+=======
+  /** 'fixed' (seed) | 'official' (24q com descarte) | 'difficulty_drill' (sem descarte). */
+  mode: ExamMode;
+  /** Habilita a passada de descarte do formato Adalove. */
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
+  allow_discard: boolean;
   duration_minutes: number;
   created_at: string;
 }
@@ -84,6 +97,8 @@ export type Question = {
   subtopic?: QuestionSubtopic | null;
   block_number: number | null;
   difficulty_tag: DifficultyTag | null;
+  /** Assuntos do edital associados à questão (CAP 1..18/SUPLEMENTO). */
+  topic_tags: TopicTag[];
   tags: string[] | null;
   points_value: number;
   statement_md: string;
@@ -114,6 +129,8 @@ export type ExamAttempt = {
   /** Penalidades Adalove aplicadas na passada 2 (descartes incorretos). */
   penalties_applied: number;
   final_weighted_score: number | null;
+  honest_score: number | null;
+  gross_score: number | null;
   created_at: string;
 }
 
@@ -127,9 +144,38 @@ export type AttemptAnswer = {
   is_penalized: boolean;
   is_correct: boolean;
   flagged_passada_2: boolean;
+  flagged_topic_tags: TopicTag[];
+  time_spent_seconds: number;
   created_at: string;
 }
 
+<<<<<<< HEAD
+export type UserTopicDifficulty = {
+  id: string;
+  user_id: string;
+  topic_tag: TopicTag;
+  mastery_streak: number;
+  is_active: boolean;
+  last_seen_at: string;
+  updated_at: string;
+}
+
+export type UserTopicDifficultyInsert = Omit<UserTopicDifficulty, 'id' | 'last_seen_at' | 'updated_at' | 'mastery_streak' | 'is_active'>
+  & Partial<Pick<UserTopicDifficulty, 'mastery_streak' | 'is_active'>> & { id?: string };
+
+=======
+/** Tópico com dificuldade ativa do usuário (Tarefa 2). */
+export type UserTopicDifficulty = {
+  id: string;
+  topic_tag: string;              // 'CAP 1'..'CAP 18' | 'SUPLEMENTO'
+  error_count: number;
+  attempt_count: number;
+  mastery_streak: number;         // >= 3 → dominado (sai do radar)
+  last_seen_at: string;
+  created_at: string;
+}
+
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 /* ------------------------------------------------------------------ */
 /* Tipos de inserção (Insert types) — ids/timestamps gerados pelo DB;    */
 /* colunas nullable ou com default no banco são opcionais.              */
@@ -139,13 +185,22 @@ export type ChapterInsert = Omit<Chapter, 'id' | 'created_at' | 'theory_md' | 'f
   & Partial<Pick<Chapter, 'theory_md' | 'formulas_card_md' | 'traps_md' | 'sixty_sec_review_md' | 'real_exam_frequency'>> & { id?: string };
 export type SubtopicInsert = Omit<Subtopic, 'id' | 'created_at' | 'decoder_formula' | 'decoder_tip' | 'is_unprecedented'>
   & Partial<Pick<Subtopic, 'decoder_formula' | 'decoder_tip'>> & { is_unprecedented?: boolean; id?: string };
-export type ExamInsert = Omit<Exam, 'id' | 'created_at'> & { id?: string };
-export type QuestionInsert = Omit<Question, 'id' | 'created_at' | 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>
+<<<<<<< HEAD
+export type ExamInsert = Omit<Exam, 'id' | 'created_at' | 'mode' | 'allow_discard'> & Partial<Pick<Exam, 'mode' | 'allow_discard'>> & { id?: string };
+export type QuestionInsert = Omit<Question, 'id' | 'created_at' | 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'topic_tags' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>
+  & Partial<Pick<Question, 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'topic_tags' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>> & { id?: string };
+export type ExamAttemptInsert = Omit<ExamAttempt, 'id' | 'created_at' | 'total_answered' | 'total_correct' | 'penalties_applied' | 'honest_score' | 'gross_score'>
+  & Partial<Pick<ExamAttempt, 'total_answered' | 'total_correct' | 'penalties_applied' | 'honest_score' | 'gross_score'>> & { id?: string };
+=======
+export type ExamInsert = Omit<Exam, 'id' | 'created_at'> & { id?: string };export type QuestionInsert = Omit<Question, 'id' | 'created_at' | 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>
   & Partial<Pick<Question, 'subtopic_id' | 'block_number' | 'difficulty_tag' | 'tags' | 'points_value' | 'image_url' | 'distractor_traps' | 'solution_md'>> & { id?: string };
 export type ExamAttemptInsert = Omit<ExamAttempt, 'id' | 'created_at' | 'total_answered' | 'total_correct' | 'penalties_applied'>
   & Partial<Pick<ExamAttempt, 'total_answered' | 'total_correct' | 'penalties_applied'>> & { id?: string };
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 export type AttemptAnswerInsert = Omit<AttemptAnswer, 'id' | 'created_at' | 'block_number' | 'selected_option'>
   & Partial<Pick<AttemptAnswer, 'block_number' | 'selected_option'>> & { id?: string };
+export type UserTopicDifficultyInsert = Omit<UserTopicDifficulty, 'id' | 'created_at' | 'error_count' | 'attempt_count' | 'mastery_streak' | 'last_seen_at'>
+  & Partial<Pick<UserTopicDifficulty, 'error_count' | 'attempt_count' | 'mastery_streak' | 'last_seen_at'>> & { id?: string };
 
 /* ------------------------------------------------------------------ */
 /* Schema tipado para o supabase-js                                    */
@@ -189,6 +244,16 @@ export interface Database {
           { foreignKeyName: 'attempt_answers_question_id_fkey'; columns: ['question_id']; referencedRelation: 'questions'; referencedColumns: ['id'] },
         ];
       };
+      user_topic_difficulties: {
+<<<<<<< HEAD
+        Row: UserTopicDifficulty; Insert: UserTopicDifficultyInsert; Update: Partial<UserTopicDifficultyInsert>;
+=======
+        Row: UserTopicDifficulty;
+        Insert: UserTopicDifficultyInsert;
+        Update: Partial<UserTopicDifficultyInsert>;
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
+        Relationships: [];
+      };
     };
     // V1 não tem views nem funções: objetos vazios satisfazem o GenericSchema
     // do supabase-js (Record<string, GenericView/Function>).
@@ -214,6 +279,7 @@ export interface SeedQuestion {
   subtopic_name?: string | null;
   block_number?: number | null;
   difficulty_tag?: DifficultyTag | null;
+  topic_tags?: TopicTag[];
   tags?: string[];
   /** Opcional: sobrepõe o valor derivado da dificuldade (4.0/5.5/7.0). */
   points_value?: number;
@@ -229,6 +295,12 @@ export interface SeedExam {
   slug: string;
   title: string;
   exam_type: ExamType;
+  /** Opcional (default 'fixed'): 'official' | 'difficulty_drill' para gerados. */
+  mode?: ExamMode;
+  /** Opcional (default true): false desabilita a passada de descarte. */
+  allow_discard?: boolean;
   duration_minutes: number;
+  mode?: ExamMode;
+  allow_discard?: boolean;
   questions: SeedQuestion[];
 }

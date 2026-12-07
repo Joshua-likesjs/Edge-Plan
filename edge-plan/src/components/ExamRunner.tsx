@@ -40,6 +40,8 @@ interface ExamRunnerProps {
     slug: string;
     title: string;
     duration_minutes: number;
+    mode?: 'official' | 'difficulty_drill';
+    allow_discard?: boolean;
   };
   /** Questões SEM gabarito (correct_option removido no servidor). */
   questions: Question[];
@@ -52,12 +54,15 @@ interface ExamRunnerProps {
   mode?: 'real' | 'treino';
   /** IDs da bateria focada (modo treino); undefined no simulado completo. */
   questionIds?: string[];
+  /** Tarefa 2: false desabilita a passada de descarte (ex.: difficulty_drill). */
+  allowDiscard?: boolean;
 }
 
 interface AnswerState {
   selected_option: string | null;
   is_discarded: boolean;
   flagged_passada_2: boolean;
+  flagged_topic_tags: string[];
 }
 
 /* ------------------------------------------------------------------ */
@@ -81,16 +86,18 @@ export default function ExamRunner({
   blockConfig,
   mode = 'real',
   questionIds,
+  allowDiscard = true,
 }: ExamRunnerProps) {
   const router = useRouter();
   const isTreino = mode === 'treino';
+  const allowDiscard = !isTreino && (exam.allow_discard ?? exam.mode !== 'difficulty_drill');
 
   // ---- Estado principal ---------------------------------------------
   // Respostas por questão (não persistido até finalizar — V1).
   const [answers, setAnswers] = useState<Record<string, AnswerState>>(() => {
     const initial: Record<string, AnswerState> = {};
     for (const q of questions) {
-      initial[q.id] = { selected_option: null, is_discarded: false, flagged_passada_2: false };
+      initial[q.id] = { selected_option: null, is_discarded: false, flagged_passada_2: false, flagged_topic_tags: [] };
     }
     return initial;
   });
@@ -105,6 +112,9 @@ export default function ExamRunner({
   const [startedAt] = useState(() => new Date().toISOString());
   const [finishing, setFinishing] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [difficultyPickerOpen, setDifficultyPickerOpen] = useState<Record<string, boolean>>({});
+  const openedAtRef = useRef<Record<string, number>>({});
+  const elapsedByQuestionRef = useRef<Record<string, number>>({});
 
   // ---- Cronômetro regressivo -----------------------------------------
   const totalSeconds = exam.duration_minutes * 60;
@@ -177,10 +187,11 @@ export default function ExamRunner({
 
   const discardQuestion = useCallback(
     (questionId: string) => {
+      if (!allowDiscard) return;
       // Descartar limpa qualquer alternativa marcada (regra Adalove).
       setAnswer(questionId, { selected_option: null, is_discarded: true });
     },
-    [setAnswer],
+    [allowDiscard, setAnswer],
   );
 
   const toggleFlag = useCallback(
@@ -195,6 +206,32 @@ export default function ExamRunner({
     },
     [],
   );
+
+  const toggleTopicDifficulty = useCallback((questionId: string, tag: string) => {
+    setAnswers((prev) => {
+      const tags = prev[questionId]?.flagged_topic_tags ?? [];
+      return {
+        ...prev,
+        [questionId]: {
+          ...prev[questionId],
+          flagged_topic_tags: tags.includes(tag) ? tags.filter((value) => value !== tag) : [...tags, tag],
+        },
+      };
+    });
+  }, []);
+
+  useEffect(() => {
+    if (!currentQuestion) return;
+    const id = currentQuestion.id;
+    openedAtRef.current[id] ??= Date.now();
+    return () => {
+      const started = openedAtRef.current[id];
+      if (started) {
+        elapsedByQuestionRef.current[id] = (elapsedByQuestionRef.current[id] ?? 0) + Math.round((Date.now() - started) / 1000);
+        delete openedAtRef.current[id];
+      }
+    };
+  }, [currentQuestion?.id]);
 
   const goToBlock = useCallback(
     (block: number) => {
@@ -231,6 +268,8 @@ export default function ExamRunner({
         selected_option: answers[q.id]?.selected_option ?? null,
         is_discarded: answers[q.id]?.is_discarded ?? false,
         flagged_passada_2: answers[q.id]?.flagged_passada_2 ?? false,
+        flagged_topic_tags: answers[q.id]?.flagged_topic_tags ?? [],
+        time_spent_seconds: (elapsedByQuestionRef.current[q.id] ?? 0) + (openedAtRef.current[q.id] ? Math.round((Date.now() - openedAtRef.current[q.id]) / 1000) : 0),
       }));
 
       try {
@@ -265,7 +304,7 @@ export default function ExamRunner({
   // Aviso de penalização: bloco atual com 0 descartes (apenas simulado —
   // no modo treino não existe penalização de bloco).
   const currentBlockDiscards = discardCountByBlock[currentBlock] ?? 0;
-  const showDiscardWarning = !isTreino && currentBlockDiscards === 0 && passada === 1;
+  const showDiscardWarning = allowDiscard && currentBlockDiscards === 0 && passada === 1;
 
   const timeLow = secondsLeft <= 300; // últimos 5 minutos
 
@@ -281,6 +320,7 @@ export default function ExamRunner({
     selected_option: null,
     is_discarded: false,
     flagged_passada_2: false,
+    flagged_topic_tags: [],
   };
 
   return (
@@ -348,10 +388,10 @@ export default function ExamRunner({
 
           {/* Linha 3: ações de passada/finalização */}
           <div className="flex flex-wrap items-center justify-between gap-2">
-            {isTreino ? (
+            {!allowDiscard ? (
               <span className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-2 text-xs font-medium text-slate-600">
                 <CheckCircle2 className="h-4 w-4 text-slate-400" aria-hidden />
-                Modo treino — sem penalização de bloco
+                Modo dificuldades — responda todas as questões; sem descarte
               </span>
             ) : passada === 1 ? (
               <button
@@ -451,6 +491,25 @@ export default function ExamRunner({
             </button>
           </div>
 
+          <div className="mb-4 rounded-lg border border-slate-100 bg-slate-50 p-3">
+            <button
+              type="button"
+              onClick={() => setDifficultyPickerOpen((prev) => ({ ...prev, [currentQuestion.id]: !prev[currentQuestion.id] }))}
+              className={`text-xs font-medium ${answer.flagged_topic_tags.length ? 'text-amber-700' : 'text-slate-500 hover:text-amber-700'}`}
+              aria-expanded={difficultyPickerOpen[currentQuestion.id] ?? false}
+            >
+              ⚑ Tive dificuldade neste assunto
+            </button>
+            {difficultyPickerOpen[currentQuestion.id] && (
+              <div className="mt-2 flex flex-wrap gap-2">
+                {(currentQuestion.topic_tags ?? []).map((tag) => {
+                  const selected = answer.flagged_topic_tags.includes(tag);
+                  return <button key={tag} type="button" onClick={() => toggleTopicDifficulty(currentQuestion.id, tag)} className={`rounded-full px-2.5 py-1 text-xs font-medium ${selected ? 'bg-amber-200 text-amber-900' : 'bg-white text-slate-500 ring-1 ring-slate-200'}`}>{tag}</button>;
+                })}
+              </div>
+            )}
+          </div>
+
           {/* Enunciado */}
           <MathRenderer content={currentQuestion.statement_md} />
 
@@ -501,8 +560,9 @@ export default function ExamRunner({
           </ul>
 
           {/* Ações da questão */}
+<<<<<<< HEAD
           <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
-            {answer.is_discarded ? (
+            {allowDiscard && answer.is_discarded ? (
               <button
                 type="button"
                 onClick={() => setAnswer(currentQuestion.id, { is_discarded: false })}
@@ -511,7 +571,7 @@ export default function ExamRunner({
                 <XCircle className="h-4 w-4" aria-hidden />
                 Desfazer descarte
               </button>
-            ) : (
+            ) : allowDiscard ? (
               <button
                 type="button"
                 onClick={() => discardQuestion(currentQuestion.id)}
@@ -520,8 +580,33 @@ export default function ExamRunner({
                 <XCircle className="h-4 w-4" aria-hidden />
                 Não quero responder esta questão
               </button>
-            )}
+            ) : null}
           </div>
+=======
+          {allowDiscard && (
+            <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
+              {answer.is_discarded ? (
+                <button
+                  type="button"
+                  onClick={() => setAnswer(currentQuestion.id, { is_discarded: false })}
+                  className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+                >
+                  <XCircle className="h-4 w-4" aria-hidden />
+                  Desfazer descarte
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => discardQuestion(currentQuestion.id)}
+                  className="inline-flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-4 py-2 text-sm font-medium text-red-600 hover:border-red-400"
+                >
+                  <XCircle className="h-4 w-4" aria-hidden />
+                  Não quero responder esta questão
+                </button>
+              )}
+            </div>
+          )}
+>>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 
           {/* Badge de descarte */}
           {answer.is_discarded && (

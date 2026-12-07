@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { createServerClient } from '@/lib/supabase';
 import { ArrowLeft, Crosshair, Dumbbell, TrendingDown, TrendingUp } from 'lucide-react';
 import MathRenderer from '@/components/MathRenderer';
+import ExamGeneratorButtons from '@/components/ExamGeneratorButtons';
 import type { Chapter, Subtopic } from '@/types/database';
 
 export const dynamic = 'force-dynamic';
@@ -102,6 +103,13 @@ export default async function DificuldadesPage() {
             ordenada do maior sangramento para o menor. Cada card traz o
             decoder do subtópico e uma bateria focada de 5 questões.
           </p>
+          {/* Tarefa 2: geradores dinâmicos de simulado */}
+          <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-400">
+              Geradores dinâmicos
+            </p>
+            <ExamGeneratorButtons />
+          </div>
         </div>
       </header>
 

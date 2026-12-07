@@ -23,11 +23,12 @@
  */
 
 import { createClient } from '@supabase/supabase-js';
-import { readFileSync, readdirSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
 import type {
   Database,
   SeedExam,
+  SeedQuestion,
   QuestionInsert,
 } from '../src/types/database';
 import { loadEnvLocal } from './load-env-local';
@@ -61,7 +62,7 @@ const supabase = createClient<Database>(SUPABASE_URL, SUPABASE_ANON_KEY, {
 /* ------------------------------------------------------------------ */
 
 const EXAM_TYPES = ['prova_anterior', 'simulado', 'modulo_treino'] as const;
-const DIFFICULTIES = ['facil', 'medio', 'dificil', 'muito_dificil'] as const;
+const DIFFICULTIES = ['facil', 'media', 'dificil', 'extra_dificil'] as const;
 const BLOCKS = [1, 2, 3, 4] as const;
 
 function fail(file: string, message: string): never {
@@ -221,6 +222,58 @@ async function resolveSubtopicId(
 /* Upsert de um exame                                                  */
 /* ------------------------------------------------------------------ */
 
+/** Mapeia difficulty_tag do question-bank (com extra_dificil) para o enum. */
+const BANK_DIFF_TO_SEED: Record<string, SeedQuestion['difficulty_tag']> = {
+  facil: 'facil',
+  media: 'medio',
+  dificil: 'dificil',
+  extra_dificil: 'muito_dificil',
+};
+
+/**
+ * Tarefa 2: converte data/questions/question-bank.json (catálogo deduplicado
+ * e filtrado) em um SeedExam virtual 'banco-de-questoes'. Todas as questões
+ * ficam disponíveis no Supabase para os geradores dinâmicos sorteados.
+ */
+function buildBankExam(bankPath: string): SeedExam {
+  type BankEntry = {
+    external_code: string;
+    statement_md: string;
+    options: Array<{ key: string; text_md: string }>;
+    correct_option: string;
+    solution_md: string | null;
+    topic_tags: string[];
+    primary_cap: string;
+    difficulty_tag: string;
+    source: string;
+  };
+  const bank = JSON.parse(readFileSync(bankPath, 'utf-8')) as BankEntry[];
+  if (!Array.isArray(bank) || bank.length === 0) {
+    throw new Error('question-bank.json vazio — rode scripts/build-question-bank.py antes.');
+  }
+  return {
+    slug: 'banco-de-questoes',
+    title: 'Banco de Questões — catálogo textual deduplicado (2022.1–2025)',
+    exam_type: 'modulo_treino',
+    mode: 'fixed',
+    allow_discard: true,
+    duration_minutes: 90,
+    questions: bank.map((e) => ({
+      external_code: e.external_code,
+      // capítulo primário da classificação temática (CAP 1..18 / SUPLEMENTO→null)
+      chapter_code: /^CAP \d+$/.test(e.primary_cap) ? e.primary_cap : null,
+      subtopic_name: null,
+      block_number: null,
+      difficulty_tag: BANK_DIFF_TO_SEED[e.difficulty_tag] ?? null,
+      tags: e.topic_tags,
+      statement_md: e.statement_md,
+      options: e.options,
+      correct_option: e.correct_option,
+      solution_md: e.solution_md ?? null,
+    })),
+  };
+}
+
 interface SeedReport {
   file: string;
   slug: string;
@@ -255,6 +308,8 @@ async function seedExam(filePath: string): Promise<SeedReport> {
         slug: exam.slug,
         title: exam.title,
         exam_type: exam.exam_type,
+        mode: exam.mode ?? 'fixed',
+        allow_discard: exam.allow_discard ?? true,
         duration_minutes: exam.duration_minutes,
       },
       { onConflict: 'slug' },
@@ -326,6 +381,15 @@ async function main(): Promise<void> {
     files = readdirSync(dataDir)
       .filter((f) => f.endsWith('.json'))
       .map((f) => join(dataDir, f));
+    // Tarefa 2: inclui o banco de questões (catálogo completo) como exame
+    // virtual 'banco-de-questoes' — os geradores dinâmicos sorteiam dele.
+    const bankPath = resolve(__dirname, '../data/questions/question-bank.json');
+    if (existsSync(bankPath)) {
+      const bankExam = buildBankExam(bankPath);
+      const bankFile = join(dataDir, '.question-bank.generated.json');
+      writeFileSync(bankFile, JSON.stringify(bankExam));
+      files.push(bankFile);
+    }
   }
 
   if (files.length === 0) {

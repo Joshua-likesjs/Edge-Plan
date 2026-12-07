@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { createServerClient } from '@/lib/supabase';
 import { ArrowLeft, Dumbbell } from 'lucide-react';
 import ExamRunner from '@/components/ExamRunner';
+import ExamGeneratorButtons from '@/components/ExamGeneratorButtons';
 import { BLOCK_CONFIG } from '@/lib/scoring-engine';
 import type { Chapter, Question, Subtopic } from '@/types/database';
 
@@ -36,6 +37,13 @@ export default async function TreinoPage({ searchParams }: TreinoPageProps) {
             </Link>
             .
           </p>
+          {/* Tarefa 2: geradores dinâmicos de simulado */}
+          <div className="mt-6 border-t border-slate-100 pt-5 text-left">
+            <p className="mb-3 text-center text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+              Ou gere um simulado completo
+            </p>
+            <ExamGeneratorButtons compact />
+          </div>
         </div>
       </div>
     );
@@ -126,6 +134,9 @@ export default async function TreinoPage({ searchParams }: TreinoPageProps) {
             Ainda não há questões cadastradas para “{subtitle}”. Rode o seed de
             provas para popular o banco.
           </p>
+          <div className="mt-6 border-t border-slate-100 pt-5 text-left">
+            <ExamGeneratorButtons compact />
+          </div>
         </div>
       </div>
     );

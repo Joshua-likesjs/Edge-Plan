@@ -1,0 +1,419 @@
+{
+  "sources": {
+    "Inteli-2022.1": {
+      "total": 72
+    },
+    "Inteli-2022.2": {
+      "total": 24
+    },
+    "Inteli-2024": {
+      "total": 53
+    },
+    "Inteli-2025": {
+      "total": 62,
+      "gabarito_derivado": 51,
+      "gabarito_indefinido": 11
+    },
+    "Simulado 1": {
+      "total": 20,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 2": {
+      "total": 20,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 3": {
+      "total": 20,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 4": {
+      "total": 24,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 5": {
+      "total": 24,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 6": {
+      "total": 24,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 7": {
+      "total": 24,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    },
+    "Simulado 8": {
+      "total": 22,
+      "nota": "PDF de imagem: enunciados não extraíveis; questões são recortes das provas oficiais (contabilizadas como duplicatas temáticas)."
+    }
+  },
+  "totals": {
+    "extraidas": 211,
+    "catalogadas": 142,
+    "descartadas_por_figura": 26,
+    "descartadas_outras": 14,
+    "duplicatas_removidas": 29
+  },
+  "discarded_by_figure": [
+    {
+      "code": "INTELI-2022-1-S1-Q01",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q02",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q03",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q05",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q07",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q11",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q14",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q19",
+      "reason": "alternativa_vazia_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S1-Q21",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S2-Q08",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S2-Q09",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S2-Q10",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S2-Q16",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S2-Q24",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2022-1-S3-Q05",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S3-Q10",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S3-Q12",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S3-Q13",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-1-S3-Q19",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2022-2-Q08",
+      "reason": "opções_em_imagem"
+    },
+    {
+      "code": "INTELI-2024-Q02",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2024-Q21",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2024-Q25",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2024-Q35",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2025-Q37",
+      "reason": "dependencia_de_figura"
+    },
+    {
+      "code": "INTELI-2025-Q47",
+      "reason": "dependencia_de_figura"
+    }
+  ],
+  "discarded_other": [
+    {
+      "code": "INTELI-2024-Q30",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2024-Q32",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2024-Q36",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2024-Q42",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q04",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q14",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q16",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q20",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q26",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q27",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q45",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q49",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q55",
+      "reason": "sem_gabarito_definido"
+    },
+    {
+      "code": "INTELI-2025-Q59",
+      "reason": "sem_gabarito_definido"
+    }
+  ],
+  "duplicates": [
+    {
+      "code": "INTELI-2022-2-Q01",
+      "of": "INTELI-2022-1-S2-Q01"
+    },
+    {
+      "code": "INTELI-2022-2-Q02",
+      "of": "INTELI-2022-1-S2-Q02"
+    },
+    {
+      "code": "INTELI-2022-2-Q03",
+      "of": "INTELI-2022-1-S2-Q03"
+    },
+    {
+      "code": "INTELI-2022-2-Q04",
+      "of": "INTELI-2022-1-S2-Q04"
+    },
+    {
+      "code": "INTELI-2022-2-Q05",
+      "of": "INTELI-2022-1-S2-Q05"
+    },
+    {
+      "code": "INTELI-2022-2-Q06",
+      "of": "INTELI-2022-1-S2-Q06"
+    },
+    {
+      "code": "INTELI-2022-2-Q07",
+      "of": "INTELI-2022-1-S2-Q07"
+    },
+    {
+      "code": "INTELI-2022-2-Q09",
+      "of": "INTELI-2022-1-S2-Q09"
+    },
+    {
+      "code": "INTELI-2022-2-Q10",
+      "of": "INTELI-2022-1-S2-Q10"
+    },
+    {
+      "code": "INTELI-2022-2-Q11",
+      "of": "INTELI-2022-1-S2-Q11"
+    },
+    {
+      "code": "INTELI-2022-2-Q12",
+      "of": "INTELI-2022-1-S2-Q12"
+    },
+    {
+      "code": "INTELI-2022-2-Q13",
+      "of": "INTELI-2022-1-S2-Q13"
+    },
+    {
+      "code": "INTELI-2022-2-Q14",
+      "of": "INTELI-2022-1-S2-Q14"
+    },
+    {
+      "code": "INTELI-2022-2-Q15",
+      "of": "INTELI-2022-1-S2-Q15"
+    },
+    {
+      "code": "INTELI-2022-2-Q16",
+      "of": "INTELI-2022-1-S2-Q16"
+    },
+    {
+      "code": "INTELI-2022-2-Q17",
+      "of": "INTELI-2022-1-S2-Q17"
+    },
+    {
+      "code": "INTELI-2022-2-Q18",
+      "of": "INTELI-2022-1-S2-Q18"
+    },
+    {
+      "code": "INTELI-2022-2-Q19",
+      "of": "INTELI-2022-1-S2-Q19"
+    },
+    {
+      "code": "INTELI-2022-2-Q20",
+      "of": "INTELI-2022-1-S2-Q20"
+    },
+    {
+      "code": "INTELI-2022-2-Q21",
+      "of": "INTELI-2022-1-S2-Q21"
+    },
+    {
+      "code": "INTELI-2022-2-Q22",
+      "of": "INTELI-2022-1-S2-Q22"
+    },
+    {
+      "code": "INTELI-2022-2-Q23",
+      "of": "INTELI-2022-1-S2-Q23"
+    },
+    {
+      "code": "INTELI-2024-Q34",
+      "of": "INTELI-2024-Q29"
+    },
+    {
+      "code": "INTELI-2024-Q47",
+      "of": "INTELI-2024-Q39"
+    },
+    {
+      "code": "INTELI-2025-Q25",
+      "of": "INTELI-2025-Q19"
+    },
+    {
+      "code": "INTELI-2025-Q36",
+      "of": "INTELI-2025-Q30"
+    },
+    {
+      "code": "INTELI-2025-Q44",
+      "of": "INTELI-2025-Q32"
+    },
+    {
+      "code": "INTELI-2025-Q51",
+      "of": "INTELI-2025-Q47"
+    },
+    {
+      "code": "INTELI-2025-Q56",
+      "of": "INTELI-2025-Q52"
+    }
+  ],
+  "topic_distribution": {
+    "CAP 1": 44,
+    "CAP 10": 11,
+    "CAP 11": 5,
+    "CAP 12": 4,
+    "CAP 13": 27,
+    "CAP 14": 8,
+    "CAP 15": 4,
+    "CAP 16": 2,
+    "CAP 17": 7,
+    "CAP 18": 9,
+    "CAP 2": 32,
+    "CAP 3": 16,
+    "CAP 4": 11,
+    "CAP 5": 1,
+    "CAP 6": 21,
+    "CAP 7": 20,
+    "CAP 8": 19,
+    "CAP 9": 22,
+    "SUPLEMENTO": 6
+  },
+  "difficulty_distribution": {
+    "media": 49,
+    "facil": 52,
+    "dificil": 35,
+    "extra_dificil": 6
+  },
+  "per_block": {},
+  "official_exams": [
+    {
+      "slug": "simulado-oficial-1",
+      "questions": 24,
+      "blocks": {
+        "1": 8,
+        "2": 6,
+        "3": 6,
+        "4": 4
+      }
+    },
+    {
+      "slug": "simulado-oficial-2",
+      "questions": 24,
+      "blocks": {
+        "1": 8,
+        "2": 6,
+        "3": 6,
+        "4": 4
+      }
+    },
+    {
+      "slug": "simulado-oficial-3",
+      "questions": 24,
+      "blocks": {
+        "1": 8,
+        "2": 6,
+        "3": 6,
+        "4": 4
+      }
+    },
+    {
+      "slug": "simulado-oficial-4",
+      "questions": 24,
+      "blocks": {
+        "1": 8,
+        "2": 6,
+        "3": 6,
+        "4": 4
+      }
+    },
+    {
+      "slug": "simulado-oficial-5",
+      "questions": 24,
+      "blocks": {
+        "1": 8,
+        "2": 6,
+        "3": 6,
+        "4": 4
+      }
+    }
+  ]
+}
