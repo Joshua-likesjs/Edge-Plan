@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { createServerClient } from '@/lib/supabase';
+import { DEFAULT_USER_ID } from '@/lib/user';
 import { BLOCK_CONFIG } from '@/lib/scoring-engine';
 import ExamRunner from '@/components/ExamRunner';
 import type { Question } from '@/types/database';
@@ -28,7 +29,7 @@ export default async function SimuladoPage({ params }: SimuladoPageProps) {
     const { data: difficulties } = await supabase
       .from('user_topic_difficulties')
       .select('topic_tag')
-      .eq('user_id', 'anonymous')
+      .eq('user_id', DEFAULT_USER_ID)
       .eq('is_active', true);
     activeTopicTags = (difficulties ?? []).map((row) => row.topic_tag);
   }

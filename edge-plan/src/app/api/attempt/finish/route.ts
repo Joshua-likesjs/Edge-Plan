@@ -1,12 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase';
 import { scoreAttempt } from '@/lib/scoring-engine';
-import { DIFFICULTY_TIME_TARGET_SECONDS } from '@/lib/scoring-engine';
+import {
+  computeDifficultyChanges,
+  applyDifficultyChanges,
+  validTopicTags,
+} from '@/lib/difficulty-tracker';
+import { DEFAULT_USER_ID } from '@/lib/user';
 import type { DifficultyTag, TopicTag } from '@/types/database';
-
-function validTopicTags(tags: string[] | undefined): TopicTag[] {
-  return [...new Set(tags ?? [])].filter((tag): tag is TopicTag => /^(CAP ([1-9]|1[0-8])|SUPLEMENTO)$/.test(tag));
-}
 
 export const dynamic = 'force-dynamic';
 
@@ -144,48 +145,58 @@ export async function POST(request: NextRequest) {
     }
   }
 
-  // 5. Atualiza dificuldades por tag. Erro ativa/zera; acerto honesto no
-  // tempo-alvo avança; acerto lento mantém a sequência e chute marcado zera.
-  const questionById = new Map(questions.map((q) => [q.id, q]));
-  const resultById = new Map(result.results.map((r) => [r.question_id, r]));
-  const changes = new Map<TopicTag, { reset: boolean; advance: boolean }>();
-  for (const action of payload.actions) {
-    const question = questionById.get(action.question_id);
-    const scored = resultById.get(action.question_id);
-    if (!question || !scored) continue;
-    const explicitTags = validTopicTags(action.flagged_topic_tags);
-    const affectedTags = explicitTags.length > 0 ? explicitTags : validTopicTags(question.topic_tags ?? []);
-    const tags = scored.is_discarded ? explicitTags : affectedTags;
-    if (tags.length === 0) continue;
-    const reset = !scored.is_correct || scored.is_honesty_voided;
-    const target = question.difficulty_tag
-      ? DIFFICULTY_TIME_TARGET_SECONDS[question.difficulty_tag as DifficultyTag]
-      : DIFFICULTY_TIME_TARGET_SECONDS.media;
-    const advance = scored.is_correct && !scored.is_honesty_voided && !scored.is_discarded && scored.time_spent_seconds <= target;
-    for (const tag of tags) {
-      const prior = changes.get(tag) ?? { reset: false, advance: false };
-      changes.set(tag, { reset: prior.reset || reset, advance: prior.advance || advance });
+  // 5. Blindagem do salvamento automático de dificuldades (user_topic_difficulties).
+  //    Mesmo user_id da leitura em /dificuldades (DEFAULT_USER_ID de src/lib/user.ts).
+  //    Erro do Supabase é reportado na resposta — nunca falha silenciosamente.
+  const changes = computeDifficultyChanges(
+    questions.map((q) => ({
+      id: q.id,
+      difficulty_tag: (q as { difficulty_tag: DifficultyTag | null }).difficulty_tag,
+      topic_tags: q.topic_tags ?? [],
+    })),
+    result.results.map((r) => ({
+      question_id: r.question_id,
+      is_correct: r.is_correct,
+      is_discarded: r.is_discarded,
+      is_honesty_voided: r.is_honesty_voided,
+      flagged_topic_tags: r.flagged_topic_tags,
+      time_spent_seconds: r.time_spent_seconds,
+    })),
+  );
+
+  let difficultySaveError: string | null = null;
+  if (changes.length > 0) {
+    const tags = changes.map((c) => c.topic_tag);
+    const { data: existing, error: fetchError } = await supabase
+      .from('user_topic_difficulties')
+      .select('topic_tag, mastery_streak, is_active')
+      .eq('user_id', DEFAULT_USER_ID)
+      .in('topic_tag', tags);
+
+    if (fetchError) {
+      difficultySaveError = `falha ao ler dificuldades: ${fetchError.message}`;
+      console.error('[finish] dificuldades (leitura):', fetchError.message);
+    } else {
+      const rows = applyDifficultyChanges(changes, existing ?? []).map((row) => ({
+        user_id: DEFAULT_USER_ID,
+        topic_tag: row.topic_tag as TopicTag,
+        mastery_streak: row.mastery_streak,
+        is_active: row.is_active,
+      }));
+      if (rows.length > 0) {
+        const { error: difficultyError } = await supabase
+          .from('user_topic_difficulties')
+          .upsert(rows, { onConflict: 'user_id,topic_tag' });
+        if (difficultyError) {
+          difficultySaveError = `falha ao salvar dificuldades: ${difficultyError.message}`;
+          console.error('[finish] dificuldades (upsert):', difficultyError.message);
+        }
+      }
     }
   }
-  if (changes.size > 0) {
-    const tags = [...changes.keys()];
-    const { data: existing } = await supabase
-      .from('user_topic_difficulties')
-      .select('topic_tag, mastery_streak')
-      .eq('user_id', 'anonymous')
-      .in('topic_tag', tags);
-    const current = new Map((existing ?? []).map((row) => [row.topic_tag, row.mastery_streak]));
-    const rows = tags.map((topic_tag) => {
-      const change = changes.get(topic_tag)!;
-      const old = current.get(topic_tag) ?? 0;
-      const mastery_streak = change.reset ? 0 : change.advance ? Math.min(3, old + 1) : old;
-      return { user_id: 'anonymous', topic_tag, mastery_streak, is_active: mastery_streak < 3 };
-    });
-    const { error: difficultyError } = await supabase
-      .from('user_topic_difficulties')
-      .upsert(rows, { onConflict: 'user_id,topic_tag' });
-    if (difficultyError) console.error('Falha ao atualizar dificuldades:', difficultyError.message);
-  }
 
-  return NextResponse.json({ attempt_id: attempt.id });
+  return NextResponse.json({
+    attempt_id: attempt.id,
+    ...(difficultySaveError ? { difficulty_save_error: difficultySaveError } : {}),
+  });
 }

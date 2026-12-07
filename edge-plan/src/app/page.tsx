@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { createServerClient } from '@/lib/supabase';
+import ExamCardActions from '@/components/ExamCardActions';
 import {
   BookOpen,
   Crosshair,
@@ -184,7 +185,8 @@ export default async function HomePage() {
                     {exam.title}
                   </h3>
                   <p className="mt-1 font-mono text-xs text-slate-400">/{exam.slug}</p>
-                  <div className="mt-4 flex-1" />
+                  <ExamCardActions examId={exam.id} currentTitle={exam.title} />
+                  <div className="mt-1 flex-1" />
                   <Link
                     href={`/simulado/${exam.slug}`}
                     className="inline-flex items-center justify-center gap-2 rounded-lg bg-green-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-green-700"

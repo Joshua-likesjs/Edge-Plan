@@ -173,7 +173,7 @@ CREATE INDEX IF NOT EXISTS idx_answers_flagged ON attempt_answers (attempt_id, f
 -- --------------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS user_topic_difficulties (
   id              UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  user_id         TEXT NOT NULL DEFAULT 'anonymous',
+  user_id         TEXT NOT NULL DEFAULT 'default',
   topic_tag       TEXT NOT NULL CHECK (topic_tag ~ '^(CAP ([1-9]|1[0-8])|SUPLEMENTO)$'),
   mastery_streak  INTEGER NOT NULL DEFAULT 0 CHECK (mastery_streak BETWEEN 0 AND 3),
   is_active       BOOLEAN NOT NULL DEFAULT TRUE,
@@ -181,6 +181,12 @@ CREATE TABLE IF NOT EXISTS user_topic_difficulties (
   updated_at      TIMESTAMPTZ NOT NULL DEFAULT now(),
   UNIQUE (user_id, topic_tag)
 );
+-- V1 sem auth: user_id único padrão 'default' (src/lib/user.ts).
+-- Migração idempotente de instalações que usavam 'anonymous':
+UPDATE user_topic_difficulties SET user_id = 'default' WHERE user_id = 'anonymous';
+ALTER TABLE user_topic_difficulties ALTER COLUMN user_id SET DEFAULT 'default';
+ALTER TABLE user_topic_difficulties DROP CONSTRAINT IF EXISTS user_topic_difficulties_user_id_topic_tag_key;
+ALTER TABLE user_topic_difficulties ADD CONSTRAINT user_topic_difficulties_user_id_topic_tag_key UNIQUE (user_id, topic_tag);
 CREATE INDEX IF NOT EXISTS idx_user_topic_difficulties_active
   ON user_topic_difficulties (user_id, is_active, updated_at DESC);
 -- índice parcial pelos tópicos ainda sangrando (drill)

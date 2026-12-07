@@ -3,6 +3,7 @@ import { createServerClient } from '@/lib/supabase';
 import { ArrowLeft, Dumbbell } from 'lucide-react';
 import ExamRunner from '@/components/ExamRunner';
 import ExamGeneratorButtons from '@/components/ExamGeneratorButtons';
+import ExamCardActions from '@/components/ExamCardActions';
 import { BLOCK_CONFIG } from '@/lib/scoring-engine';
 import type { Chapter, Question, Subtopic } from '@/types/database';
 
@@ -18,6 +19,21 @@ export default async function TreinoPage({ searchParams }: TreinoPageProps) {
 
   // Bateria focada por subtópico OU por capítulo (mínimo exigido: um deles).
   if (!subtopicId && !chapterCode) {
+    // Treinos gerados dinamicamente (difficulty_drill) — renomear/excluir.
+    const { data: generatedExams } = await supabase
+      .from('exams')
+      .select('id, slug, title, duration_minutes, created_at')
+      .eq('mode', 'difficulty_drill')
+      .order('created_at', { ascending: false })
+      .limit(8);
+    const treinoExams = (generatedExams ?? []) as Array<{
+      id: string;
+      slug: string;
+      title: string;
+      duration_minutes: number;
+      created_at: string;
+    }>;
+
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
         <div className="max-w-md rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
@@ -44,6 +60,33 @@ export default async function TreinoPage({ searchParams }: TreinoPageProps) {
             </p>
             <ExamGeneratorButtons compact />
           </div>
+          {treinoExams.length > 0 && (
+            <div className="mt-6 border-t border-slate-100 pt-5 text-left">
+              <p className="mb-3 text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+                Treinos de dificuldades gerados
+              </p>
+              <ul className="space-y-2">
+                {treinoExams.map((exam) => (
+                  <li
+                    key={exam.id}
+                    className="rounded-xl border border-slate-200 p-3"
+                  >
+                    <Link
+                      href={`/simulado/${exam.slug}`}
+                      className="block text-sm font-medium text-slate-900 hover:underline"
+                    >
+                      {exam.title}
+                    </Link>
+                    <p className="mt-0.5 text-xs text-slate-400">
+                      {exam.duration_minutes} min ·{' '}
+                      {new Date(exam.created_at).toLocaleDateString('pt-BR')}
+                    </p>
+                    <ExamCardActions examId={exam.id} currentTitle={exam.title} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     );

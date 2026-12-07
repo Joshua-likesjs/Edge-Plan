@@ -1,8 +1,11 @@
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { createServerClient } from '@/lib/supabase';
 import { detectKnownTerritoryDiscard, BLOCK_CONFIG } from '@/lib/scoring-engine';
+import { computeDifficultyChanges } from '@/lib/difficulty-tracker';
 import QuestionReviewCard, { type ReviewQuestion } from '@/components/QuestionReviewCard';
-import { AlarmClock, Award, CheckCircle2, ListChecks, MapPin, XCircle } from 'lucide-react';
+import DrillTrainButton from '@/components/DrillTrainButton';
+import { AlarmClock, ArrowLeft, Award, CheckCircle2, Crosshair, Home, ListChecks, MapPin, XCircle } from 'lucide-react';
 import type { AttemptAnswer, DistractorTrap, Question } from '@/types/database';
 
 export const dynamic = 'force-dynamic';
@@ -43,7 +46,8 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
     .from('attempt_answers')
     .select(
       `id, attempt_id, question_id, block_number, selected_option, is_discarded,
-       is_penalized, is_correct, flagged_passada_2,
+       is_penalized, is_correct, flagged_passada_2, flagged_topic_tags,
+       time_spent_seconds,
        questions ( id, external_code, exam_id, subtopic_id, block_number,
          difficulty_tag, tags, topic_tags, points_value, statement_md, image_url, options,
          correct_option, distractor_traps, solution_md,
@@ -91,7 +95,31 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
     historicalAccuracy,
   );
 
-  // 5. Monta a lista de revisão por bloco.
+  // 5. Resumo das dificuldades salvas nesta tentativa — mesma regra pura
+  //    usada pelo POST /api/attempt/finish (src/lib/difficulty-tracker.ts).
+  const typedAnswers = answers as unknown as AnswerWithQuestion[];
+  const difficultyChanges = computeDifficultyChanges(
+    typedAnswers.map((a) => ({
+      id: a.question_id,
+      difficulty_tag: a.questions?.difficulty_tag ?? null,
+      topic_tags: a.questions?.topic_tags ?? [],
+    })),
+    typedAnswers.map((a) => ({
+      question_id: a.question_id,
+      is_correct: a.is_correct,
+      is_discarded: a.is_discarded,
+      is_honesty_voided: a.is_correct && (a.flagged_topic_tags ?? []).length > 0,
+      flagged_topic_tags: a.flagged_topic_tags ?? [],
+      time_spent_seconds: a.time_spent_seconds ?? 0,
+    })),
+  );
+  const difficultyLabel: Record<string, string> = {
+    reset: 'zerada / marcada como dificuldade',
+    slow_keep: 'mantida ativa (acerto lento)',
+    advance: 'streak avançado (quase superada)',
+  };
+
+  // 6. Monta a lista de revisão por bloco.
   const reviewByBlock = new Map<number, ReviewQuestion[]>();
   for (const a of answers as unknown as AnswerWithQuestion[]) {
     const q = a.questions;
@@ -149,6 +177,30 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
           )}
         </div>
       </header>
+
+      {/* ============ Navegação (topo) ============ */}
+      <nav
+        aria-label="Navegação do resultado"
+        className="border-b border-slate-200 bg-slate-100/60"
+      >
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 text-sm font-medium text-slate-700 ring-1 ring-slate-200 transition-colors hover:bg-slate-50"
+          >
+            <ArrowLeft className="h-4 w-4" aria-hidden />
+            Voltar para o Início
+          </Link>
+          <Link
+            href="/dificuldades"
+            className="inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 text-sm font-medium text-slate-700 ring-1 ring-slate-200 transition-colors hover:bg-slate-50"
+          >
+            <Crosshair className="h-4 w-4 text-red-500" aria-hidden />
+            Ver Minhas Dificuldades
+          </Link>
+          <DrillTrainButton compact />
+        </div>
+      </nav>
 
       <main className="mx-auto max-w-5xl px-4 sm:px-6">
         {/* ============ KPIs principais ============ */}
@@ -257,6 +309,55 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
           )}
         </section>
 
+        {/* ============ Dificuldades salvas nesta tentativa ============ */}
+        <section className="mt-6" aria-labelledby="dificuldades-salvas">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h2
+              id="dificuldades-salvas"
+              className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-slate-500"
+            >
+              <Crosshair className="h-4 w-4 text-red-500" aria-hidden />
+              Dificuldades salvas nesta tentativa
+            </h2>
+            {difficultyChanges.length === 0 ? (
+              <p className="mt-3 text-sm leading-relaxed text-slate-500">
+                Nenhuma tag de dificuldade foi gravada ou atualizada nesta
+                tentativa (acertos rápidos sem marcação em tópicos que já não
+                estavam ativos, ou questões sem topic_tags).
+              </p>
+            ) : (
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {difficultyChanges.map((c) => (
+                  <li
+                    key={c.topic_tag}
+                    className={`inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium ring-1 ${
+                      c.action === 'reset'
+                        ? 'bg-red-50 text-red-700 ring-red-200'
+                        : c.action === 'slow_keep'
+                          ? 'bg-amber-50 text-amber-700 ring-amber-200'
+                          : 'bg-green-50 text-green-700 ring-green-200'
+                    }`}
+                  >
+                    {c.topic_tag}
+                    <span className="text-[10px] font-normal opacity-80">
+                      {difficultyLabel[c.action]}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p className="mt-3 text-xs leading-relaxed text-slate-400">
+              Regras: erro/chute zera o streak e ativa o tópico; acerto lento
+              mantém ativo sem avançar; 3 acertos rápidos seguidos superam a
+              dificuldade. Confira o radar completo em{' '}
+              <Link href="/dificuldades" className="font-medium text-blue-600 hover:underline">
+                Minhas Dificuldades
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         {/* ============ Questões por bloco ============ */}
         <section className="mt-8 space-y-8">
           {blockNumbers.map((block) => {
@@ -303,6 +404,28 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
             );
           })()}
         </section>
+
+        {/* ============ Navegação (rodapé) ============ */}
+        <nav
+          aria-label="Navegação do fim do resultado"
+          className="mt-10 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6"
+        >
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-200 transition-colors hover:bg-slate-50"
+          >
+            <Home className="h-4 w-4" aria-hidden />
+            ← Voltar para o Início
+          </Link>
+          <Link
+            href="/dificuldades"
+            className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 ring-1 ring-slate-200 transition-colors hover:bg-slate-50"
+          >
+            <Crosshair className="h-4 w-4 text-red-500" aria-hidden />
+            Ver Minhas Dificuldades
+          </Link>
+          <DrillTrainButton />
+        </nav>
       </main>
     </div>
   );

@@ -3,6 +3,7 @@ import { createServerClient } from '@/lib/supabase';
 import { ArrowLeft, Crosshair, Dumbbell, TrendingDown, TrendingUp } from 'lucide-react';
 import MathRenderer from '@/components/MathRenderer';
 import ExamGeneratorButtons from '@/components/ExamGeneratorButtons';
+import { DEFAULT_USER_ID } from '@/lib/user';
 import type { Chapter, Subtopic } from '@/types/database';
 
 export const dynamic = 'force-dynamic';
@@ -35,6 +36,21 @@ interface SubtopicStats {
 
 export default async function DificuldadesPage() {
   const supabase = createServerClient();
+
+  // Radar oficial por tópico (user_topic_difficulties) — gravado ao
+  // finalizar cada simulado. MESMO user_id do finish (src/lib/user.ts).
+  const { data: topicDifficulties, error: topicDifficultiesError } = await supabase
+    .from('user_topic_difficulties')
+    .select('topic_tag, mastery_streak, is_active, updated_at')
+    .eq('user_id', DEFAULT_USER_ID)
+    .order('updated_at', { ascending: false });
+
+  if (topicDifficultiesError) {
+    // Erro do Supabase nunca é silencioso: loga no servidor e sinaliza na UI.
+    console.error('[dificuldades] falha ao ler user_topic_difficulties:', topicDifficultiesError.message);
+  }
+  const activeTopics = (topicDifficulties ?? []).filter((t) => t.is_active);
+  const supersededTopics = (topicDifficulties ?? []).filter((t) => !t.is_active);
 
   // Todas as respostas com subtópico + capítulo (join duplo).
   // V1 sem auth: histórico global; V2 filtrará por user_id.
@@ -114,6 +130,63 @@ export default async function DificuldadesPage() {
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
+        {/* ============ Radar por tópico (user_topic_difficulties) ============ */}
+        <section aria-labelledby="radar-topicos" className="mb-8">
+          <h2
+            id="radar-topicos"
+            className="flex items-center gap-2 text-lg font-semibold text-slate-900"
+          >
+            <Crosshair className="h-5 w-5 text-red-500" aria-hidden />
+            Dificuldades salvas por tópico
+          </h2>
+          <p className="mt-1 text-xs leading-relaxed text-slate-500">
+            Atualizadas automaticamente ao final de cada simulado (erro, chute
+            marcado ou acerto lento ativa o tópico; 3 acertos rápidos seguidos
+            o superam).
+          </p>
+
+          {topicDifficultiesError && (
+            <div className="mt-3 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+              <strong>Erro ao carregar dificuldades:</strong>{' '}
+              {topicDifficultiesError.message} — verifique as policies/RLS da tabela
+              <code className="mx-1 rounded bg-red-100 px-1 py-0.5 text-xs">user_topic_difficulties</code>
+              e rode o SQL de migração (constraint UNIQUE e user_id padrão).
+            </div>
+          )}
+
+          {activeTopics.length === 0 && !topicDifficultiesError ? (
+            <p className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-white p-6 text-sm text-slate-500">
+              Nenhum tópico ativo no radar. Finalize um simulado para o sistema
+              registrar suas dificuldades automaticamente.
+            </p>
+          ) : (
+            <div className="mt-3 flex flex-wrap gap-2">
+              {activeTopics.map((t) => (
+                <span
+                  key={t.topic_tag}
+                  className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3 py-1.5 text-sm font-medium text-red-700"
+                >
+                  {t.topic_tag}
+                  <span className="rounded-full bg-red-600 px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                    streak {t.mastery_streak}/3
+                  </span>
+                </span>
+              ))}
+              {supersededTopics.map((t) => (
+                <span
+                  key={t.topic_tag}
+                  className="inline-flex items-center gap-2 rounded-full border border-green-200 bg-green-50 px-3 py-1.5 text-sm font-medium text-green-700"
+                >
+                  {t.topic_tag}
+                  <span className="text-[10px] font-semibold uppercase tracking-wide">
+                    superado
+                  </span>
+                </span>
+              ))}
+            </div>
+          )}
+        </section>
+
         {difficulties.length === 0 ? (
           <p className="rounded-2xl border border-dashed border-slate-300 bg-white p-6 text-sm text-slate-500">
             Ainda não há dados suficientes para o diagnóstico. Complete ao menos

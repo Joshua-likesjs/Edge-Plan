@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase';
+import { DEFAULT_USER_ID } from '@/lib/user';
 import type { Database, Question, QuestionOption } from '@/types/database';
 
 export const dynamic = 'force-dynamic';
@@ -33,7 +34,7 @@ export async function POST(req: NextRequest) {
   const { data: activeTopics, error: utdError } = await supabase
     .from('user_topic_difficulties')
     .select('topic_tag, mastery_streak')
-    .eq('user_id', 'anonymous')
+    .eq('user_id', DEFAULT_USER_ID)
     .eq('is_active', true)
     .lt('mastery_streak', 3)
     .order('last_seen_at', { ascending: false })
