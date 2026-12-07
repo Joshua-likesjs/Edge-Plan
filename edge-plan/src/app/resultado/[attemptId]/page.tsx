@@ -28,7 +28,7 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
     .select(
       `id, exam_id, mode, started_at, passada_1_at, finished_at,
        time_bank_left_seconds, total_answered, total_correct,
-       penalties_applied, final_weighted_score,
+       penalties_applied, final_weighted_score, honest_score, gross_score,
        exams ( id, slug, title )`,
     )
     .eq('id', attemptId)
@@ -45,7 +45,7 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
       `id, attempt_id, question_id, block_number, selected_option, is_discarded,
        is_penalized, is_correct, flagged_passada_2,
        questions ( id, external_code, exam_id, subtopic_id, block_number,
-         difficulty_tag, tags, points_value, statement_md, image_url, options,
+         difficulty_tag, tags, topic_tags, points_value, statement_md, image_url, options,
          correct_option, distractor_traps, solution_md,
          subtopics ( id, name, decoder_formula, decoder_tip ) )`,
     )
@@ -122,7 +122,8 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
 
   // KPIs derivados.
   const totalQuestions = answers.length;
-  const score = attempt.final_weighted_score ?? 0;
+  const honestScore = attempt.honest_score ?? attempt.final_weighted_score ?? 0;
+  const grossScore = attempt.gross_score ?? honestScore;
   const timeLeft = attempt.time_bank_left_seconds ?? 0;
   const minutesLeft = Math.floor(timeLeft / 60);
 
@@ -152,7 +153,7 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
       <main className="mx-auto max-w-5xl px-4 sm:px-6">
         {/* ============ KPIs principais ============ */}
         <section
-          className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4"
+          className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-5"
           aria-label="Indicadores principais"
         >
           <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
@@ -186,14 +187,22 @@ export default async function ResultadoPage({ params }: ResultadoPageProps) {
             <div className="flex items-center gap-2 text-slate-300">
               <Award className="h-4 w-4" aria-hidden />
               <span className="text-xs font-medium uppercase tracking-wide">
-                Pontuação Ponderada
+                Nota Honesta
               </span>
             </div>
             <p
-              className={`mt-2 text-2xl font-bold ${score >= 0 ? 'text-white' : 'text-red-400'}`}
+              className={`mt-2 text-2xl font-bold ${honestScore >= 0 ? 'text-white' : 'text-red-400'}`}
             >
-              {score.toFixed(1)}
+              {honestScore.toFixed(1)}
             </p>
+          </div>
+          <div className="rounded-2xl border border-blue-200 bg-blue-50 p-4 shadow-sm">
+            <div className="flex items-center gap-2 text-blue-600">
+              <Award className="h-4 w-4" aria-hidden />
+              <span className="text-xs font-medium uppercase tracking-wide">Nota Bruta</span>
+            </div>
+            <p className="mt-2 text-2xl font-bold text-blue-700">{grossScore.toFixed(1)}</p>
+            <p className="mt-1 text-[11px] leading-snug text-blue-600">Inclui os acertos marcados como dificuldade.</p>
           </div>
         </section>
 

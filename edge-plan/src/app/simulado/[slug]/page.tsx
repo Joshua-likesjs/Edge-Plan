@@ -23,15 +23,27 @@ export default async function SimuladoPage({ params }: SimuladoPageProps) {
 
   if (!exam) notFound();
 
-  const { data: questions } = await supabase
+  let activeTopicTags: string[] | null = null;
+  if (exam.mode === 'difficulty_drill') {
+    const { data: difficulties } = await supabase
+      .from('user_topic_difficulties')
+      .select('topic_tag')
+      .eq('user_id', 'anonymous')
+      .eq('is_active', true);
+    activeTopicTags = (difficulties ?? []).map((row) => row.topic_tag);
+  }
+
+  let questionsQuery = supabase
     .from('questions')
     .select(
-      `id, external_code, block_number, difficulty_tag, tags, points_value,
+      `id, external_code, block_number, difficulty_tag, tags, topic_tags, points_value,
        statement_md, image_url, options, correct_option, distractor_traps,
        solution_md, subtopic_id,
        subtopics ( id, name, decoder_formula, decoder_tip )`,
     )
-    .eq('exam_id', exam.id)
+    .eq('exam_id', exam.id);
+  if (activeTopicTags !== null) questionsQuery = questionsQuery.overlaps('topic_tags', activeTopicTags);
+  const { data: questions } = await questionsQuery
     .order('block_number', { ascending: true, nullsFirst: false })
     .order('external_code', { ascending: true });
 
@@ -61,6 +73,8 @@ export default async function SimuladoPage({ params }: SimuladoPageProps) {
         slug: exam.slug,
         title: exam.title,
         duration_minutes: exam.duration_minutes,
+        mode: exam.mode,
+        allow_discard: exam.allow_discard,
       }}
       questions={normalizedQuestions}
       blockConfig={BLOCK_CONFIG}

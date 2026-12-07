@@ -27,13 +27,13 @@ const BLOCK_CAPS: Record<number, [number, number]> = {
 };
 const BLOCK_COUNTS: Record<number, number> = { 1: 8, 2: 6, 3: 6, 4: 4 };
 /** Escada de dificuldade por bloco (ordem crescente dentro do bloco). */
-const BLOCK_LADDER: Record<number, Array<'facil' | 'medio' | 'dificil' | 'muito_dificil'>> = {
-  1: ['facil', 'facil', 'facil', 'facil', 'facil', 'medio', 'medio', 'medio'],
-  2: ['facil', 'medio', 'medio', 'medio', 'dificil', 'dificil'],
-  3: ['medio', 'dificil', 'dificil', 'dificil', 'muito_dificil', 'muito_dificil'],
-  4: ['dificil', 'muito_dificil', 'muito_dificil', 'muito_dificil'],
+const BLOCK_LADDER: Record<number, Array<'facil' | 'media' | 'dificil' | 'extra_dificil'>> = {
+  1: ['facil', 'facil', 'facil', 'facil', 'facil', 'media', 'media', 'media'],
+  2: ['facil', 'media', 'media', 'media', 'dificil', 'dificil'],
+  3: ['media', 'dificil', 'dificil', 'dificil', 'extra_dificil', 'extra_dificil'],
+  4: ['dificil', 'extra_dificil', 'extra_dificil', 'extra_dificil'],
 };
-const DIFF_RANK = { facil: 0, medio: 1, dificil: 2, muito_dificil: 3 } as const;
+const DIFF_RANK = { facil: 0, media: 1, dificil: 2, extra_dificil: 3 } as const;
 
 type BankQuestion = Omit<Question, 'id' | 'created_at'> & {
   id: string;
@@ -114,7 +114,7 @@ export async function POST(_req: NextRequest) {
     // 1ª passada: dificuldade exata
     for (const [diff, count] of Object.entries(wantCount)) {
       let pool = bank.filter(
-        (q) => !usedIds.has(q.id) && inTheme(q) && (q.difficulty_tag ?? 'medio') === diff,
+        (q) => !usedIds.has(q.id) && inTheme(q) && (q.difficulty_tag ?? 'media') === diff,
       );
       // prioriza as menos vistas
       pool.sort((a, b) => (seen.get(a.id) ?? 0) - (seen.get(b.id) ?? 0));
@@ -130,8 +130,8 @@ export async function POST(_req: NextRequest) {
         .filter((q) => !usedIds.has(q.id) && inTheme(q))
         .sort(
           (a, b) =>
-            Math.abs(DIFF_RANK[a.difficulty_tag ?? 'medio'] - target) -
-              Math.abs(DIFF_RANK[b.difficulty_tag ?? 'medio'] - target) ||
+            Math.abs(DIFF_RANK[a.difficulty_tag ?? 'media'] - target) -
+              Math.abs(DIFF_RANK[b.difficulty_tag ?? 'media'] - target) ||
             (seen.get(a.id) ?? 0) - (seen.get(b.id) ?? 0),
         );
       for (const q of pool) {
@@ -158,7 +158,7 @@ export async function POST(_req: NextRequest) {
 
   // 3. Ordena dentro do exame: bloco → escada de dificuldade.
   selected.sort(
-    (a, b) => a.block - b.block || DIFF_RANK[a.q.difficulty_tag ?? 'medio'] - DIFF_RANK[b.q.difficulty_tag ?? 'medio'],
+    (a, b) => a.block - b.block || DIFF_RANK[a.q.difficulty_tag ?? 'media'] - DIFF_RANK[b.q.difficulty_tag ?? 'media'],
   );
 
   // 4. Cria o exame dinâmico.

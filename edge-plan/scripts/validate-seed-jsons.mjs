@@ -9,7 +9,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
 
 const EXAM_TYPES = ['prova_anterior', 'simulado', 'modulo_treino'];
-const DIFFICULTIES = ['facil', 'medio', 'dificil', 'muito_dificil'];
+const DIFFICULTIES = ['facil', 'media', 'dificil', 'extra_dificil'];
 const BLOCKS = [1, 2, 3, 4];
 
 let files = readdirSync(resolve('data/exams'))

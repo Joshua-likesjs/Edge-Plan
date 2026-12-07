@@ -43,8 +43,8 @@ function makeExam(): ScorableQuestion[] {
         id: `q${String(n).padStart(2, '0')}`,
         external_code: `INTELI-B${block}-Q${String(i + 1).padStart(2, '0')}`,
         block_number: block,
-        // Alterna dificuldades: facil (4.0), medio (5.5), dificil (7.0).
-        difficulty_tag: (['facil', 'medio', 'dificil'] as const)[n % 3],
+        // Alterna dificuldades: facil (4.0), media (5.5), dificil (7.0).
+        difficulty_tag: (['facil', 'media', 'dificil'] as const)[n % 3],
         points_value: null, // deriva da dificuldade
         correct_option: 'A',
         tags: [`tag${block}`],
@@ -71,7 +71,7 @@ function answerAll(questions: ScorableQuestion[], overrides: Record<string, Part
 
 check('blocos: 8+6+6+4 = 24 questões', TOTAL_QUESTIONS === 24, TOTAL_QUESTIONS, 24);
 check('pontos: FACIL=4.0, MEDIA=5.5, DIFICIL=7.0',
-  DIFFICULTY_POINTS.facil === 4 && DIFFICULTY_POINTS.medio === 5.5 && DIFFICULTY_POINTS.dificil === 7);
+  DIFFICULTY_POINTS.facil === 4 && DIFFICULTY_POINTS.media === 5.5 && DIFFICULTY_POINTS.dificil === 7);
 
 check('resolvePointsValue: explícito vence dificuldade',
   resolvePointsValue({ id: 'x', block_number: 1, difficulty_tag: 'facil', points_value: 9, correct_option: 'A' }) === 9);
@@ -298,7 +298,7 @@ check('resolvePointsValue: default MÉDIA sem dificuldade',
     sample.questions.every((q: { options: { key: string }[]; correct_option: string }) =>
       q.options.some((o) => o.key === q.correct_option)));
   // Dificuldades mapeiam para os valores oficiais.
-  const difficulties: Record<string, number> = { facil: 4.0, medio: 5.5, dificil: 7.0 };
+  const difficulties: Record<string, number> = { facil: 4.0, media: 5.5, dificil: 7.0 };
   check('sample-2027.json: difficulty_tags válidos',
     sample.questions.every((q: { difficulty_tag: string }) => q.difficulty_tag in difficulties));
 }

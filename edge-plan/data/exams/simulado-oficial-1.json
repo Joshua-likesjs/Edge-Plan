@@ -185,7 +185,7 @@
       "external_code": "INTELI-2025-Q28",
       "chapter_code": "CAP 6",
       "block_number": 1,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 6"
       ],
@@ -219,7 +219,7 @@
       "external_code": "INTELI-2025-Q03",
       "chapter_code": "CAP 6",
       "block_number": 1,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 6"
       ],
@@ -253,7 +253,7 @@
       "external_code": "INTELI-2024-Q17",
       "chapter_code": "CAP 6",
       "block_number": 1,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 6",
         "CAP 8",
@@ -289,7 +289,7 @@
       "external_code": "INTELI-2024-Q52",
       "chapter_code": "CAP 7",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 7"
       ],
@@ -323,7 +323,7 @@
       "external_code": "INTELI-2023-Q15",
       "chapter_code": "CAP 8",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 8",
         "CAP 6"
@@ -358,7 +358,7 @@
       "external_code": "INTELI-2022-2-Q04",
       "chapter_code": "CAP 8",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 8"
       ],
@@ -499,7 +499,7 @@
       "external_code": "INTELI-2024-Q24",
       "chapter_code": "CAP 10",
       "block_number": 3,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10"
       ],
@@ -533,7 +533,7 @@
       "external_code": "INTELI-2022-2-Q12",
       "chapter_code": "CAP 10",
       "block_number": 3,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10",
         "CAP 13",
@@ -673,7 +673,7 @@
       "external_code": "INTELI-2024-Q50",
       "chapter_code": "CAP 1",
       "block_number": 3,
-      "difficulty_tag": "muito_dificil",
+      "difficulty_tag": "extra_dificil",
       "tags": [
         "CAP 1",
         "CAP 10"
@@ -708,7 +708,7 @@
       "external_code": "INTELI-2024-Q12",
       "chapter_code": "CAP 10",
       "block_number": 4,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10",
         "CAP 6"
@@ -743,7 +743,7 @@
       "external_code": "INTELI-2025-Q29",
       "chapter_code": "CAP 10",
       "block_number": 4,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10"
       ],
@@ -777,7 +777,7 @@
       "external_code": "INTELI-2025-Q35",
       "chapter_code": "CAP 10",
       "block_number": 4,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10"
       ],
@@ -811,7 +811,7 @@
       "external_code": "INTELI-2025-Q41",
       "chapter_code": "CAP 10",
       "block_number": 4,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "CAP 10"
       ],

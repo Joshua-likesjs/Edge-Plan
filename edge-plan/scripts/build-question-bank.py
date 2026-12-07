@@ -1166,7 +1166,8 @@ def build_official_exams(bank, simulado_rows):
                 'external_code': e['external_code'],
                 'chapter_code': e['primary_cap'] if e['primary_cap'] in CHAPTERS else None,
                 'block_number': block,
-                'difficulty_tag': DIFF_TO_SEED.get(e['difficulty_tag']),
+                # enum unificado do Supabase (schema.sql): facil/media/dificil/extra_dificil
+                'difficulty_tag': e['difficulty_tag'],
                 'tags': e['topic_tags'],
                 'statement_md': e['statement_md'],
                 'options': e['options'],
@@ -1183,9 +1184,6 @@ def build_official_exams(bank, simulado_rows):
             'questions': exam_questions,
         })
     return exams
-
-# difficulty_tag do banco (com extra_dificil) → enum do seed (sem extra)
-DIFF_TO_SEED = {'facil': 'facil', 'media': 'medio', 'dificil': 'dificil', 'extra_dificil': 'muito_dificil'}
 
 if __name__ == '__main__':
     main()
