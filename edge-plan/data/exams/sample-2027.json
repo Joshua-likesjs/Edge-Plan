@@ -6,7 +6,7 @@
   "questions": [
     {
       "external_code": "INTELI-2027-B1-Q01",
-      "chapter_code": "RAC-V1-C02",
+      "chapter_code": "CAP 7",
       "subtopic_name": "Princípio Fundamental da Contagem",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -30,7 +30,7 @@
     },
     {
       "external_code": "INTELI-2027-B1-Q02",
-      "chapter_code": "RAC-V1-C04",
+      "chapter_code": "CAP 8",
       "subtopic_name": "Probabilidade Condicional e Teorema de Bayes",
       "block_number": 1,
       "difficulty_tag": "dificil",

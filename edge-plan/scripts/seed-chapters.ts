@@ -16,8 +16,10 @@
  *     theory_md, formulas_card_md, traps_md, sixty_sec_review_md }
  *
  * Os arquivos são processados em ordem alfabética (volume-1.json, volume-2.json,
- * volume-3.json, ...). Cada capítulo é sincronizado com UPSERT na tabela
- * `chapters` pelo conflito único `code` — idempotente, re-rodar nunca duplica.
+ * volume-3.json, ...). pages-manifest.json é ignorado: é um manifesto de
+ * extração do PDF (objeto, não array de capítulos). Cada capítulo é
+ * sincronizado com UPSERT na tabela `chapters` pelo conflito único `code` —
+ * idempotente, re-rodar nunca duplica.
  */
 
 import { createClient } from '@supabase/supabase-js';
@@ -174,7 +176,7 @@ async function main(): Promise<void> {
     files = args.map((a) => resolve(a));
   } else {
     files = readdirSync(dataDir)
-      .filter((f) => f.endsWith('.json'))
+      .filter((f) => f.endsWith('.json') && f !== 'pages-manifest.json')
       .sort() // ordem alfabética: volume-1.json, volume-2.json, volume-3.json...
       .map((f) => join(dataDir, f));
   }

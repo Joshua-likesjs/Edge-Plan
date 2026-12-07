@@ -83,11 +83,58 @@ classificado sob CAP 1/10) alimentam os blocos 3/4.
 
 ```bash
 python3 scripts/build-question-bank.py        # reconstrói banco + 5 simulados + relatório
-node scripts/validate-seed-jsons.mjs          # valida contratos (143 OK)
-npx tsx scripts/seed-exams.ts                 # popula o Supabase (requer .env.local)
+npm run validate:seeds                        # valida contratos (143 OK)
+npm run seed:chapters                         # popula chapters (requer .env.local)
+npm run seed:exams                            # popula exams + questions (requer .env.local)
 npm run build                                 # build Next.js (OK)
+npm run dev                                   # dev server
 ```
+
+Ordem de execução dos seeds (importante): `seed-exams.ts` processa o exame
+virtual `banco-de-questoes` **primeiro** e os simulados oficiais depois — o
+catálogo e os 5 simulados compartilham `external_code` e o upsert pelo conflito
+único global deixaria os simulados vazios na ordem inversa.
+
+## 8.1 Correções pós-seed (2026-12-07)
+
+Problemas reportados ao rodar os seeds e `npm run dev`, e suas correções:
+
+1. **`exams_mode_check` antiga no Supabase** — instalações anteriores tinham
+   `CHECK (mode IN ('official', 'difficulty_drill'))`, sem `'fixed'` (o modo
+   que o seed grava). `supabase/schema.sql` agora derruba e recria a constraint
+   no bloco de migração idempotente com o conjunto completo
+   `('official', 'difficulty_drill', 'real', 'treino', 'fixed')`; idem para
+   `questions_difficulty_tag_check` (`facil/media/dificil/extra_dificil`),
+   derrubada **antes** do rewrite `ALTER TYPE` dos valores legados.
+2. **Validador de `difficulty_tag`** — `seed-exams.ts` aceita agora os rótulos
+   legados `'medio'` → `'media'` e `'muito_dificil'` → `'extra_dificil'`
+   (normaliza in-place, com aviso no log), além dos 4 valores do contrato.
+3. **`pages-manifest.json` quebrava o seed de capítulos** — o loop de arquivos
+   em `seed-chapters.ts` o incluía (é um objeto, não array). Agora é ignorado
+   explicitamente; os volumes 1–3 estavam íntegros no git (18 capítulos).
+4. **Scripts npm ausentes** — `package.json` agora tem `dev`/`build`/`start`
+   e atalhos `seed:chapters`/`seed:exams`/`verify:engine`/`validate:seeds`.
+
+Correções adicionais encontradas durante a validação:
+
+- `sample-2027.json` referenciava capítulos `RAC-V1-C02/C04` (taxonomia V1
+  obsoleta, inexistente na tabela `chapters`) — mapeados para `CAP 7`/`CAP 8`.
+- `tsconfig.json` tinha `ignoreDeprecations: "6.0"` (inválido no TS 5.9.3,
+  quebrava o build) — corrigido para `"5.0"`.
+- `seed-exams.ts` reprocessava o dotfile `.question-bank.generated.json` de
+  execuções anteriores — agora excluído do scan (e gitignored).
+- `schema.sql` criava a policy `"anon all utd"` sem `DROP POLICY IF EXISTS`
+  antes — quebrava a reexecução do schema; corrigido.
+
+Validação sem Supabase real: `scripts/mock-postgrest.mjs` simula o PostgREST
+aplicando as constraints do schema; `scripts/validate-seeds-e2e.sh` roda ambos
+os seeds 2× contra o mock (idempotência) e confere o estado final: 18 capítulos,
+7 exames, 139 questões (137 do catálogo + 2 do sample), 0 erros. `npm run build`
+compila as 12 rotas e `npm run dev` serve todas as páginas com 200.
 
 ## 9. Pendências
 
-- **Seed do Supabase não executado** neste ambiente: sem `NEXT_PUBLIC_SUPABASE_URL`/`ANON_KEY` (`.env.local` ausente). Rodar `npx tsx scripts/seed-exams.ts` com as credenciais configuradas.
+- **Seed do Supabase real não executado** neste ambiente: sem `NEXT_PUBLIC_SUPABASE_URL`/`ANON_KEY` (`.env.local` ausente). Na sua máquina, rode
+  `npm run seed:chapters && npm run seed:exams` com as credenciais configuradas
+  — a validação completa foi feita contra um mock que aplica as mesmas
+  constraints do `schema.sql`.

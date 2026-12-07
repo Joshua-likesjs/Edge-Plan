@@ -65,6 +65,40 @@ const EXAM_TYPES = ['prova_anterior', 'simulado', 'modulo_treino'] as const;
 const DIFFICULTIES = ['facil', 'media', 'dificil', 'extra_dificil'] as const;
 const BLOCKS = [1, 2, 3, 4] as const;
 
+/**
+ * Compatibilidade com JSONs antigos: 'medio' e 'muito_dificil' eram os rótulos
+ * usados antes da unificação do enum de dificuldade. O validador aceita ambos
+ * e os normaliza para o contrato atual ('media' / 'extra_dificil').
+ */
+const DIFFICULTY_LEGACY_MAP: Record<string, (typeof DIFFICULTIES)[number]> = {
+  medio: 'media',
+  muito_dificil: 'extra_dificil',
+};
+
+/** Normaliza difficulty_tag (legacy → contrato atual) ou falha se inválida. */
+function normalizeDifficultyTag(
+  file: string,
+  where: string,
+  value: unknown,
+): (typeof DIFFICULTIES)[number] {
+  if (typeof value !== 'string') {
+    fail(file, `${where}.difficulty_tag deve ser string`);
+  }
+  if ((DIFFICULTIES as readonly string[]).includes(value)) {
+    return value as (typeof DIFFICULTIES)[number];
+  }
+  const mapped = DIFFICULTY_LEGACY_MAP[value];
+  if (mapped) {
+    console.warn(`    ⚠ ${file}: ${where}.difficulty_tag "${value}" (legacy) → "${mapped}"`);
+    return mapped;
+  }
+  fail(
+    file,
+    `${where}.difficulty_tag inválido: ${value} (use ${DIFFICULTIES.join(' | ')}; ` +
+      `legados 'medio' e 'muito_dificil' são mapeados automaticamente)`,
+  );
+}
+
 function fail(file: string, message: string): never {
   throw new Error(`[${file}] ${message}`);
 }
@@ -126,11 +160,15 @@ function validateSeedExam(file: string, data: unknown): SeedExam {
     if (typeof question.correct_option !== 'string' || !keys.has(question.correct_option.toUpperCase())) {
       fail(name, `${where}.correct_option "${String(question.correct_option)}" não está entre as opções`);
     }
-    if (
-      question.difficulty_tag != null &&
-      !DIFFICULTIES.includes(question.difficulty_tag as never)
-    ) {
-      fail(name, `${where}.difficulty_tag inválido: ${String(question.difficulty_tag)}`);
+    if (question.difficulty_tag != null) {
+      // Aceita o contrato atual + legados ('medio' → 'media',
+      // 'muito_dificil' → 'extra_dificil'); reescreve in-place para o
+      // upsert gravar sempre o valor normalizado.
+      question.difficulty_tag = normalizeDifficultyTag(
+        name,
+        where,
+        question.difficulty_tag,
+      );
     }
     if (
       question.points_value != null &&
@@ -242,6 +280,14 @@ function buildBankExam(bankPath: string): SeedExam {
   const bank = JSON.parse(readFileSync(bankPath, 'utf-8')) as BankEntry[];
   if (!Array.isArray(bank) || bank.length === 0) {
     throw new Error('question-bank.json vazio — rode scripts/build-question-bank.py antes.');
+  }
+  // Normaliza difficulty_tag legacy do catálogo ('medio'/'muito_dificil').
+  for (const entry of bank) {
+    entry.difficulty_tag = normalizeDifficultyTag(
+      basename(bankPath),
+      `bank[${entry.external_code}]`,
+      entry.difficulty_tag,
+    );
   }
   return {
     slug: 'banco-de-questoes',
@@ -373,7 +419,10 @@ async function main(): Promise<void> {
     files = args.map((a) => resolve(a));
   } else {
     files = readdirSync(dataDir)
-      .filter((f) => f.endsWith('.json'))
+      // '.question-bank.generated.json' é gerado pelo próprio seed (abaixo)
+      // e persiste em data/exams/ — excluído do scan para não processar o
+      // banco duas vezes em execuções seguintes.
+      .filter((f) => f.endsWith('.json') && f !== '.question-bank.generated.json')
       .map((f) => join(dataDir, f));
     // Tarefa 2: inclui o banco de questões (catálogo completo) como exame
     // virtual 'banco-de-questoes' — os geradores dinâmicos sorteiam dele.
@@ -382,7 +431,13 @@ async function main(): Promise<void> {
       const bankExam = buildBankExam(bankPath);
       const bankFile = join(dataDir, '.question-bank.generated.json');
       writeFileSync(bankFile, JSON.stringify(bankExam));
-      files.push(bankFile);
+      // O banco compartilha external_code com os simulados oficiais (o catálogo
+      // é deduplicado sobre as mesmas provas). Como o upsert usa o conflito
+      // único global external_code, quem for processado por último "possui" a
+      // questão — e o exame anterior fica vazio. Processamos o banco PRIMEIRO:
+      // os simulados oficiais (24 questões cada) ficam íntegros e o catálogo
+      // retém apenas as questões que não entram em nenhum simulado.
+      files.unshift(bankFile);
     }
   }
 

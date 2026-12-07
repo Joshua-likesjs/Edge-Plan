@@ -65,7 +65,7 @@ CREATE TABLE IF NOT EXISTS exams (
   slug             TEXT NOT NULL UNIQUE,             -- ex.: 'inteli-2024-prova'
   title            TEXT NOT NULL,
   exam_type        exam_type NOT NULL,
-  mode             TEXT NOT NULL DEFAULT 'official' CHECK (mode IN ('official', 'difficulty_drill')),
+  mode             TEXT NOT NULL DEFAULT 'fixed' CHECK (mode IN ('fixed', 'official', 'difficulty_drill', 'real', 'treino')),
   allow_discard    BOOLEAN NOT NULL DEFAULT TRUE,
   duration_minutes INTEGER NOT NULL CHECK (duration_minutes > 0),
   created_at       TIMESTAMPTZ NOT NULL DEFAULT now()
@@ -77,7 +77,7 @@ CREATE TABLE IF NOT EXISTS exams (
 --         descarte) | 'fixed' (provas/simulados carregados via seed).
 --   allow_discard: habilita a passada de descarte do formato Adalove.
 ALTER TABLE exams ADD COLUMN IF NOT EXISTS mode TEXT NOT NULL DEFAULT 'fixed'
-  CHECK (mode IN ('fixed', 'official', 'difficulty_drill'));
+  CHECK (mode IN ('fixed', 'official', 'difficulty_drill', 'real', 'treino'));
 ALTER TABLE exams ADD COLUMN IF NOT EXISTS allow_discard BOOLEAN NOT NULL DEFAULT TRUE;
 
 CREATE INDEX IF NOT EXISTS idx_exams_type ON exams (exam_type);
@@ -198,13 +198,25 @@ ALTER TABLE exam_attempts ADD COLUMN IF NOT EXISTS honest_score NUMERIC(8,2);
 ALTER TABLE exam_attempts ADD COLUMN IF NOT EXISTS gross_score NUMERIC(8,2);
 ALTER TABLE attempt_answers ADD COLUMN IF NOT EXISTS flagged_topic_tags TEXT[] NOT NULL DEFAULT '{}';
 ALTER TABLE attempt_answers ADD COLUMN IF NOT EXISTS time_spent_seconds INTEGER NOT NULL DEFAULT 0;
+
+-- Unificação do enum de dificuldade (instalações antigas usavam 'medio' e
+-- 'muito_dificil'): primeiro derruba a constraint antiga (senão o rewrite
+-- abaixo a viola), reescreve os valores e recria a constraint unificada.
+-- O mesmo vale para exams.mode, que agora aceita os modos de geração da
+-- Tarefa 2 ('fixed' para seeds, 'official'/'difficulty_drill' para geradores)
+-- além de 'real'/'treino'.
+ALTER TABLE questions DROP CONSTRAINT IF EXISTS questions_difficulty_tag_check;
 ALTER TABLE questions ALTER COLUMN difficulty_tag TYPE TEXT USING
   CASE difficulty_tag::TEXT WHEN 'medio' THEN 'media' WHEN 'muito_dificil' THEN 'extra_dificil' ELSE difficulty_tag::TEXT END;
-ALTER TABLE questions DROP CONSTRAINT IF EXISTS questions_difficulty_tag_check;
 ALTER TABLE questions ADD CONSTRAINT questions_difficulty_tag_check
   CHECK (difficulty_tag IS NULL OR difficulty_tag IN ('facil', 'media', 'dificil', 'extra_dificil'));
+
+-- Drop da constraint antiga de exams.mode (instalações anteriores tinham
+-- CHECK (mode IN ('official', 'difficulty_drill')) sem 'fixed') e recriação
+-- com todos os modos usados pelo app e pelos seeds.
 ALTER TABLE exams DROP CONSTRAINT IF EXISTS exams_mode_check;
-ALTER TABLE exams ADD CONSTRAINT exams_mode_check CHECK (mode IN ('official', 'difficulty_drill'));
+ALTER TABLE exams ADD CONSTRAINT exams_mode_check
+  CHECK (mode IN ('official', 'difficulty_drill', 'real', 'treino', 'fixed'));
 
 -- --------------------------------------------------------------------------
 -- RLS — V1 roda com anon key e sem usuários: políticas permissivas para
@@ -240,6 +252,7 @@ CREATE POLICY "anon all topic difficulties" ON user_topic_difficulties FOR ALL T
 
 -- Tarefa 2: dificuldades por tópico (MVP anônimo, como attempts/answers).
 ALTER TABLE user_topic_difficulties ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "anon all utd" ON user_topic_difficulties;
 CREATE POLICY "anon all utd" ON user_topic_difficulties FOR ALL TO anon, authenticated USING (true) WITH CHECK (true);
 
 -- --------------------------------------------------------------------------

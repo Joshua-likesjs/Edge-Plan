@@ -4,9 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev",
     "build": "next build",
-    "extract:chapters": ".venv\\Scripts\\python.exe scripts\\extract-pdf-pages.py"
+    "start": "next start",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "extract:chapters": ".venv\\Scripts\\python.exe scripts\\extract-pdf-pages.py",
+    "seed:chapters": "tsx scripts/seed-chapters.ts",
+    "seed:exams": "tsx scripts/seed-exams.ts",
+    "verify:engine": "tsx scripts/verify-engine.ts",
+    "validate:seeds": "node scripts/validate-seed-jsons.mjs"
   },
   "keywords": [],
   "author": "",

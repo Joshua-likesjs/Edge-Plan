@@ -16,6 +16,10 @@ raw-txts/
 *.tsbuildinfo
 next-env.d.ts
 
+# seed — exame virtual gerado pelo próprio seed-exams.ts
+edge-plan/data/exams/.question-bank.generated.json
+edge-plan/data/reports/seed-*.json
+
 # python
 __pycache__/
 *.pyc
