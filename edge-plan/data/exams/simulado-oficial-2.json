@@ -7,103 +7,106 @@
   "duration_minutes": 90,
   "questions": [
     {
-      "external_code": "INTELI-2022-1-S2-Q11",
-      "chapter_code": "CAP 2",
+      "external_code": "INTELI-2025-Q23",
+      "chapter_code": "CAP 1",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 2"
+        "CAP 1",
+        "CAP 8",
+        "CAP 13"
       ],
-      "statement_md": "Para finalizar seu projeto de tentar conter o aumento do aquecimento global causado pela queima de combustíveis fósseis, Elon Musk lançou a telha fotovoltaica da Tesla. Seu projeto inovador substitui o telhado comum de forma orgânica, pois a estética não é alterada e o custo é mais baixo em relação aos painéis solares.\n\nAnalise as medidas deste telhado, considerando que suas duas “águas” possuem as mesmas dimensões e que todas as telhas serão trocadas pelas telhas fotovoltaicas:\n\nDe acordo com a inclinação do telhado, com a quantidade de horas de Sol por dia e com a localização do imóvel, determinado software calculou que, para esse telhado, cada metro quadrado das telhas fotovoltaicas será capaz de produzir 0,55 kWh por mês.\n\nSendo assim, a produção de energia desse telhado, por mês, nessas condições, será de",
+      "statement_md": "Venture Capital (VC), também conhecido como capital de risco, é uma forma de investimento de alto risco em que fundos formados por investidores aportam um capital para empresas, usualmente startups em início de operação, com pouco ou até mesmo nenhum faturamento. Devido ao alto risco das startups não terem sucesso, os fundos de\nVC trabalham com uma estratégia de pulverização dos investimentos, ou seja, eles aportam quantias em diversas empresas em formação, analisando que o sucesso de uma delas pode compensar o fracasso de outras, garantindo assim um investimento global com altos retornos.\n\nUm fundo de VC desenvolveu uma metodologia de análise de probabilidade de sucesso de novas startups após um certo tempo, baseada em indicadores financeiros, apetite do mercado para a inovação proposta, experiência dos fundadores e outros fatores estratégicos. Este fundo está analisando o investimento em três startups promissoras. A\nstartup A teve uma probabilidade de sucesso avaliada em 40%, enquanto a startup B teve uma probabilidade avaliada de 50% e a C, em 60%.\n\nDe posse dessas informações, qual a probabilidade de exatamente duas das três startups serem bem-sucedidas?",
       "options": [
         {
           "key": "A",
-          "text_md": "71,5 kWh."
+          "text_md": "100%"
         },
         {
           "key": "B",
-          "text_md": "132,0 kWh."
+          "text_md": "8%"
         },
         {
           "key": "C",
-          "text_md": "134,8 kWh."
+          "text_md": "38%"
         },
         {
           "key": "D",
-          "text_md": "143,0 kWh."
+          "text_md": "62%"
         },
         {
           "key": "E",
-          "text_md": "260,0 kWh."
+          "text_md": "0,2%"
         }
       ],
-      "correct_option": "D",
-      "solution_md": null
+      "correct_option": "C",
+      "solution_md": "Solução: Vamos calcular a probabilidade de fracasso (complementar de sucesso)\n𝑃(𝐴𝑐) = 1 − 𝑃(𝐴)\n𝑃(𝐴) = 40% ⇒ 𝑃(𝐴𝐶) = 60%\n𝑃(𝐵) = 50% ⇒ 𝑃(𝐵𝑐) = 50%\n𝑃(𝐶) = 60% ⇒ 𝑃(𝐶𝑐) = 40%\nAbrindo em casos,\nI.   As empresas A e B serem bem-sucedidas e C não: 𝑃(𝐴) ∙ 𝑃(𝐵) ∙ 𝑃(𝐶𝑐) = 40% × 50% × 40% = 8%\nII. As empresas A e C serem bem-sucedidas e B não: 𝑃(𝐴) ∙ 𝑃(𝐶) ∙ 𝑃(𝐵𝑐) = 40% × 60% × 50% = 12%\nIII. As empresas B e C serem bem-sucedidas e A não: 𝑃(𝐵) ∙ 𝑃(𝐶) ∙ 𝑃(𝐴𝑐) = 50% × 60% × 60% = 18%\nProbabilidade total: 8% + 12% + 18% = 38%"
     },
     {
-      "external_code": "INTELI-2025-Q09",
-      "chapter_code": "CAP 2",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 2"
-      ],
-      "statement_md": "Uma empresa de tecnologia distribui os seus lucros e resultados para os seus colaboradores no formato de um multiplicador do salário base de cada colaborador 𝑀(𝑥), onde 𝑥 é a sua nota da avaliação de desempenho individual, sendo uma função baseada em dois critérios:\n\n• Um componente constante, que é o mesmo para toda a empresa;\n\n• Um componente variável que é diretamente proporcional à 𝑥, onde 𝑥 pode variar de 0 a 10.\n\nPortanto, o multiplicador final do bônus para cada colaborador é dado pela função 𝑀(𝑥) =\n𝑎𝑥 + 𝑏.\n\nEm 2023, a empresa teve um resultado positivo e realizou a distribuição de lucros e resultados. Marta teve um desempenho excelente, com avaliação de nota 9,5, e recebeu um bônus de 1,45 vezes o seu salário. Já André teve um desempenho um pouco menor, tendo sua avaliação com nota 7,0, e recebeu um bônus de 1,2 vezes o seu salário.\n\nJúlia teve um ótimo desempenho, com sua avaliação ficando em 𝟖, 𝟓. Como base nos critérios apresentados acima, pode-se afirmar que o seu bônus será de",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1,05 vezes o seu salário"
-        },
-        {
-          "key": "B",
-          "text_md": "1,15 vezes o seu salário"
-        },
-        {
-          "key": "C",
-          "text_md": "1,25 vezes o seu salário"
-        },
-        {
-          "key": "D",
-          "text_md": "1,35 vezes o seu salário"
-        },
-        {
-          "key": "E",
-          "text_md": "1,45 vezes o seu salário"
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "Solução: Substituindo os valores dados na função 9,5𝑎 + 𝑏 = 1,45\n{\n7𝑎 + 𝑏 = 1,2\nSubtraindo as equações: 2,5𝑎 = 0,25 ⇒ 𝑎 = 0,1. Substituindo em uma equação, 𝑏 = 0,5\n𝑀(𝑥) = 0,1𝑎 + 0,5 ⇒ 𝑀(8,5) = 1,35"
-    },
-    {
-      "external_code": "INTELI-2024-Q11",
+      "external_code": "INTELI-2022-2-Q03",
       "chapter_code": "CAP 4",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 4",
-        "CAP 6"
+        "CAP 4"
       ],
-      "statement_md": "Um sistema de inteligência artificial começa seu aprendizado sem saber quase nada e precisa analisar vários acontecimentos em busca de relações de causa e consequência. Diante disso, considere que uma IA, ao analisar vídeos, tenta entender quedas e que, inicialmente, não entende que existe uma força gravitacional atuando.\n\nEssa IA analisará um conjunto de situações em que existe um “antes” e um “depois” em busca de analisar esta proposição:\n\nSE “corpo está no ar”, ENTÃO “corpo cai”.\n\nNeste quadro, a análise de vídeo está parcialmente concluída nas situações de I até IV:\n\nPara avaliar se a proposição é verdadeira, é necessário concluir a análise de vídeo:",
+      "statement_md": "Sabe-se que as publicidades online são exibidas para os usuários de acordo com as informações pessoais e com as preferências de busca. Recentemente, determinada profissional, responsável pela administração de um banco de dados publicitários, percebeu que seu acervo estava categorizado e configurado para exibição de acordo com duas características do usuário: sexo, masculino ou feminino, e idade, jovem ou sênior. A profissional, no entanto, notou que parte do acervo se encontrava em duplicidade, pois havia propagandas que possuíam requisitos de exibição tanto para idades quanto para sexos específicos.\n\nSabendo que existem 375 anúncios distintos nesse banco de dados, sendo 258 propagandas catalogadas de acordo com o sexo e 217 publicidades indexadas de acordo com a idade, pode-se afirmar que a quantidade de anúncios em duplicidade é igual a",
       "options": [
         {
           "key": "A",
-          "text_md": "da situação I."
+          "text_md": "21."
         },
         {
           "key": "B",
-          "text_md": "das situações I ou III."
+          "text_md": "41."
         },
         {
           "key": "C",
-          "text_md": "das situações I ou IV."
+          "text_md": "50."
         },
         {
           "key": "D",
-          "text_md": "das situações II ou IV."
+          "text_md": "82."
         },
         {
           "key": "E",
-          "text_md": "de todas as situações."
+          "text_md": "100."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Primeiramente, desenha-se o Diagrama de Venn conforme exposto: Posteriormente, somam-se os valores para que totalizem 375. Portanto: 258 – x + x + 217 – x = 375 475 – x = 375\nX = 100"
+    },
+    {
+      "external_code": "INTELI-2024-Q53",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 4",
+        "CAP 7"
+      ],
+      "statement_md": "Como as startups são diferentes, é necessário permutar, ou seja, multiplicar por 4! = 24.\nEntão, o número de formas de alocar as startups seria 45 × 24 = 1.080.\n\nFaltando agora, alocar as 6 pessoas nas startups sem que nenhuma fique vazia.\n\nPor serem 6 pessoas podemos distribuir das seguintes formas:\n\n1º caso: 3/1/1/1: 4 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,3 ∙ 𝐶3,1 ∙ 𝐶2,1 ∙ 𝐶1,1 = 20 × 3 × 2 × 1 = 120\nNesse caso então temos: 120 × 4 = 480 possibilidades de distribuir as pessoas\n\n2º caso: 2/2/1/1: 6 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,2 ∙ 𝐶4,2 ∙ 𝐶2,1 ∙ 𝐶1,1 = 15 × 6 × 2 × 1 = 180\nNesse caso então temos: 6 × 180 = 1080 possibilidades de distribuir as pessoas\nSomando os casos: 1.080 + 480 = 1.560 formas de distribuir as pessoas nas startups.\n\nAssim, o número pedido é 1080 × 1560 = 1.684.800.\n\nUm complexo formado por 6 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, com centro no segmento A̅̅ ̅̅B, está identificada pela linha tracejada que contém exatamente dois pontos do complexo, conforme mostra a planta baixa a seguir.\n\nA\n.\n\nB\n\nNessa planta, os prédios são todos em formato de quadrados, sendo que o maior deles tem lado 40 m e os cinco menores têm lado 20 m. Nessas condições, qual é o percentual da área de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "50%"
+        },
+        {
+          "key": "B",
+          "text_md": "47,82%"
+        },
+        {
+          "key": "C",
+          "text_md": "45,86%"
+        },
+        {
+          "key": "D",
+          "text_md": "42,71%"
+        },
+        {
+          "key": "E",
+          "text_md": "38,23%"
         }
       ],
       "correct_option": "C",
@@ -140,113 +143,42 @@
           "text_md": "250"
         }
       ],
-      "correct_option": "C",
+      "correct_option": "E",
       "solution_md": "Solução: Considerando o desconto e o custo por assinatura, cada venda irá gerar, em reais, 300 − 30 − 20 = 250\nAssim, para não haver prejuízo, o valor de 𝑛 será\n50.000\n𝑛 = = 200 250"
     },
     {
-      "external_code": "INTELI-2024-Q37",
+      "external_code": "INTELI-2022-1-Q17",
       "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 2",
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "O uso da computação em simulações de acidentes naturais é extremamente importante, pois é\npossível prever as consequências e, possivelmente, evitá-las.\n\nA simulação sobre as consequências devastadoras de terremotos utiliza como modelo para o cálculo de sua magnitude 𝑀 da escala Richter a seguinte fórmula matemática:\n\n2 𝐸\n𝑀 = log ( ),\n\n3 𝐸0\n\nem que 𝐸 é a energia liberada no terremoto, em kWh, e 𝐸0 = 7 ∙ 10−3 kWh.\n\nEm uma simulação, os programadores criaram duas situações: uma supondo uma magnitude\n𝑀1 = 10 e, outra, supondo uma magnitude 𝑀2 = 6.\n\nNessa simulação, pode-se afirmar que a energia liberada na situação hipotética 1 é maior que a energia liberada na situação hipotética 2 em:\n\n5",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "3"
-        },
-        {
-          "key": "B",
-          "text_md": "103"
-        },
-        {
-          "key": "C",
-          "text_md": "5 ∙ 104"
-        },
-        {
-          "key": "D",
-          "text_md": "106"
-        },
-        {
-          "key": "E",
-          "text_md": "2 ∙ 108"
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": "Solução: A definição de logaritmos diz que:  log𝑏 𝑎  = 𝑐 ⇒ 𝑎 = 𝑏𝑐\nAssim, na primeira situação: 2 𝐸1 𝐸1 𝐸1 10 = log ( )  ⇒ log ( )  = 15 ⇒ = 1015 ⇒ 𝐸\n3 𝐸 1 = 𝐸0 ∙ 1015 0 𝐸0 𝐸0\nNa segunda situação 2 𝐸2 𝐸2 𝐸2 6 = log ( )  ⇒log ( )  = 9 ⇒ = 109 ⇒ 𝐸 = 𝐸\n𝐸 0 ∙ 109 3 𝐸0 0 𝐸 2 0\nDividindo: 𝐸1 𝐸0 ∙ 1015\n= = 106\n𝐸 𝐸0 ∙ 109 2"
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q06",
-      "chapter_code": "CAP 6",
-      "block_number": 1,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 6",
         "CAP 2"
       ],
-      "statement_md": "Uma medida utilizada para avaliar o desempenho de um processador, o qual é um componente de celulares ou computadores, é a densidade de transistores, definida como o número de transistores por centímetro quadrado. Em 1965, Gordon Earle Moore profetizou que, a cada 18 meses, a quantidade de transistores colocados em uma mesma área poderia ser dobrada mantendo-se o mesmo custo de fabricação.\n\nConsiderando-se verdadeira essa lei, conhecida como Lei de Moore, e que em determinado período a densidade seja de transistores por cm2 de área, após quantos anos essa densidade passará para transistores por cm2 de área?",
+      "statement_md": "Uma estudante de algoritmos precisa escrever um programa que, ao receber quatro valores distintos, identifique o maior valor numérico entre os quatro dados. Para isso, ela deverá fazer comparações entre dois valores por vez. Após cada comparação, é possível saber qual é o maior e qual é o menor dos dois valores comparados.\n\nPara garantir que o sistema dela sempre retorne corretamente ao maior valor, o mínimo de comparações necessárias corresponde a",
       "options": [
         {
           "key": "A",
-          "text_md": "8."
+          "text_md": "2."
         },
         {
           "key": "B",
-          "text_md": "9."
+          "text_md": "3."
         },
         {
           "key": "C",
-          "text_md": "12."
+          "text_md": "4."
         },
         {
           "key": "D",
-          "text_md": "13,5."
+          "text_md": "6."
         },
         {
           "key": "E",
-          "text_md": "144."
+          "text_md": "24."
         }
       ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2025-Q03",
-      "chapter_code": "CAP 6",
-      "block_number": 1,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 6"
-      ],
-      "statement_md": "O framework de desenvolvimento ágil chamado Scrum é um modelo considerado como referência geral para o gerenciamento de projetos de tecnologia em muitas empresas.\nNeste framework, o projeto é dividido em ciclos regulares de tempo, chamados sprints.\nUma startup está iniciando o desenvolvimento de um novo produto, e decidiu adotar o\nScrum para gerenciar o projeto, e foi definido que cada sprint vai demorar uma semana.\n\nA cada início de sprint, é definido o backlog de tarefas, ou seja, o número de atividades que precisam ser executadas na sprint para que o projeto possa progredir. À medida que o projeto vai evoluindo, há um aumento progressivo no número de tarefas do backlog.\n\nSabe-se que a equipe de desenvolvimento teve o seguinte número de tarefas por sprint no primeiro mês:\n\n• Sprint 1: 6 tarefas\n• Sprint 2: 10 tarefas\n• Sprint 3: 14 tarefas\n• Sprint 4: 18 tarefas\n\nConsidera-se que a progressão se mantém uniforme até que se atinja um backlog de 50 tarefas por sprint, onde a equipe estará com capacidade máxima de desenvolvimento.\n\nEm qual sprint ocorrerá esse momento?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "10"
-        },
-        {
-          "key": "B",
-          "text_md": "11"
-        },
-        {
-          "key": "C",
-          "text_md": "12"
-        },
-        {
-          "key": "D",
-          "text_md": "13"
-        },
-        {
-          "key": "E",
-          "text_md": "14"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: A sequência numérica apresentada é uma PA, com 𝑎1 = 6 e 𝑟 = 4.\nQueremos o 𝑛 tal que 𝑎𝑛 = 50\nTermo geral da PA,\n𝑎𝑛 = 𝑎1 + (𝑛 − 1)𝑟 ⇒\n⇒ 50 = 6 + (𝑛 − 1) × 4 ⇒\n⇒ 𝑛 = 12"
+      "correct_option": "B",
+      "solution_md": "PágPáingiana 1 384"
     },
     {
       "external_code": "INTELI-2025-Q22",
@@ -283,7 +215,145 @@
       "solution_md": "Solução: A sequência é uma PA de razão 1. Usando o termo geral da PA\n𝑇(𝑛) = 𝑇(1) + (𝑛 − 1)𝑟 ⇒\n⇒ 𝑇(20) = 𝑇(1) + 19𝑟 = 20\nObservação: Informalmente, testando valores iniciais consegue-se notar que 𝑇(𝑛) = 𝑛."
     },
     {
-      "external_code": "INTELI-2024-Q01",
+      "external_code": "INTELI-2022-1-Q06",
+      "chapter_code": "CAP 6",
+      "block_number": 1,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 6",
+        "CAP 2"
+      ],
+      "statement_md": "Uma medida utilizada para avaliar o desempenho de um processador, o qual é um componente de celulares ou computadores, é a densidade de transistores, definida como o número de transistores por centímetro quadrado. Em 1965, Gordon Earle Moore profetizou que, a cada 18 meses, a quantidade de transistores colocados em uma mesma área poderia ser dobrada mantendo-se o mesmo custo de fabricação.\n\nConsiderando-se verdadeira essa lei, conhecida como Lei de Moore, e que em determinado período a densidade seja de transistores por cm2 de área, após quantos anos essa densidade passará para transistores por cm2 de área?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "8."
+        },
+        {
+          "key": "B",
+          "text_md": "9."
+        },
+        {
+          "key": "C",
+          "text_md": "12."
+        },
+        {
+          "key": "D",
+          "text_md": "13,5."
+        },
+        {
+          "key": "E",
+          "text_md": "144."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-Q13",
+      "chapter_code": "CAP 6",
+      "block_number": 1,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 6",
+        "CAP 9"
+      ],
+      "statement_md": "Neste quadro, há a correspondência de números da base decimal para a base hexadecimal.\n\nBase decimal 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n\nBase hexadecimal 0 1 2 3 4 5 6 7 8 9 A B C D E F\n\nVeja como é a feita a conversão do sistema hexadecimal, que é posicional e de base 16, para o sistema decimal:\n\nA sequência de números decimais 15, 16, 17, 18, 19, 20, ao ser convertida para o sistema hexadecimal, será escrita como:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "10, 11, 12, 13, 14, 15."
+        },
+        {
+          "key": "B",
+          "text_md": "F, 11, 12, 13, 14, 15."
+        },
+        {
+          "key": "C",
+          "text_md": "F, 1F, 2F, 3F, 4F, 5F."
+        },
+        {
+          "key": "D",
+          "text_md": "F, F1, F2, F3, F4, F5."
+        },
+        {
+          "key": "E",
+          "text_md": "F, 10, 11, 12, 13, 14."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q05",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "Muitos softwares utilizados nos computadores por engenheiros e arquitetos já ganharam suas versões para smartphones, chamados então de aplicativos. Considere estes aplicativos instalados em um smartphone e seus respectivos tamanhos:\n\nSabendo-se que 1 GB =  210 MB, pode-se afirmar que o tamanho médio desses aplicativos corresponde a:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "46,38 MB"
+        },
+        {
+          "key": "B",
+          "text_md": "57,40 MB"
+        },
+        {
+          "key": "C",
+          "text_md": "231,90 MB"
+        },
+        {
+          "key": "D",
+          "text_md": "407,82 MB"
+        },
+        {
+          "key": "E",
+          "text_md": "639,72 MB"
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Solução: Convertendo de unidade os arquivos que estão com seus tamanhos em GB: • CAD: 1,2 GB = 1,2 × 210 MB = 1228,8 MB\n• Modelagem 3D: 1,7 GB = 1,7 × 210 MB = 1740,8 MB\nAssim, o tamanho médio será: 100,9 + 71,9 + 1128,8 + 1740,8 + 56,2\n𝑥̅ = = 639,72 MB\n5"
+    },
+    {
+      "external_code": "INTELI-2023-Q21",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "A OpenAI é uma empresa que explora conceitos de manipulação da linguagem humana, desenvolvendo modelos chamados de Generative Pre-Training Transformer (GPT).\n\nO GPT-3, algoritmo mais atual da empresa, é capaz de produzir textos muito semelhantes àquilo que os seres humanos conseguem, sendo possível utilizá-lo para diálogo com o homem, para escrever artigos científicos, notícias e até mesmo induzir o algoritmo à produção de fake news.\n\nEssa capacidade é resultado do treinamento da inteligência artificial, que foi submetida à análise de, aproximadamente, 43 terabytes de texto.\n\nA título de comparação, uma versão textual da Bíblia possui apenas 4 megabytes. Dessa forma, considerando que um terabyte possua 1012 bytes e um megabyte possua 106 bytes, pode-se afirmar que a GPT-3 foi treinada por um material",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 075 vezes maior que a Bíblia."
+        },
+        {
+          "key": "B",
+          "text_md": "3 900 vezes maior que a Bíblia."
+        },
+        {
+          "key": "C",
+          "text_md": "1 000 000 vezes maior que a Bíblia."
+        },
+        {
+          "key": "D",
+          "text_md": "3 900 000 vezes maior que a Bíblia."
+        },
+        {
+          "key": "E",
+          "text_md": "10 750 000 vezes maior que a Bíblia."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "PPáággininaa | 2 411"
+    },
+    {
+      "external_code": "INTELI-2023-Q01",
       "chapter_code": "CAP 8",
       "block_number": 2,
       "difficulty_tag": "medio",
@@ -292,105 +362,105 @@
         "CAP 7",
         "CAP 9"
       ],
-      "statement_md": "Gabarito\n\nProcesso Seletivo\n\n2024.1\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nBEM-VINDOS AO PRIMEIRO\nPROCESSO SELETIVO ADAPTATIVO\n\nDO BRASIL\n\nEste é um gabarito comentado de todas as questões realizadas em nosso processo seletivo – eixo prova, que ocorreu no dia 22/10/2023.\n\nLembrando que nosso processo é dividido em 4 blocos, onde o candidato percorre uma trilha de acordo com seu desempenho durante a prova. Neste arquivo você irá encontrar todas as questões que foram disponibilizadas, independente do caminho percorrido. Note que, por conta disso, existirão questões parecidas, porém com grau de complexidade diferente.\n\nAlém disso, para evitar possíveis fraudes, durante a aplicação da prova, as questões foram embaralhadas randomicamente, por isso, dentro deste caderno solução, decidimos não as numerar. O mesmo ocorreu com as alternativas de cada questão, que também foram embaralhadas durante a prova.\n\nBons estudos a todos!\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nApós cadastrar todos os estudantes de uma nova turma do Inteli, o administrador do sistema precisa gerar aleatoriamente senhas provisórias para cada um deles. Estas senhas podem ter quatro ou cinco dígitos e para gerá-las ele procede da seguinte forma:\n\n● Considera-se a data de aniversário do estudante na forma DDMM, isto é, dia de nascimento com dois dígitos e mês de nascimento com dois dígitos.\n\n● Considera-se o número DDMM como 𝑥 e, então, a senha é dada pela função:\n\n𝑆(𝑥) = 2020 + 4𝑥,\n\nsendo 2020 escolhido como uma homenagem ao ano de fundação do Inteli.\n\nPor exemplo: Alice nasceu em 04/10/2003. Portanto, sua senha será:\n\n2020 + 4 ∙ (0410) = 3660\n\nSabendo-se que a senha de acesso de Maíra é 8428, pode-se afirmar que a data de aniversário dela corresponde a:",
+      "statement_md": "Ao ingressarem no Instituto de Tecnologia e Liderança (Inteli), os alunos deverão criar um login com senha na plataforma Adalove, cujo nome é uma homenagem a Augusta Ada Byron King. Também conhecida como Ada Lovelace, a matemática foi pioneira na programação ao desenvolver o primeiro algoritmo de computador capaz de calcular os números de Bernoulli.\n\nDiante dessas informações, considere que um calouro deseja criar sua senha utilizando apenas as seis letras que compõem a sigla INTELI, de tal forma que as duas letras “I” não fiquem juntas. Sendo assim, de quantas maneiras distintas esse aluno poderá criar a própria senha?",
       "options": [
         {
           "key": "A",
-          "text_md": "17/01"
+          "text_md": "30."
         },
         {
           "key": "B",
-          "text_md": "16/02"
+          "text_md": "120."
         },
         {
           "key": "C",
-          "text_md": "08/07"
+          "text_md": "240."
         },
         {
           "key": "D",
-          "text_md": "21/07"
+          "text_md": "380."
         },
         {
           "key": "E",
-          "text_md": "26/12"
+          "text_md": "720."
         }
       ],
-      "correct_option": "B",
-      "solution_md": "Solução: A senha de acesso é o 𝑆(𝑥), logo, 𝑆(𝑥) = 8428 ⇒ 2020 + 4𝑥 = 8428 ⇒ 𝑥 = 1602.\nEntão, a data de aniversário é 16/02."
+      "correct_option": "C",
+      "solution_md": null
     },
     {
-      "external_code": "INTELI-2024-Q15",
-      "chapter_code": "CAP 7",
+      "external_code": "INTELI-2022-2-Q23",
+      "chapter_code": "CAP 9",
       "block_number": 2,
       "difficulty_tag": "medio",
       "tags": [
-        "CAP 7",
+        "CAP 9",
+        "CAP 6"
+      ],
+      "statement_md": "Como forma de economizar banda e transmitir mais rapidamente as mensagens, um aplicativo de mensagens usará códigos numéricos para identificar emojis.\n\nCada emoji será associado a um único número binário, cuja sequência está exemplificada a seguir:\n\nBase 10 1 2 3 4 5 6 7 8 9 10 ...\nBinário 1 10 11 100 101 110 111 1000 1001 1010 ...\n\nOs desenvolvedores preveem que o aplicativo tenha 100 emojis. Assim, eles devem escolher um tamanho de código que seja capaz de enumerar a quantidade correta de emojis – por exemplo, para 10 emojis, seria necessário um código de 4 dígitos.\n\nDessa forma, o número de dígitos do código utilizado para esse aplicativo deve ser, no mínimo, de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4 dígitos."
+        },
+        {
+          "key": "B",
+          "text_md": "6 dígitos."
+        },
+        {
+          "key": "C",
+          "text_md": "7 dígitos."
+        },
+        {
+          "key": "D",
+          "text_md": "8 dígitos."
+        },
+        {
+          "key": "E",
+          "text_md": "40 dígitos."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "O número 100, escrito em binário, é 1 100 100. Portanto, são necessários 7 dígitos."
+    },
+    {
+      "external_code": "INTELI-2022-2-Q06",
+      "chapter_code": "CAP 11",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 11",
         "CAP 13",
         "CAP 1"
       ],
-      "statement_md": "Para guardar seus ativos digitais numa carteira digital, um usuário optou por fazer a segurança com palavras-chave. Esse tipo de segurança consistia em 20 palavras distintas que deveriam ser digitadas em determinada ordem para ter acesso ao conteúdo da carteira.\n\nDessa forma, esse usuário anotou as 20 palavras arbitrariamente em um papel, fotografou-o e guardou essa foto em seu e-mail. Entretanto, por segurança, ele mudou a ordem das palavras ao colocá-las no papel.\n\nCom base nessas informações, suponha que uma quadrilha de cibercriminosos consiga acesso à\nfotografia do usuário e que seja capaz de inserir cada ordem na carteira em 1 segundo. Diante disso, pode-se afirmar que a quadrilha conseguirá acessar a carteira após inserir:",
+      "statement_md": "Muitas aeronaves utilizam um sistema de propulsão eletromecânico constituído por uma hélice, um motor elétrico do tipo Brushless e um controlador eletrônico de velocidade. Ademais, um dos itens analisados para estudar a performance de um sistema como esse é a velocidade de rotação do motor.\n\nConsidere que, para certo sistema, o gráfico da velocidade angular do motor (rpm) em função do tempo de funcionamento é dado por esta parábola:\n\nA partir dessas informações, é possível concluir que a fórmula de uma função quadrática associada a esse gráfico é\n\n1",
       "options": [
         {
           "key": "A",
-          "text_md": "20! ordens distintas, o que é inviável de ser feito em um mês."
+          "text_md": "y   x2 5 7"
         },
         {
           "key": "B",
-          "text_md": "20! ordens distintas, o que é viável de ser feito em um mês."
+          "text_md": "y   x2 5 1"
         },
         {
           "key": "C",
-          "text_md": "400 ordens distintas, o que é viável de ser feito em um mês."
+          "text_md": "y  x2 10x  7 ."
         },
         {
           "key": "D",
-          "text_md": "2020 ordens distintas, o que é inviável de ser feito em um mês."
+          "text_md": "y  x2  x  ."
         },
         {
           "key": "E",
-          "text_md": "2020 ordens distintas, o que é viável de ser feito em um mês."
+          "text_md": "y  x  3 ."
         }
       ],
       "correct_option": "A",
-      "solution_md": "Solução: Ele deve testar todas as 20! permutações.\nEstimando o a ordem de grandeza: 20! = 20 × 19 × … × 10 × 9! > 1011 × 9! = 362.880 × 1011 ≅ 3600 × 1013  𝑠 = 1013 h tempo muito superior a um mês: 24 × 30 = 720 h"
+      "solution_md": "Primeiramente, considere a função quadrática y = ax2 + bx + c .\nComo os pontos (1,4), (5,8) e (9,4) pertencem ao gráfico, tem-se: 4 = a 1+ b 1+ c (I) 8 = a 52 + b 5 + c (II) 4 = a 92 + b 9 + c (III)\nFazendo (II) – (I), tem-se: 24a + 4b = 4  6a + b = 1  (IV)\nFazendo (III) – (I), tem-se: 80a + 8b = 0  b = −10a  (V) 1\nSubstituindo (V) em (IV), tem-se: 6a −10a =1  a = −\n4 1 5\nEm (IV):  − \n6    + b = 1  b =\n 4  2 1 5 7\nEm (I): 4 = − + + c  c =\n4 2 4 1 5 7\nAssim, a função é y = − x2 + x +\n4 2 4\nObs.: O estudante tem a opção de testar as alternativas, para encontrar a equação que é satisfeita por todos os pares ordenados fornecidos no gráfico."
     },
     {
-      "external_code": "INTELI-2024-Q18",
-      "chapter_code": "CAP 7",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 7",
-        "CAP 9"
-      ],
-      "statement_md": "Dois amigos combinaram de compartilhar uma senha composta por 3 letras do alfabeto. Essa senha será enviada de um para o outro após ser criptografada da seguinte forma: cada letra da senha será criptografada com o código hexadecimal, composto de dois dígitos, o qual representará a posição dessa letra no alfabeto.\n\nO quadro a seguir apresenta as primeiras letras do alfabeto e suas associações com o sistema hexadecimal:\n\nAssim, o código 06 0𝐷 14 representa a senha 𝐹𝑀𝑇, pois:\n\n(06)16  =  0 ∙ 161  +  6 ∙ 160  =  0 + 6 = 6 →  𝐹\n\n(0𝐷)16  =  0 ∙ 161  +  13 ∙ 160  =  0 + 13 = 13 →  𝑀\n\n(14)16  =  1 ∙ 161  +  4 ∙ 160  =  16 + 4 = 20 →  𝑇\n\nUm dos amigos enviou o seguinte código 13 0𝐴 16. Porém, o outro amigo não conseguiu identificar nem o segundo, nem o terceiro caractere do código. Ou seja, ele leu 1__   __𝐴   16.\nQual a senha correta e quantas tentativas no máximo serão necessárias para que ele descubra tal senha?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "𝑆𝐽𝑉 sendo necessárias no máximo 16 tentativas."
-        },
-        {
-          "key": "B",
-          "text_md": "𝑆𝐽𝑉 sendo necessárias no máximo 22 tentativas."
-        },
-        {
-          "key": "C",
-          "text_md": "𝑆𝐽𝑉 sendo necessárias no máximo 32 tentativas."
-        },
-        {
-          "key": "D",
-          "text_md": "𝑀𝐽𝑉 sendo necessárias no máximo 11 tentativas."
-        },
-        {
-          "key": "E",
-          "text_md": "𝑀𝐽𝑉 sendo necessárias no máximo 22 tentativas."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Passando os números para a base 10: (13)16 = 1 ∙ 161 + 3 ∙ 160 = 19 → 𝑆\n(0𝐴)16 = 0 ∙ 161 + 10 ∙ 160 = 10 → 𝐽\n(16)16 = 1 ∙ 161 + 6 ∙ 160 = 22 → 𝑉\nPara determinar o número de tentativas até se descobrir a senha, repare que existe 15 números começando com 0, de fato, temos de 01 até 0F. Como são 26 letras no alfabeto, teremos 11 números começando com 1.\nJá com o segundo dígito sendo A, existem apenas as opções 0A e 1A. Logo, temos 11 × 2 = 22 tentativas a serem feitas."
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q09",
+      "external_code": "INTELI-2023-Q09",
       "chapter_code": "CAP 11",
       "block_number": 2,
       "difficulty_tag": "dificil",
@@ -426,147 +496,42 @@
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2025-Q61",
-      "chapter_code": "CAP 12",
-      "block_number": 2,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 12",
-        "CAP 14"
-      ],
-      "statement_md": "Em uma empresa de tecnologia, o prédio de pesquisa e desenvolvimento (𝐶1) tem formato circular com centro em 𝑂1, podendo ser descrito pela equação 𝑥2 + 𝑦2 = 16. Na mesma região encontra-se o laboratório (𝐶2), também circular com centro em 𝑂2, sendo descrito pela equação (𝑥 − 6)2 + 𝑦2 = 1\n\nUma estrada (𝑡) de acesso foi construída, sendo (𝑡) uma das tangentes exteriores comum ao prédio 𝐶1 em 𝐴 e ao laboratório 𝐶2 em 𝐵. Além disso, foi construída uma pista (𝑟) que passa por dentro destas estruturas, ligando os centros delas, e indo até a estrada 𝑡 com ponto de encontro 𝐶 = 𝑡 ∩ 𝑟.\n\nExistem ainda outras duas pistas perpendiculares a reta 𝑟, um passando por 𝐴\nintersectando 𝑟 em 𝐷, outra passando por 𝑂2 intersectando 𝑡 em 𝐸.\n\nDetermine a área do trapézio 𝐴𝐷𝑂2𝐸.\n\n12√3 4√3",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "3"
-        },
-        {
-          "key": "B",
-          "text_md": "5√3"
-        },
-        {
-          "key": "C",
-          "text_md": "8√3"
-        },
-        {
-          "key": "D",
-          "text_md": "16√3"
-        },
-        {
-          "key": "E",
-          "text_md": "3"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: A figura abaixo representa a situação descrita no problema, pois a distância entre os centros é\n𝑑(𝑂1, 𝑂2) = √(6 − 0)2 + (2 − 0)2 = 6 > 4 = 𝑅 + 𝑟\nMarcando os ângulos vemos que Δ𝑂2𝐵𝐶~Δ𝑂1𝐴𝐶.\n𝑂2𝐵 𝑂 𝐶 1 𝑂 𝐶\n= 2 ⇒ = 2 ⇒ 𝑂 𝐶 2  onde 𝑂1𝐶 = 𝑂\n𝑂 1𝑂2 + 𝑂2𝐶 = 8 1𝐴 𝑂1𝐶 4 6+𝑂2𝐶 2 = , d\nRelações métricas no triângulo retângulo: CONTINUA NA PÁGINA SEGUINTE"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q06",
-      "chapter_code": "CAP 11",
-      "block_number": 2,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 11",
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Muitas aeronaves utilizam um sistema de propulsão eletromecânico constituído por uma hélice, um motor elétrico do tipo Brushless e um controlador eletrônico de velocidade. Ademais, um dos itens analisados para estudar a performance de um sistema como esse é a velocidade de rotação do motor.\n\nConsidere que, para certo sistema, o gráfico da velocidade angular do motor (rpm) em função do tempo de funcionamento é dado por esta parábola:\n\nA partir dessas informações, é possível concluir que a fórmula de uma função quadrática associada a esse gráfico é\n\n1",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "y   x2 5 7"
-        },
-        {
-          "key": "B",
-          "text_md": "y   x2 5 1"
-        },
-        {
-          "key": "C",
-          "text_md": "y  x2 10x  7 ."
-        },
-        {
-          "key": "D",
-          "text_md": "y  x2  x  ."
-        },
-        {
-          "key": "E",
-          "text_md": "y  x  3 ."
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q21",
+      "external_code": "INTELI-2022-2-Q02",
       "chapter_code": "CAP 7",
       "block_number": 3,
       "difficulty_tag": "medio",
       "tags": [
         "CAP 7",
-        "CAP 9"
+        "CAP 2"
       ],
-      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nO metaverso, utopia futurista que busca unir os mundos real e virtual, ainda está em construção. No entanto, algumas plataformas já começaram a desenhar essa nova camada de realidade e desenvolveram universos digitais, em que é possível comprar pedaços de terra para construir casas e negócios digitais, que ficaram conhecidos como “terrenos no metaverso”.\n\nDisponível em: https://www.infomoney.com.br/guias/terrenos-no-metaverso/.\nAcesso: 16 mar. 2022.\n\nEm 2021, um terreno virtual, formado por 116 sublotes idênticos, foi comprado na Decentraland (MANA), que é uma plataforma de metaverso, em que é possível adquirir terrenos virtuais e participar de uma comunidade virtual por 618 000 MANA. Considerando que 1 MANA é vendida a R$ 11,60 e que cada dólar é vendido a R$ 5,15, o valor pago nessa negociação, em dólares, por cada sublote, foi de",
+      "statement_md": "Um programador gera uma lista de todos os anagramas da palavra INTELI e, em seguida, exibe-os um a um, em ordem alfabética, em um letreiro na entrada da faculdade.\n\nA intenção do programador é exibir todos os anagramas, um de cada vez e em intervalos iguais, em um prazo de 6 horas.\nPara isso, cada anagrama deverá ficar exposto por",
       "options": [
         {
           "key": "A",
-          "text_md": "2 365,26."
+          "text_md": "1 segundo."
         },
         {
           "key": "B",
-          "text_md": "12 000,00."
+          "text_md": "30 segundos."
         },
         {
           "key": "C",
-          "text_md": "27 437,07."
+          "text_md": "60 segundos."
         },
         {
           "key": "D",
-          "text_md": "61 800,00."
+          "text_md": "360 segundos."
         },
         {
           "key": "E",
-          "text_md": "1 392 000,00."
+          "text_md": "720 segundos."
         }
       ],
-      "correct_option": "B",
-      "solution_md": null
+      "correct_option": "C",
+      "solution_md": "O total de anagramas com 6 letras, em que duas letras são repetidas (I) é: 2 6! 720\nP6 = = = 360 2! 2\nO número de segundos em 6 horas é: 6 x 60 x 60 = 21 600.\n21600\nAssim, o tempo de exposição de cada anagrama deve ser de = 60  segundos.\n360"
     },
     {
-      "external_code": "INTELI-2025-Q53",
-      "chapter_code": "CAP 14",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 14"
-      ],
-      "statement_md": "O prédio de pesquisa e desenvolvimento (𝐶1) de uma certa empresa tem formato circular e centro em 𝑂, podendo ser descrito pela equação 𝑥2 + 𝑦2 = 16. Dentro deste prédio encontra-se o laboratório (𝐶2), também em formato circular e centro 𝐶, sendo descrito pela equação (𝑥 − 3)2 + 𝑦2 = 1\n\nUma estrada (𝑡) de acesso foi construída externamente ao prédio, sendo tangente comum ao prédio e ao laboratório.\n\nA partir do centro administrativo da empresa, localizado no centro do prédio de pesquisa e desenvolvimento, traçam-se duas rotas de acesso, tangentes ao laboratório. Essas rotas, se prolongadas, chegariam na estrada nos pontos A e B.\n\nDetermine a área delimitada pelo triângulo OAB.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "4√2"
-        },
-        {
-          "key": "B",
-          "text_md": "2√2"
-        },
-        {
-          "key": "C",
-          "text_md": "2"
-        },
-        {
-          "key": "D",
-          "text_md": "4"
-        },
-        {
-          "key": "E",
-          "text_md": "2√3"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: A figura abaixo representa a situação descrita no problema, pois, a distância entre os centros é\n√(3 − 0)2 + (0 − 0)2 = 3 = 𝑅 − 𝑟"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q08",
+      "external_code": "INTELI-2023-Q08",
       "chapter_code": "CAP 15",
       "block_number": 3,
       "difficulty_tag": "dificil",
@@ -600,30 +565,64 @@
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2025-Q42",
-      "chapter_code": "CAP 15",
+      "external_code": "INTELI-2024-Q19",
+      "chapter_code": "CAP 17",
       "block_number": 3,
       "difficulty_tag": "dificil",
       "tags": [
-        "CAP 15"
+        "CAP 17"
       ],
-      "statement_md": "Sua equipe está desenvolvendo um novo jogo de tiro em 2𝐷 em que o jogador só consegue enxergar o que o seu personagem enxergaria. Portanto, o jogo deve renderizar apenas os elementos de coordenadas (𝑥,  𝑦) que satisfizerem as seguintes condições:\n\n- O elemento se encontra sobre ou dentro de uma circunferência 𝐶1 de raio 5, com centro no personagem;\n\n- O elemento está dentro do campo de visão do personagem, região formada por duas semirretas que se originam no personagem.\n\nUm outro elemento importante no jogo é a linha de tiro do personagem. A linha de tiro é\nformada pela bissetriz das duas semirretas que compõem o seu campo de visão. Um personagem só consegue acertar um alvo se ele estiver na linha de tiro e dentro do alcance de visão do personagem.\n\nEm um dado momento do jogo, o personagem está posicionado nas coordenadas (3,  2) e as equações 4\n\n𝑦 = 𝑥 − 2 e 3 1\n𝑦 = 𝑥 −  formam as semirretas do seu campo de visão (com a\n\n3 4 4 linha de tiro apontando para o primeiro quadrante de 𝐶1).\n\nSe o jogador der um comando para o personagem atirar neste momento, qual dos elementos abaixo poderá ser atingido?\n\n3 (5, )\n\n2\n\n(7,6) (4,3)\n\n9",
+      "statement_md": "Cidades inteligentes são totalmente providas de tecnologias com a finalidade de melhorar a eficiência no consumo de energia e propiciar melhor qualidade de vida aos cidadãos.\n\nPor meio de um projeto ambicioso, pretende-se construir três dessas cidades, uma próxima a outra. Considere que em um mapa cartográfico, com distâncias dadas em quilômetros, as posições dessas futuras cidades foram indicadas pelas coordenadas 𝐴(𝑚, 13), 𝐵(6, 11) e\n𝐶(24, 𝑚).\n\nPara que os pontos indicados estejam alinhados e a distância entre 𝐴 e 𝐶 seja de 11√5 quilômetros, o valor de 𝑚 precisa ser igual a:",
       "options": [
         {
           "key": "A",
-          "text_md": "(6,  )"
+          "text_md": "1 km"
         },
         {
           "key": "B",
-          "text_md": "2"
+          "text_md": "2 km"
         },
         {
           "key": "C",
-          "text_md": "3"
+          "text_md": "12 km"
         },
         {
           "key": "D",
-          "text_md": "( , 5)"
+          "text_md": "15 km"
+        },
+        {
+          "key": "E",
+          "text_md": "35 km"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Para que os três pontos estejam alinhados: 𝑚 13 1\n| 6 11 1| = 0 ⇒ 11𝑚 + 312 + 6𝑚 − 264 − 𝑚2 − 78 = 0 ⇒ 𝑚2 − 17𝑘 + 30 = 0 24 𝑚 1\n⇒ 𝑚 = 2  ou  𝑚 = 15\nUsando a distância entre os pontos A e C: 𝑑(𝐴, 𝐶) = √(∆𝑥)2  + (∆𝑦)2 = √(𝑚 − 24)2 + (13 − 𝑚)2 = 11√5\n𝑚2 − 48𝑚 + 576 + 169 − 26𝑚 + 𝑚2 = 605 ⇒\n⇒ 2𝑚2 − 74𝑚 + 140 = 0 ⇒ 𝑚2 − 37𝑚 + 70 = 0 ⇒ 𝑚 = 35  ou  𝑚 = 2.\nComo ambas as condições devem ser satisfeitas, então 𝑚 = 2."
+    },
+    {
+      "external_code": "INTELI-2025-Q49",
+      "chapter_code": "CAP 14",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 14"
+      ],
+      "statement_md": "O prédio de pesquisa e desenvolvimento (𝐶1) de uma certa empresa tem formato circular e centro em 𝑂, podendo ser descrito pela equação 𝑥2 + 𝑦2 = 16. No centro deste prédio encontra-se o laboratório (𝐶2), sendo descrito pela equação 𝑥2 + 𝑦2 = 1\n\nUma estrada (𝑡) de acesso foi construída externamente ao prédio, sendo tangente ao mesmo no ponto 𝐶(4,0).\n\nA partir do centro administrativo da empresa, localizado em 𝑂, traçam-se duas rotas de acesso, de equações 𝑦 = 𝑥 e 𝑦 = −𝑥. Essas rotas, se prolongadas, chegariam na estrada nos pontos A e B.\n\nDetermine a área delimitada pelo triângulo OAB externa ao laboratório 𝑪𝟐.\n\n𝜋\n4 −\n\n4\n𝜋\n\n8 −\n2\n\n𝜋\n16 −",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4"
+        },
+        {
+          "key": "B",
+          "text_md": "16 − 𝜋"
+        },
+        {
+          "key": "C",
+          "text_md": "𝜋"
+        },
+        {
+          "key": "D",
+          "text_md": "8 −"
         },
         {
           "key": "E",
@@ -631,218 +630,216 @@
         }
       ],
       "correct_option": "A",
-      "solution_md": "Solução: Primeiro vamos reescrever as equações dadas.\n4 3\n𝑟1: 𝑦 = 𝑥 − 2 ⇒ 4𝑥 − 3𝑦 − 6 = 0 e 1\n𝑟\n3 2: 𝑦 = 𝑥 − ⇒ 3𝑥 − 4𝑦 − 1 = 0 4 4\nCONTINUA NA PÁGINA SEGUINTE"
+      "solution_md": "Solução: A figura abaixo representa a situação descrita no problema\nNa reta 𝑦 = 𝑥 o coeficiente angular é 1, portanto ∠𝐵𝑂𝐶 = 45°. Donde,\n𝑂𝐶 ∙ 𝐴𝐵 4 ∙ 8\n𝐶𝐵 = 𝑂𝐶 = 4 ⇒ 𝐴𝐵 = 2 ∙ 𝑂𝐶 = 8 ⇒ 𝑆∆ = = = 16 2 2\n𝑆\nA área pedida é, 𝑐 𝜋\n𝑆 = 𝑆∆ − 2 = 16 −\n4 4"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q24",
-      "chapter_code": "CAP 18",
+      "external_code": "INTELI-2025-Q55",
+      "chapter_code": "CAP 1",
       "block_number": 3,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "muito_dificil",
       "tags": [
-        "CAP 18"
+        "CAP 1"
       ],
-      "statement_md": "A segurança cibernética (cybersecurity em inglês) deve estar presente em vários níveis em redes físicas, processamento de dados, servidores ou qualquer outro sistema informatizado, a fim de proteger ativos de uma empresa, evitar o vazamento de dados, interromper operações, entre outros. Investir em cybersecurity, portanto, é uma forma de manter uma rede ou um sistema em segurança.\n\nUma empresa de segurança cibernética disponibiliza os planos mensais premium e master. Um de seus clientes contratou 2 planos premium e 1 plano master pelo valor mensal de U$ 280,00. Outro cliente contratou 1 plano premium e 2 planos master pelo valor mensal de U$ 320,00.\n\nComo os preços mensais dos planos não são alterados de cliente para cliente, qual o valor mensal do plano master?",
+      "statement_md": "O custo de um rolo de 1 kg de filamento ABS é de aproximadamente R$ 50,00 e o processo de produção possui uma perda de material de 10%.\n\nQual é, aproximadamente, o custo estimado para a impressão bem-sucedida de 𝟏𝟎𝟎\ncases?\n\nConsidere √3 ≅ 1,73 e 𝜋 ≅ 3,14",
       "options": [
         {
           "key": "A",
-          "text_md": "U$ 80,00."
+          "text_md": "R$ 1.237"
         },
         {
           "key": "B",
-          "text_md": "U$ 100,00."
+          "text_md": "R$ 1.113"
         },
         {
           "key": "C",
-          "text_md": "U$ 120,00."
+          "text_md": "R$ 1.685"
         },
         {
           "key": "D",
-          "text_md": "U$ 200,00."
+          "text_md": "R$ 1.426"
         },
         {
           "key": "E",
-          "text_md": "U$ 300,00."
+          "text_md": "R$ 1.875"
         }
       ],
-      "correct_option": "C",
-      "solution_md": "PPáággiinnaa | 2 447"
+      "correct_option": "A",
+      "solution_md": "Solução: Volume do cilindro oco: 𝑉 = 𝐴𝑏 × ℎ = 𝜋(𝑅2 − 𝑟2)ℎ = 5𝜋(25 − 16) = 45𝜋\nVolume da tampa (lembrando que um hexágono regular pode ser decomposto em seis triângulos equiláteros) 1 1 6𝑟2√3 75√3\n𝑉 = 𝐴 ℎ ×\n3 𝑏 = × 3 =\n3 4 2\nVolume total: 75√3\n𝑉𝑇 = + 45𝜋\n2\nCONTINUA NA PÁGINA SEGUINTE\nComo, 𝑑 = 1,08 g/cm3, então 75√3 massasólido = 1,08 × ( + 45𝜋)  g.\n2\nConsiderando que existe 10% de perda de material: 75√3 1,08 × ( + 45𝜋) 2 mTotal (um case) = = 45√3 + 54𝜋 g 0,9\nPara 100 cases, mFinal = 100 × (45√3 + 54𝜋)g = 4,5√3 + 5,4𝜋 kg\nComo o custo é R$ 50,00 / kg,\n𝐶 = 50 × (4,5√3 + 5,4𝜋)kg = 225√3 + 270𝜋 = R$ 1.237,05\nUm dos modelos mais comuns utilizados em Aprendizado de Máquina, chamado Naive\nBayes, envolve um teorema probabilístico chamado Teorema de Bayes. Este teorema utiliza um conceito chamado probabilidade condicional, ou P(A|B), probabilidade de A\ndado B, que mede a probabilidade de um evento A acontecer, dado que um evento B\nocorreu.\nPor exemplo, considere as 52 cartas de um baralho de quatro naipes, composto pelas cartas Ás, 2, 3, 4, 5, 6, 7, 8, 9, 10, além das cartas figuradas Valete, Dama e Rei. Em um baralho embaralhado aleatoriamente, a probabilidade de se obter uma carta Valete é: 4 1\n𝑃(valete) = =\n52 13\nPor outro lado, a probabilidade de se obter uma carta Valete, sabendo que a carta tirada é\numa carta figurada, é igual a: 4 1\n𝑃(valete|figurada) = =\n12 3\nObserve que, no segundo cálculo, a população usada para calcular a probabilidade é 12, uma vez que existem 12 cartas figuradas no baralho. O Teorema de Bayes é uma forma alternativa de se calcular uma probabilidade condicional, quando nem todas as informações estão disponíveis. Dados dois eventos A e B, é possível calcular P(A|B) da seguinte forma: 𝑃(𝐵|𝐴) × 𝑃(𝐴)\n𝑃(𝐴|𝐵) =\n𝑃(𝐵)\nDessa forma, nosso exemplo anterior poderia ser calculado da seguinte forma: 4\n𝑃(figurada|valete) × 𝑃(valete) 1 × 1\n𝑃(valete|figurada) = = 52 4\n= =\n𝑃(figurada) 12 12 3 52\nNeste exemplo, o cálculo da probabilidade condicional é direto, uma vez que a relação causa e efeito entre os dois eventos é facilmente observável. No entanto, quando lidamos com problemas de Aprendizado de Máquina, essa relação nem sempre fica clara.\nConsidere, por exemplo, um cenário em que você está desenvolvendo um modelo Naive\nBayes para um projeto de detecção de spam em uma caixa de mensagens de um novo aplicativo. Para isso, foi desenvolvido um algoritmo que retorna positivo, P, caso ele classifique uma nova mensagem como spam, negativo, N, caso ele classifique uma nova mensagem como não spam, e inconclusivo, I, caso o algoritmo não consiga chegar a um resultado.\n• Você testou diversas mensagens\n• Dessas diversas mensagens testadas, você sabe que 15% são spam; • 5% das mensagens que eram spam receberam inconclusivo no teste; • 20% das mensagens que não eram spam receberam positivo no teste; • 70% das mensagens que não eram spam receberam negativo no teste.\nCONTINUA NA PÁGINA SEGUINTE"
     },
     {
-      "external_code": "INTELI-2025-Q12",
-      "chapter_code": "CAP 18",
+      "external_code": "INTELI-2024-Q54",
+      "chapter_code": "CAP 1",
       "block_number": 3,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "muito_dificil",
       "tags": [
-        "CAP 18"
+        "CAP 1",
+        "CAP 10"
       ],
-      "statement_md": "No cenário atual da educação, as plataformas de LMS (Learning Management System) desempenham um papel crucial no apoio ao ensino e aprendizado digital. Esses sistemas são projetados para facilitar o gerenciamento, distribuição e acompanhamento de atividades educacionais online, oferecendo uma gama de recursos que incluem desde a criação de cursos até a avaliação e feedback dos alunos.\n\nUma pesquisa de mercado mostra que poucas são as instituições que possuem plataforma própria, caso do Inteli e de sua plataforma Adalove.\n\nA maioria é contratante das empresas 𝐴, 𝐵 ou 𝐶, existindo instituições que inclusive contratam mais de uma dessas plataformas com o objetivo de utilizar as melhores ferramentas de cada uma.\n\nConsidere que, nesta pesquisa,\n\nI.    30% utilizam a plataforma 𝐴\nII.   40% utilizam a plataforma 𝐵\nIII.  50% utilizam a plataforma 𝐶\nIV.   20% utilizam as plataformas 𝐴 e 𝐵\nV.    10% utilizam as plataformas 𝐴 e 𝐶\nVI.  15% utilizam as plataformas 𝐵 e 𝐶\nVII.  20 instituições utilizam as plataformas 𝐴, 𝐵 e 𝐶\n\nSabendo que apenas 5% das instituições pesquisadas possuem plataforma própria ou utilizam uma plataforma diferente de 𝐴, 𝐵 ou 𝐶, determine quantas utilizam a plataforma 𝐶",
+      "statement_md": "Uma agência de publicidade controla os canais de dois influenciadores, A e B, que postam um vídeo sobre tecnologia semanalmente, e está testando estratégias para promoção e aumento da audiência desses canais.\n\nAnalisando o comportamento de certo grupo que assiste vídeos de tecnologia, uma pesquisa identificou algumas informações, que estão descritas na seguinte matriz de transição: Estado Precedente\nA          B          O\n\n0,40 0,20 0,40 A\n𝑃 = [0,40 0,60 0,40] B Novo Estado\n\n0,20 0,20 0,20 O\n\nNela, vemos que 40% das pessoas que atualmente seguem o influenciador A querem ver um novo vídeo dele na próxima semana, enquanto 40% pretendem assistir o vídeo do influenciador\nB e 20% vão para outros canais, indicados por O, em valores aproximados.\n\nNa mesma matriz, entre os que seguem o influenciador B, cerca de 60% vão continuar vendo o próximo vídeo dele, enquanto 20% têm interesse em ir para o canal A e 20% vão mudar para outros canais, indicados por O.\n\nPor último, entre os que atualmente seguem outros influenciadores, O, cerca de 20% vão continuar com eles na próxima semana, 40% vão migrar para o A e 40% vão para o B.\n\nNo início da pesquisa, também foi verificado que o canal A detém 20% dessa audiência, o canal\nB detém 20% e os demais, O, ficam com 60% desse grupo, fornecendo o seguinte vetor de estado inicial:\n\n0,20\n𝑋0 = [0,20]\n\n0,60\n\nLogo, o vetor de estado depois da primeira semana 𝑋1 é dado pelo produto 𝑃 ∙ 𝑋0:\n\n0,40 0,20 0,40 0,20 0,36\n𝑋1 = 𝑃 ∙ 𝑋0 = [0,40 0,60 0,40] ∙ [0,20] = [0,44]\n\n0,20 0,20 0,20 0,60 0,20\n\nIsso significa que, depois da primeira semana, aproximadamente 36% das pessoas do grupo assistirão o vídeo do canal A, 44% assistirão o vídeo do canal B e 20% assistirão o vídeo dos demais canais, O.\n\nContinuando com esse processo e análise, no qual 𝑋𝑛+1 = 𝑃 ∙ 𝑋𝑛  e sempre usando duas casas decimais após a vírgula, à medida que o tempo passa, depois de qual semana a taxa de visualização estimada do vídeo do canal B apresentará um aumento, em relação à semana anterior, menor do que 3% pela primeira vez?",
       "options": [
         {
           "key": "A",
-          "text_md": "5"
+          "text_md": "2ª semana"
         },
         {
           "key": "B",
-          "text_md": "10"
+          "text_md": "3ª semana"
         },
         {
           "key": "C",
-          "text_md": "50"
+          "text_md": "4ª semana"
         },
         {
           "key": "D",
-          "text_md": "100"
+          "text_md": "5ª semana"
         },
         {
           "key": "E",
-          "text_md": "125"
+          "text_md": "6ª semana"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Depois da primeira semana, o aumento estimado da taxa de visualização do vídeo do canal B é\n0,44−0,20 de = 120% em relação a semana anterior.\n0,20\nDepois da segunda semana, o vetor de estado é\n0,40 0,20 0,40 0,36 0,31\n𝑋2 = 𝑃 ∙ 𝑋1 = [0,40 0,60 0,40] ∙ [0,44] = [0,49] 0,20 0,20 0,20 0,20 0,20 0,49−0,44 e verifica-se um crescimento de ≅ 11,36% em relação a semana anterior.\n0,44\nDepois da terceira semana, o vetor de estado é\n0,40 0,20 0,40 0,31 0,30\n𝑋3 = 𝑃 ∙ 𝑋2 = [0,40 0,60 0,40] ∙ [0,49] = [0,50] 0,20 0,20 0,20 0,20 0,20 0,50−0,49 e verifica-se um crescimento de ≅ 2,04% em relação à semana anterior, menor do 0,49 que o 3% procurado."
+    },
+    {
+      "external_code": "INTELI-2023-Q20",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "É no disco rígido que fica armazenada a maioria dos arquivos usados em um computador. Atualmente, os discos rígidos podem ser de duas tecnologias, chamadas HDD e SSD. Leia, a seguir, um pequeno texto sobre as diferenças entre elas.\n\nQual é a diferença entre SSD e HDD?\n\nSSDs são dispositivos de armazenamento de dados mais recentes e rápidos. Assim como as\nHDDs, elas podem conter terabytes de dados, mas, ao contrário das HDDs, todos os dados em uma SSD podem ser acessados instantaneamente. Isso significa que, com uma SSD, você pode carregar arquivos grandes em segundos em vez de minutos.\n(...)\nEm uma HDD típica, a cópia de um arquivo grande, como um filme ou um projeto de design gráfico, é feita a uma taxa relativamente comum de 15 MB/s. Uma SSD SATA pode copiar o mesmo arquivo a 500 MB/s, enquanto uma SSD NVMe mais recente atinge velocidades de 3.500 MB/s, ou seja, 3,5 GB por segundo.\n\nDisponível em :https://www.avg.com/pt/signal/ssd-hdd-which-is-best. Acesso em 22 ago. 2022 (Adaptado).\n\nBeatriz tinha em seu laptop um HDD. Com essa tecnologia mais antiga, ela fez a cópia de determinado arquivo em 4 minutos. Contudo, buscando maiores velocidades, ela fará a substituição de seu HDD por um SSD SATA.\n\nPara fazer a cópia desse mesmo arquivo, utilizando o novo dispositivo de armazenamento de dados e considerando as velocidades médias apresentadas no texto, o tempo esperado será de, aproximadamente,",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 segundo."
+        },
+        {
+          "key": "B",
+          "text_md": "7 segundos."
+        },
+        {
+          "key": "C",
+          "text_md": "12 segundos."
+        },
+        {
+          "key": "D",
+          "text_md": "15 minutos."
+        },
+        {
+          "key": "E",
+          "text_md": "133 minutos."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2023-Q22",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "Um CD antigo, gravado em formato de áudio (com arquivos .wav sem compactação), era capaz de armazenar 720 MB de dados, o que correspondia a, aproximadamente, 64 minutos de música.\n\nNa época do lançamento, esses valores eram quase impensáveis para um mundo que vinha do disquete. Ademais, a velocidade de leitura era bem maior do que a dos outros meios de armazenamento removíveis da época.\n\nPara que a música desse CD possa tocar sem interrupções, a capacidade de leitura de dados, em KB por segundo, do leitor\nótico deverá ser de: (Use: 1 MB = 1 000 KB)",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "no mínimo, 187,5 KB por segundo."
+        },
+        {
+          "key": "B",
+          "text_md": "no máximo, 187,5 KB por segundo."
+        },
+        {
+          "key": "C",
+          "text_md": "no mínimo, 11 250 KB por segundo."
+        },
+        {
+          "key": "D",
+          "text_md": "no máximo, 11 250 KB por segundo."
+        },
+        {
+          "key": "E",
+          "text_md": "no mínimo, 200 KB por segundo."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "PPáággiinnaa | 2 423"
+    },
+    {
+      "external_code": "INTELI-2023-Q23",
+      "chapter_code": "CAP 9",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 9"
+      ],
+      "statement_md": "Telas flexíveis são realmente uma tecnologia inovadora, mas está surgindo uma tecnologia ainda mais surpreendente: telas que se esticam ou se retraem, permitindo a criação de imagens em relevo. A novidade foi apresentada na Global Tech Korea 2021 e promete revolucionar a experiência do usuário com a projeção de imagens.\n\nComo nas telas convencionais de OLED ou em outras tecnologias que produzem imagens por meio de emissão luminosa, os controladores de vídeo trabalham com o padrão de cores RGB, que utiliza o sistema hexadecimal em sua representação.\n\nNesse sistema de cores, cada dois dígitos representam a intensidade de luz vermelha, verde ou azul, nessa ordem. A cor mostarda, por exemplo, é representada por FFDB58, que, numa representação no sistema de numeração decimal, traduz-\nse por uma terna com valores (255, 219, 88), pois:\n\n(FF)16 = (15 161 + 15 160)10 = (240 + 15)10 = (255)10\n\n(DB)16 = (13 161 + 11 160)10 = (208 + 11)10 = (219)10\n\n(58)16 = (5 161 + 8 160)10 = (80 + 8)10 = (88)10\n\nPara isso, é utilizada uma correspondência entre os dígitos da base hexadecimal com os números da base decimal.\n\nHex (16n) 0 1 2 3 4 5 6 7 8 9 A B C D E F\nDec (10n) 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n\nCom base nessas informações, como seria a representação decimal da cor lightskyblue, que é um tom de azul, cuja representação hexadecimal é 87CEFA?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "(15, 26, 25)."
+        },
+        {
+          "key": "B",
+          "text_md": "(87, 35, 61)."
+        },
+        {
+          "key": "C",
+          "text_md": "(87, 1214, 1510)."
+        },
+        {
+          "key": "D",
+          "text_md": "(135, 206, 250)."
+        },
+        {
+          "key": "E",
+          "text_md": "(152, 255, 102)."
         }
       ],
       "correct_option": "D",
-      "solution_md": "Solução: O Diagrama de Venn abaixo representa as informações de I até VI.\nSomando todos os valores do diagrama (5 + 𝑥 + 20 − 𝑥 + 𝑥 + 15 − 𝑥 + 𝑥 + 10 − 𝑥 + 25 + 𝑥 + 5)% = 100% ⇒ 𝑥 = 20\nDa informação VII, sendo 𝑛 o total de pessoas, 20% ∙ 𝑛 = 20 ⇒ 𝑛 = 100.\nAssim, o número de pessoas que utilizam 𝐶 é 50% ∙ 100 = 50"
+      "solution_md": "PPáággiinnaa | 2 435"
     },
     {
-      "external_code": "INTELI-2025-Q31",
-      "chapter_code": "CAP 18",
+      "external_code": "INTELI-2024-Q06",
+      "chapter_code": "CAP 9",
       "block_number": 4,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "medio",
       "tags": [
-        "CAP 18",
-        "CAP 13",
-        "CAP 1"
+        "CAP 9"
       ],
-      "statement_md": "Se for considerado um tempo suficientemente longo, esse tipo de gráfico pode ser aproximado por polinômios, bastando o grau 𝒏 ser suficientemente grande, possibilitando algumas análises rápidas.\n\nSuponha um índice fictício INTL, se comporta ao longo do tempo conforme o polinômio abaixo:\n\n𝑃(𝑥) = 𝑥5 − 8𝑥3 + 16𝑥 + 50,\n\nonde 𝑥 é o tempo transcorrido, em anos, após o início da medição do índice.\n\nA partir dessa informação, é possível afirmar que o número de vezes que o índice atinge o marco de 50 pontos entre o primeiro e o quinto ano de medição é de:",
+      "statement_md": "Para liberar espaço em seu smartphone, um usuário decide contratar um serviço de armazenamento em nuvem. O serviço a ser contratado deverá comportar 16.384 fotos e 2.048 vídeos, considerando que cada foto possui um tamanho médio de 4 MB e cada vídeo possui um tamanho médio de 16 MB. Sabendo-se que 1 GB = 210 MB, o serviço de armazenamento em nuvem contratado deverá ter, pelo menos:",
       "options": [
         {
           "key": "A",
-          "text_md": "0"
+          "text_md": "18 GB"
         },
         {
           "key": "B",
-          "text_md": "1"
+          "text_md": "42 GB"
         },
         {
           "key": "C",
-          "text_md": "2"
+          "text_md": "96 GB"
         },
         {
           "key": "D",
-          "text_md": "3"
+          "text_md": "128 GB"
         },
         {
           "key": "E",
-          "text_md": "4"
+          "text_md": "264 GB"
         }
       ],
       "correct_option": "C",
-      "solution_md": "Solução: Como queremos que o índice seja 50, devemos ter 𝑃(𝑥) = 50\n𝑥5 − 8𝑥3 + 16𝑥 + 50 = 50 ⇒\n⇒ 𝑥5 − 8𝑥3 + 16𝑥 = 0 ⇒\n⇒ 𝑥(𝑥4 − 8𝑥2 + 16) = 𝑥(𝑥2 − 4)2 = 0 ⇒\n⇒ 𝑥 = 0 ou 𝑥 = ±√2\nComo 𝑥 é o tempo após o início da medição do índice, devemos ter 𝑥 > 0.\nAssim, 𝑥 = √2 (uma solução)."
-    },
-    {
-      "external_code": "INTELI-2025-Q43",
-      "chapter_code": "CAP 18",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 18",
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Se for considerado um tempo suficientemente longo, esse tipo de gráfico pode ser aproximado por polinômios, bastando o grau 𝒏 ser suficientemente grande, possibilitando algumas análises rápidas.\n\nSuponha um índice fictício INTL, se comporta ao longo do tempo conforme o polinômio abaixo:\n\n𝑃(𝑥) = 𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 62,\n\nonde 𝑥 é o tempo transcorrido, em anos, após o início da medição do índice.\n\nA partir dessa informação, é possível afirmar que o número de vezes que o índice atinge o marco de 50 pontos entre o primeiro e o quinto ano de medição é de:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "0"
-        },
-        {
-          "key": "B",
-          "text_md": "1"
-        },
-        {
-          "key": "C",
-          "text_md": "2"
-        },
-        {
-          "key": "D",
-          "text_md": "3"
-        },
-        {
-          "key": "E",
-          "text_md": "4"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Como queremos que o índice seja 50, devemos ter 𝑃(𝑥) = 50\n𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 62 = 50 ⇒ 𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 12 = 0\nTestando 𝑥 = −1 é solução. Usando o algoritmo de Briot-Ruffini para abaixar o grau\nAssim, as outras raízes são zeros de\n𝑥3 − 3𝑥2 − 4𝑥 + 12 = 0 ⇒ 𝑥2(𝑥 − 3) − 4(𝑥 − 3) = 0 ⇒ (𝑥 − 3)(𝑥2 − 4) = 0\n⇒ 𝑥 = 3 ou 𝑥 = ±2\nComo 𝑥 é o tempo após o início da medição do índice, devemos ter 𝑥 > 0.\nAssim, 𝑥 = 2 ou 𝑥 = 3 (duas soluções)"
-    },
-    {
-      "external_code": "INTELI-2025-Q62",
-      "chapter_code": "CAP 18",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 18",
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n3 7(𝑥 − 1)(√𝑥 + 11 − √6 − 𝑥) = 15𝑥 + 9\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o 𝑥, não faria sentido dada a complexidade da equação. Sendo assim, o que podemos afirmar sobre esta equação?\n\na) 𝑥 = −2 é a única solução real. Basta substituir na equação e verificar que satisfaz!\n\nb) 𝑥 =  −2 é a única solução real. Isso pode ser verificado analisando o comportamento das funções. O lado esquerdo da equação é decrescente e o lado direito crescente, logo se “cortam” em um único ponto.\n\nc) 𝑥 = −2 é uma solução real. Porém, não é única, uma vez que, elevando a sexta, teríamos",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "um polinômio do sexto grau no lado direito, garantindo seis soluções reais."
-        },
-        {
-          "key": "B",
-          "text_md": "d) 𝑥 = −2 é a única solução real. Isso pode ser verificado “passando” o 𝑥 − 1  para o outro"
-        },
-        {
-          "key": "C",
-          "text_md": "lado dividindo. Nesse caso, o lado esquerdo ficará crescente e o lado direito decrescente,"
-        },
-        {
-          "key": "D",
-          "text_md": "logo se “cortam” em um único ponto."
-        },
-        {
-          "key": "E",
-          "text_md": "e) 𝑥 = −2 é uma solução real. Porém, existe exatamente uma outra solução."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Primeiro, note que 𝑥 = −2 e 𝑥 = 5 são soluções, basta substituir. Para formalizar que são\núnicas, reescreva a equação dada da seguinte forma: 3 24 7(√𝑥 + 11 + √𝑥 − 6) = 15 +\n𝑥 − 1\nNote que o lado esquerdo é crescente e o lado direito decrescente. A princípio, se as funções fossem contínuas isso garantiria no máximo uma solução, porém testando já\nvimos que existem duas, por quê?\nCONTINUA NA PÁGINA SEGUINTE"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q18",
-      "chapter_code": "CAP 17",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 17",
-        "CAP 2"
-      ],
-      "statement_md": "Uma das inovações trazidas pela tecnologia 5G é o aumento na densidade de dispositivos conectados à\nrede. Enquanto uma rede 4G original admite 10 000 dispositivos conectados por quilômetro quadrado, a rede 5G permite a conexão de 1 milhão de dispositivos na mesma área. Isso será essencial para o desenvolvimento de casas inteligentes, com centenas de dispositivos conectados simultaneamente.\n\nDe acordo com essas informações, a quantidade máxima de dispositivos conectados a uma rede 5G em um quarteirão quadrado, cujos lados medem 200 m, é de\n\n(Dado: 1 quilômetro quadrado é a área de um quadrado com lado medindo 1 000 m)",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "400 dispositivos."
-        },
-        {
-          "key": "B",
-          "text_md": "2 000 dispositivos."
-        },
-        {
-          "key": "C",
-          "text_md": "40 000 dispositivos."
-        },
-        {
-          "key": "D",
-          "text_md": "200 000 dispositivos."
-        },
-        {
-          "key": "E",
-          "text_md": "40 000 000 dispositivos."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
+      "solution_md": "Solução: Para facilitar as contas, note que o número de fotos e vídeos é uma potência de 2: • Fotos: 16.384 = 214 ⇒ Tamanho: 214 × 22 = 216 MB\n• Vídeos: 2.048 = 211 ⇒ Tamanho: 211 × 24 = 215 MB\nSomando: 216 + 215 (216 + 215) MB = (\n210 ) GB = (26 + 25) GB = 96 GB"
     }
   ]
 }

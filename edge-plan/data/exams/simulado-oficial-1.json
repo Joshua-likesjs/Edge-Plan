@@ -7,42 +7,7 @@
   "duration_minutes": 90,
   "questions": [
     {
-      "external_code": "INTELI-2024-Q16",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 17"
-      ],
-      "statement_md": "Um data center está enfrentando problemas de consumo energético, uma vez que seus servidores demandam, todos juntos, 2.000 kW de energia por hora, tendo todos o mesmo consumo para se manterem em funcionamento. Diante disso, a empresa decidiu substituir 30% dos servidores antigos por um novo modelo mais eficiente e com consumo de 25% a menos de energia do que os anteriores. Após essa substituição, a empresa implantou um novo sistema de resfriamento que reduz o consumo energético total em 20%.\n\nCom base nas informações apresentadas, pode-se afirmar que a demanda energética, por hora, reduziu para:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "840 kW"
-        },
-        {
-          "key": "B",
-          "text_md": "1.450 kW"
-        },
-        {
-          "key": "C",
-          "text_md": "1.480 kW"
-        },
-        {
-          "key": "D",
-          "text_md": "1.850 kW"
-        },
-        {
-          "key": "E",
-          "text_md": "1.970 kW"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: Em 30% dos servidores o consumo reduziu 25%, então a redução foi de: 25% ∙ 30% = 7,5%.\nSobrando: 100% − 7,5% ∙ 2000 = 0,925 ∙ 2.000 𝑘𝑊 = 1.850 𝑘𝑊\nApós a substituição ainda foi implementado um sistema que reduziu o consumo em 20% (sobrando 80%): 0,8×1.850=1.480 kW."
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q16",
+      "external_code": "INTELI-2025-Q21",
       "chapter_code": "CAP 1",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -50,170 +15,239 @@
         "CAP 1",
         "CAP 3"
       ],
-      "statement_md": "Tempo em redes sociais aumenta 40% na pandemia\n\nO Brasil é o segundo país que passa mais tempo nas redes sociais. Os brasileiros perdem apenas para as Filipinas, que tem uma média diária de 241 minutos por dia (...). Esse foi o dado levantado pela GlobalWebIndex em 2019.\nEm 2020, com a pandemia da covid-19, uma pesquisa feita pela consultoria Kantar apontou que o tempo de uso das redes sociais aumentou 40%.\n\nDisponível em: https://primeirapauta.ielusc.br/2020/12/15/tempo-em-redes-sociais-aumenta-40-na-pandemia/. Acesso em: 16 set. 2021. (Adaptado)\n\nOs dados da pesquisa mostraram que, em 2020, no contexto da pandemia, o tempo médio diário de acesso às redes sociais no Brasil chegou a 315 minutos. A partir dessas informações, é correto afirmar que o tempo de acesso diário dos brasileiros em 2019, antes do aumento percentual registrado na pesquisa, era de",
+      "statement_md": "Uma empresa de tecnologia está monitorando as médias de remuneração anual de seus funcionários para entender melhor a distribuição salarial entre homens e mulheres.\nInicialmente, percebe que seu quadro de funcionários está distribuído da seguinte forma:\n\n• Homens: R$ 60.000 (média de remuneração anual)\n• Mulheres: R$ 50.000 (média de remuneração anual)\n• Total de funcionários: 80 homens e 20 mulheres\n\nQuerendo que o salário médio de ambos os grupos fosse igual e que a composição do quadro de funcionários não fosse tão discrepante, a empresa decidiu por uma nova configuração com 60 homens e 40 mulheres, sem aumento de custo total.\n\nDetermine o aumento percentual do salário médio das mulheres",
       "options": [
         {
           "key": "A",
-          "text_md": "189 minutos."
+          "text_md": "14%"
         },
         {
           "key": "B",
-          "text_md": "225 minutos."
+          "text_md": "16%"
         },
         {
           "key": "C",
-          "text_md": "275 minutos."
+          "text_md": "18%"
         },
         {
           "key": "D",
-          "text_md": "337,4 minutos."
+          "text_md": "20%"
         },
         {
           "key": "E",
-          "text_md": "441 minutos."
+          "text_md": "22%"
         }
       ],
       "correct_option": "B",
-      "solution_md": null
+      "solution_md": "Solução: Custo no primeiro quadrado de funcionários\nR$ 60.000 × 80 + R$ 50.000 × 20 = 𝑅$ 5.800.000\nSendo 𝑥 o salário médio de cada grupo 60𝑥 + 40𝑥 = 5.800.000 ⇒ 𝑥 = 58.000\nAumento percentual: 58.000\n= 1,16 ⇒ 16% de aumento 50.000"
     },
     {
-      "external_code": "INTELI-2024-Q10",
-      "chapter_code": "CAP 1",
+      "external_code": "INTELI-2024-Q28",
+      "chapter_code": "CAP 3",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 1"
+        "CAP 3"
       ],
-      "statement_md": "Em um projeto relacionado à análise de performance de um web server, decidiu-se analisar arquivos de registro para investigar solicitações de acesso que falharam. Dessa forma, foi possível verificar a ocorrência de falhas pelos seguintes erros:\n\n• 404 – Not found errors; • 403 – Forbidden errors; • 500 – Internal server errors.\n\nUm dos arquivos analisados apresentou 150.400 registros de acesso, dos quais 30% falharam.\nDesse percentual, 20% se referiram ao erro 404; 65% eram direcionados ao erro 403; e o restante, ao Erro 500.\n\nPara verificar os impactos do servidor, esse resultado foi confrontado com um registro anterior, que havia apresentado 85.600 registros de acesso, dos quais 5.136 se referiram ao Erro 500.\nPortanto, pode-se afirmar que, entre os dois arquivos de registro analisados, a diferença entre os percentuais de falhas ocasionadas pelo Erro 500 corresponde a:",
+      "statement_md": "Uma empresa de comércio eletrônico pretende usar a estatística para trazer maior satisfação de seus clientes. Ao calcular o tempo previsto para a entrega de uma compra, essa empresa exibirá\nno site a seguinte mensagem:\n\n“Tempo de entrega previsto: D dias”\n\nPara calcular D, o sistema acessará todos os pedidos anteriores para a mesma cidade e somará\na média dos tempos de entrega com três vezes o desvio padrão dos mesmos tempos. Caso D não resulte em um número inteiro, será informado o número inteiro imediatamente superior.\n\nCom isso, é sabido que 99% dos pedidos serão entregues dentro do prazo informado.\n\nPara determinada cidade, os tempos dos pedidos anteriores são estes:\n\nAssim, é possível afirmar que a empresa, no sétimo pedido, mostrará a seguinte mensagem:",
       "options": [
         {
           "key": "A",
-          "text_md": "1,5%"
+          "text_md": "Tempo de entrega previsto: 3 dias."
         },
         {
           "key": "B",
-          "text_md": "6%"
+          "text_md": "Tempo de entrega previsto: 10 dias."
         },
         {
           "key": "C",
-          "text_md": "9%"
+          "text_md": "Tempo de entrega previsto: 13 dias."
         },
         {
           "key": "D",
-          "text_md": "12%"
+          "text_md": "Tempo de entrega previsto: 16 dias."
         },
         {
           "key": "E",
-          "text_md": "24%"
+          "text_md": "Tempo de entrega previsto: 19 dias."
         }
       ],
-      "correct_option": "A",
-      "solution_md": "Solução: No primeiro arquivo de registro, 30% dos acessos falharam. Se desse percentual, 20% foram de erro 404 e 65% de erro 403, então 100% − 20% − 65% = 15% foram de erro 500, assim, o percentual de erro 500 é 15% ∙ 30% = 4,5%.\n5.136\nNo segundo arquivo, o percentual de erro 500 pode ser calculado pela razão: = 6%.\n85.600\nAssim, a diferença entre os percentuais é 6% − 4,5% = 1,5%."
+      "correct_option": "E",
+      "solution_md": "Solução: 10+6+12+15+10+7\nCálculo da média: 𝑥̅ = = 10 6\nCálculo do desvio padrão: (10−10)2+(6−10)2+(12−10)2+(15−10)2+(10−10)2+(7−10)2 0+16+4+25+0+9\n𝜎 = √ = √ = √9 = 3.\n6 6\nIntervalo de confiança: (𝑥̅ − 3𝜎, 𝑥̅ + 3𝜎) = (1,19). O problema pede o limite superior, ou seja, 19 dias."
     },
     {
-      "external_code": "INTELI-2024-Q14",
+      "external_code": "INTELI-2022-2-Q19",
       "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 2"
       ],
-      "statement_md": "Por meio da nanotecnologia, engenheiros americanos desenvolveram uma esponja capaz de remover metais pesados de água contaminada, tornando-a potável, o que é um dos maiores desafios de saúde pública mundial. Essa tecnologia é capaz de capturar também metais valiosos, como ouro e cobalto, fundamentais para as baterias de íon-lítio usadas nos carros elétricos.\n\nUma esponja de 100 gramas revestida com nanopartículas consegue limpar um volume de 700 galões de água. Sabendo-se que um galão, 1 gal, de água equivale a 3,785 litros de água, pode-\nse afirmar que, com uma esponja de 2 kg revestida com nanopartículas, é possível limpar:",
+      "statement_md": "As fazendas verticais estão se tornando uma saída para a produção de alimentos nos grandes centros urbanos. Em ambientes fechados e automatizados, o cultivo é feito por hidroponia e aeroponia em camadas empilhadas verticalmente. Dessa forma, em uma fazenda vertical, foi possível plantar 36 000 mudas em 8 fileiras, com 3 andares em cada fileira.\n\nMantendo-se essa mesma proporção em uma fazenda vertical composta por 10 fileiras, com 7 andares em cada, será\npossível plantar quantas mudas?",
       "options": [
         {
           "key": "A",
-          "text_md": "5,299 × 10−2 m3 de água contaminada"
+          "text_md": "12 343."
         },
         {
           "key": "B",
-          "text_md": "5,299 × 10−1 m3 de água contaminada"
+          "text_md": "45 000."
         },
         {
           "key": "C",
-          "text_md": "5,299 × 101 m3 de água contaminada"
+          "text_md": "67 200."
         },
         {
           "key": "D",
-          "text_md": "5,299 × 104 m3 de água contaminada"
+          "text_md": "84 000."
         },
         {
           "key": "E",
-          "text_md": "5,299 × 107 m3 de água contaminada"
+          "text_md": "105 000."
         }
       ],
-      "correct_option": "B",
-      "solution_md": "Solução: Se uma esponja de 100 g consegue limpar 700 gal, então uma esponja de 2 kg =  2000 g conseguiria limpar 20 × 700 = 14.000 gal.\nCada galão equivale a 3,785 l, assim conseguiríamos limpar 3,785 × 14.000 = 52.990 l = 52.990 dm3 = 52,99 m3 = 5,299 × 101 m3"
+      "correct_option": "E",
+      "solution_md": "A partir da proporção indicada, é possível calcular, por meio de uma regra de 3 composta, a quantidade de mudas pedida.\nConsiderando x a quantidade de mudas pedida, tem-se: 𝑥 7 10\n= ×\n36 000 3 8\n𝑥 70\n=\n36 000 24 70\n𝑥 = 36 000 ×\n24\n𝑥 = 105 000 𝑚𝑢𝑑𝑎𝑠"
     },
     {
-      "external_code": "INTELI-2024-Q31",
+      "external_code": "INTELI-2022-2-Q14",
       "chapter_code": "CAP 1",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 1",
-        "CAP 6",
-        "CAP 13"
+        "CAP 17",
+        "CAP 8"
       ],
-      "statement_md": "Uma startup em tecnologia deseja realizar um empréstimo junto a um banco de investimentos.\nEles pretendem levantar uma quantia inicial de R$ 1.000.000,00 e pagar o empréstimo em parcelas de no máximo R$ 20.000,00, de modo a não prejudicar o fluxo de caixa da operação.\nEsse banco concede empréstimos a uma taxa de juros de 1% ao mês.\n\nO departamento financeiro da empresa, após trazer as parcelas mensais que serão pagas a valor presente e realizar uma soma de PG para igualar com o valor do empréstimo, chegou à\nconclusão que as parcelas podem ser calculadas pela seguinte expressão:\n\n𝐶 × (1 + 𝑖)𝑛 × 𝑖\n𝑃 =  ,\n\n(1 + 𝑖)𝑛 − 1\n\nonde 𝑃 é o valor da parcela, 𝐶 é o valor do empréstimo, 𝑖 é a taxa de juros e 𝑛 é o número de parcelas.\n\nDeste modo, qual o número mínimo de parcelas necessárias de modo a não prejudicar o fluxo de caixa da operadora, sabendo que log(1,01) = 0,00432 e log(2) = 0,30102?",
+      "statement_md": "A blockchain é uma ferramenta de conexão, validação e segurança para negociações online e tráfego de informações. Ela se constitui como uma rede de inúmeros computadores que constantemente verificam a procedência de transações protegidas por criptografia de ponta a ponta. Com isso, essa rede tecnológica é fundamental para o funcionamento da bitcoin e de outras criptomoedas. Entretanto, o fato de o valor da moeda e a necessidade de força computacional aumentarem, o que resulta em um alto nível de poluição devido à alta exigência de consumo de energia elétrica, é uma preocupação que recentemente se intensifica.\n\nO Centro de Finanças Alternativas da Universidade de Cambridge estimou que, em fevereiro de 2021, época de um dos picos de valores da bitcoin, a rede blockchain demandava uma quantia energética de, aproximadamente, 130 Terawatt-\nhora (TWh). A título de comparação, segundo informações da Empresa de Pesquisa Energética (EPE), o consumo de energia elétrica anual de toda região Norte do Brasil em 2014 foi de, aproximadamente, 32,5 mil Gigawatt-hora (GWh).\n\nSabendo que 1 TWh equivale a 1 000 GWh, o percentual de consumo energético da blockchain, em fevereiro de 2021, corresponde a",
       "options": [
         {
           "key": "A",
-          "text_md": "70"
+          "text_md": "4% da demanda energética da região Norte em 2014."
         },
         {
           "key": "B",
-          "text_md": "69"
+          "text_md": "40% da demanda energética da região Norte em 2014."
         },
         {
           "key": "C",
-          "text_md": "61"
+          "text_md": "400% da demanda energética da região Norte em 2014."
         },
         {
           "key": "D",
-          "text_md": "60"
+          "text_md": "4 000% da demanda energética da região Norte em 2014."
         },
         {
           "key": "E",
-          "text_md": "50"
+          "text_md": "40 000% da demanda energética da região Norte em 2014."
         }
       ],
-      "correct_option": "A",
-      "solution_md": "Solução: Substituindo todos os valores na fórmula dada: 1.000.000 × (1,01)𝑛 × 0,01\n≤ 20.000 ⇒\n(1,01)𝑛 − 1 (1,01)𝑛\n⇒\n(1,01)𝑛 ≤ 2 ⇒ (1,01)𝑛 ≤ 2 × (1,01)𝑛 − 2 ⇒ (1,01)𝑛 ≥ 2 ⇒\n− 1 log 2 0,30102\n⇒ 𝑛 ≥ = ≅ 69,68 log 1,01 0,00432\nDesta forma, 𝑛𝑚í𝑛 = 70."
+      "correct_option": "C",
+      "solution_md": "Primeiramente, é necessário realizar a conversão de 130 TWh para GWh, o que resultará em 130 000. Posteriormente, o valor descrito é, em razão do consumo da região Norte, quatro vezes maior, já que 130 000 : 32 500 = 4. Em notação percentual, ao considerarmos 32 500 GWh como 100%, o valor da blockchain será, portanto, 4 · 100% = 400%."
     },
     {
-      "external_code": "INTELI-2022-1-S1-Q13",
+      "external_code": "INTELI-2024-Q26",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2",
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Os mecanismos de busca estão cada vez mais rápidos e precisos. São algoritmos que, por meio de engenharias sofisticadas, rastreiam páginas Web e as indexam a grandes bases de dados.\nQuando solicitados, a partir de algum termo ou palavra-chave de busca, ranqueiam certo número delas. Para que os mecanismos sejam ágeis, os dados na base precisam estar ordenados por critérios definidos pelo desenvolvedor.\n\nExistem vários métodos de ordenação que se diferenciam pela rapidez, ou pela robustez, ou pelo uso de memória etc. Diante dessas informações, suponha que um mecanismo de busca, ao realizar a ordenação de uma quantidade 𝑛 de elementos, consiga realizar 𝑛2 operações no pior caso, e 𝑛 · 𝑙𝑜𝑔𝑛 operações no melhor caso.\n\nEm uma lista com 1.000.000 de elementos, a razão entre a quantidade de operações no pior caso e a quantidade de operações no melhor caso é um número:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "igual a 10"
+        },
+        {
+          "key": "B",
+          "text_md": "igual a 105"
+        },
+        {
+          "key": "C",
+          "text_md": "entre 104 e 105"
+        },
+        {
+          "key": "D",
+          "text_md": "entre 105 e 106"
+        },
+        {
+          "key": "E",
+          "text_md": "entre 106 e 107"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: No pior caso, a quantidade de operações será: (106)2 = 1012\nNo melhor caso, a quantidade de operações será: 106 ∙ 𝑙𝑜𝑔106  =  106 ∙ 6 ∙ 𝑙𝑜𝑔10 =  6 ∙ 106 1012 106\nRazão: 𝑟 = ≅ 1,67 ∙ 105 ⇒ 105 < 𝑟 < 106.\n6∙106 =\n6"
+    },
+    {
+      "external_code": "INTELI-2025-Q28",
       "chapter_code": "CAP 6",
       "block_number": 1,
       "difficulty_tag": "medio",
       "tags": [
-        "CAP 6",
-        "CAP 9"
+        "CAP 6"
       ],
-      "statement_md": "Neste quadro, há a correspondência de números da base decimal para a base hexadecimal.\n\nBase decimal 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n\nBase hexadecimal 0 1 2 3 4 5 6 7 8 9 A B C D E F\n\nVeja como é a feita a conversão do sistema hexadecimal, que é posicional e de base 16, para o sistema decimal:\n\nA sequência de números decimais 15, 16, 17, 18, 19, 20, ao ser convertida para o sistema hexadecimal, será escrita como:",
+      "statement_md": "Em análise de algoritmos, o consumo de tempo de um algoritmo é uma medida fundamental de sua eficiência. Esse consumo de tempo é frequentemente descrito por uma equação de recorrência, que expressa o tempo necessário para resolver o problema em termos de problemas menores.\n\nUm exemplo é o Insertion Sort, algoritmo que ordena os elementos de uma lista. Para ordenar os 𝑛 primeiros elementos da lista, ele ordena os 𝑛 − 1 primeiros elementos, depois compara o termo da posição 𝑛, com os termos das posições 𝑛 − 1, 𝑛 − 2, 𝑛 − 3, … até\nencontrar alguém menor, alocando este termo na posição correta.\n\nDeste modo, para o pior caso, sua equação de recorrência será\n\n𝑇(𝑛) = 𝑇(𝑛 − 1) + 𝑛\n\nonde, 𝑇(𝑛) é o tempo para ordenar os 𝑛 primeiros números da lista.\n\nDetermine 𝑻(𝟐𝟎), considerando 𝑻(𝟏) = 𝟏.",
       "options": [
         {
           "key": "A",
-          "text_md": "10, 11, 12, 13, 14, 15."
+          "text_md": "210"
         },
         {
           "key": "B",
-          "text_md": "F, 11, 12, 13, 14, 15."
+          "text_md": "190"
         },
         {
           "key": "C",
-          "text_md": "F, 1F, 2F, 3F, 4F, 5F."
+          "text_md": "180"
         },
         {
           "key": "D",
-          "text_md": "F, F1, F2, F3, F4, F5."
+          "text_md": "150"
         },
         {
           "key": "E",
-          "text_md": "F, 10, 11, 12, 13, 14."
+          "text_md": "110"
         }
       ],
-      "correct_option": "E",
-      "solution_md": null
+      "correct_option": "A",
+      "solution_md": "Solução: Escrevendo as equações de recorrência para 𝑛 = 2, 3, … , 20\n𝑇(20) = 𝑇(19) + 20\n𝑇(19) = 𝑇(18) + 19\n𝑇(18) = 𝑇(17) + 18\n… … … … … . ..\n{ 𝑇(2) = 𝑇(1) + 2\nSomando as equações (1 + 20) ∙ 20\n𝑇(20) = 1 + 2+. . . +20 = = 210 2"
+    },
+    {
+      "external_code": "INTELI-2025-Q03",
+      "chapter_code": "CAP 6",
+      "block_number": 1,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 6"
+      ],
+      "statement_md": "O framework de desenvolvimento ágil chamado Scrum é um modelo considerado como referência geral para o gerenciamento de projetos de tecnologia em muitas empresas.\nNeste framework, o projeto é dividido em ciclos regulares de tempo, chamados sprints.\nUma startup está iniciando o desenvolvimento de um novo produto, e decidiu adotar o\nScrum para gerenciar o projeto, e foi definido que cada sprint vai demorar uma semana.\n\nA cada início de sprint, é definido o backlog de tarefas, ou seja, o número de atividades que precisam ser executadas na sprint para que o projeto possa progredir. À medida que o projeto vai evoluindo, há um aumento progressivo no número de tarefas do backlog.\n\nSabe-se que a equipe de desenvolvimento teve o seguinte número de tarefas por sprint no primeiro mês:\n\n• Sprint 1: 6 tarefas\n• Sprint 2: 10 tarefas\n• Sprint 3: 14 tarefas\n• Sprint 4: 18 tarefas\n\nConsidera-se que a progressão se mantém uniforme até que se atinja um backlog de 50 tarefas por sprint, onde a equipe estará com capacidade máxima de desenvolvimento.\n\nEm qual sprint ocorrerá esse momento?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "10"
+        },
+        {
+          "key": "B",
+          "text_md": "11"
+        },
+        {
+          "key": "C",
+          "text_md": "12"
+        },
+        {
+          "key": "D",
+          "text_md": "13"
+        },
+        {
+          "key": "E",
+          "text_md": "14"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: A sequência numérica apresentada é uma PA, com 𝑎1 = 6 e 𝑟 = 4.\nQueremos o 𝑛 tal que 𝑎𝑛 = 50\nTermo geral da PA,\n𝑎𝑛 = 𝑎1 + (𝑛 − 1)𝑟 ⇒\n⇒ 50 = 6 + (𝑛 − 1) × 4 ⇒\n⇒ 𝑛 = 12"
     },
     {
       "external_code": "INTELI-2024-Q17",
@@ -252,214 +286,107 @@
       "solution_md": "Solução: Cada carta tem letra de um lado e número de outro e a única regra a ser verificada é se atrás de cada ímpar existe uma vogal.\nEntão, é necessário verificar todos os números ímpares, para ver se realmente existirá vogal do outro lado. Nada é afirmado sobre o que existe atrás de um número par.\nNão é necessário verificar as cartas com vogais: se tiver um número par o que queremos verificar continua sendo verdade, e se tiver um número ímpar também.\nEntretanto, também é necessário virar todas as consoantes, porque não pode haver um número\nímpar do outro lado.\nAssim, será necessário verificar as cartas 3, 15, J, B.\nObservação: A necessidade de virar as consoantes, não as vogais, pode ser percebida quando analisamos a equivalência das seguintes sentenças: p→q; ~q→~p p q p  q ~q ~p ~q → ~p\nV V V F F V\nV F F V F F\nF V V F V V\nF F V V V V"
     },
     {
-      "external_code": "INTELI-2025-Q28",
-      "chapter_code": "CAP 6",
-      "block_number": 1,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 6"
-      ],
-      "statement_md": "Em análise de algoritmos, o consumo de tempo de um algoritmo é uma medida fundamental de sua eficiência. Esse consumo de tempo é frequentemente descrito por uma equação de recorrência, que expressa o tempo necessário para resolver o problema em termos de problemas menores.\n\nUm exemplo é o Insertion Sort, algoritmo que ordena os elementos de uma lista. Para ordenar os 𝑛 primeiros elementos da lista, ele ordena os 𝑛 − 1 primeiros elementos, depois compara o termo da posição 𝑛, com os termos das posições 𝑛 − 1, 𝑛 − 2, 𝑛 − 3, … até\nencontrar alguém menor, alocando este termo na posição correta.\n\nDeste modo, para o pior caso, sua equação de recorrência será\n\n𝑇(𝑛) = 𝑇(𝑛 − 1) + 𝑛\n\nonde, 𝑇(𝑛) é o tempo para ordenar os 𝑛 primeiros números da lista.\n\nDetermine 𝑻(𝟐𝟎), considerando 𝑻(𝟏) = 𝟏.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "210"
-        },
-        {
-          "key": "B",
-          "text_md": "190"
-        },
-        {
-          "key": "C",
-          "text_md": "180"
-        },
-        {
-          "key": "D",
-          "text_md": "150"
-        },
-        {
-          "key": "E",
-          "text_md": "110"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Escrevendo as equações de recorrência para 𝑛 = 2, 3, … , 20\n𝑇(20) = 𝑇(19) + 20\n𝑇(19) = 𝑇(18) + 19\n𝑇(18) = 𝑇(17) + 18\n… … … … … . ..\n{ 𝑇(2) = 𝑇(1) + 2\nSomando as equações (1 + 20) ∙ 20\n𝑇(20) = 1 + 2+. . . +20 = = 210 2"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q17",
+      "external_code": "INTELI-2024-Q52",
       "chapter_code": "CAP 7",
       "block_number": 2,
       "difficulty_tag": "medio",
       "tags": [
-        "CAP 7",
-        "CAP 2"
-      ],
-      "statement_md": "Selection Sort é um método conhecido em programação para organizar uma lista de valores que, inicialmente, pode estar toda desordenada. Para ordenar uma lista de 10 elementos, por exemplo, inicialmente são feitas 10 operações para identificar e separar o menor elemento da lista. Esse elemento é transferido para outro lugar da memória e, então, resta uma lista com 9 elementos. Com mais 9 operações, seleciona-se o menor elemento dessa nova lista, e assim por diante. Nesse exemplo, para ordenar a lista inteira, são necessárias 10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 operações.\n\nDiante do exposto, para organizar uma lista com 1 000 elementos, a quantidade de operações necessárias é mais próxima de",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "55 operações."
-        },
-        {
-          "key": "B",
-          "text_md": "1 000 operações."
-        },
-        {
-          "key": "C",
-          "text_md": "meio milhão de operações."
-        },
-        {
-          "key": "D",
-          "text_md": "um milhão de operações."
-        },
-        {
-          "key": "E",
-          "text_md": "meio bilhão de operações."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2025-Q34",
-      "chapter_code": "CAP 9",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9",
         "CAP 7"
       ],
-      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo 4 deles numéricos (algarismos de 0 até\n9) e 4 deles alfabéticos (26 letras maiúsculas e 26 letras minúsculas disponíveis).\n\nQual o número de hashes possíveis para que todos os caracteres alfabéticos maiúsculos apareçam antes de todos os caracteres alfabéticos minúsculos, e que algarismos e letras apareçam alternados dento do hash?\n\nExemplos de hashes válidos: A0Z0C8d1, 1B5a3u4b, C2E0C5D3",
+      "statement_md": "3𝜋 √2 √2\n𝑡 = :  − = 0  (ok)\n\n4 2 2\n\n𝑡 = 𝜋:  0 − 1 = 1  (absurdo)\n\n3𝜋\n𝑡 = : − 1 + 0 = −1  (ok)\n\n2\n\n7𝜋 √2 √2\n𝑡 = : − + = 0  (ok)\n\n4 2 2\n\n3𝜋 3𝜋 7𝜋\nTemos então as seguintes respostas: 𝑡 = 0, , , , ou seja, 4 soluções.\n\n4 2 4\n\nEm uma feira de inovação tecnológica, há um setor que contém 12 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 12 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é:",
       "options": [
         {
           "key": "A",
-          "text_md": "264 × 105"
+          "text_md": "1.684.800"
         },
         {
           "key": "B",
-          "text_md": "264 × 104"
+          "text_md": "224.640"
         },
         {
           "key": "C",
-          "text_md": "2 × 264 × 104"
+          "text_md": "9.360"
         },
         {
           "key": "D",
-          "text_md": "2 × 524 × 104"
+          "text_md": "1.080"
         },
         {
           "key": "E",
-          "text_md": "524 × 105"
+          "text_md": "720"
         }
       ],
-      "correct_option": "C",
-      "solution_md": "Solução: I. Para a posição das letras e dos números, temos, LNLNLNLN ou NLNLNLNL\n2 possibilidades\nII. Para a escolha dos números, temos, 104 possibilidades\nIII. Para a escolha dos algarismos temos: Seja 𝑘 o número de letras maiúsculas, 𝑘 ∈ {0, 1, 2, 3, 4}, teremos 4 − 𝑘 letras minúsculas\nNa escolha das letras: 26𝑘 × 264−𝑘 = 264. Como temos 5 possíveis valores de 𝑘, temos, 5 × 264  possibilidades\nTotal de hashes: 2 × 104 × 5 × 264 = 264 × 105"
+      "correct_option": "A",
+      "solution_md": "Solução: Primeiro será definido apenas o local das startups. Olhando da esquerda para a direita, chame os estandes ocupados de 1, 2, 3 e 4, na ordem que forem sendo ocupados (conforme a figura do enunciado).\nComo o estande 1 não pode ficar isolado, a sua direita sempre teremos o estande 2.\nComo o estande 4 não pode ficar isolado, a sua esquerda sempre teremos o estande 3.\nAssim, existe o bloco 12 e o bloco 34 que podem estar juntos ou separados.\nSeja 𝑥 o número de estandes vazios antes do bloco 12, 𝑦 o número de estandes vazios entre os blocos 12 e 34 e 𝑧 a quantidade de estandes vazios depois do bloco 34, então: 𝑥 + 𝑦 + 𝑧 = 8 (total de estandes vazios) 10!\nO número de soluções inteiras não-negativas dessa equação é: 𝐶𝑅3,8 = = 45 8!2!"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q01",
+      "external_code": "INTELI-2023-Q15",
       "chapter_code": "CAP 8",
       "block_number": 2,
       "difficulty_tag": "medio",
       "tags": [
         "CAP 8",
-        "CAP 7",
-        "CAP 9"
+        "CAP 6"
       ],
-      "statement_md": "Ao ingressarem no Instituto de Tecnologia e Liderança (Inteli), os alunos deverão criar um login com senha na plataforma Adalove, cujo nome é uma homenagem a Augusta Ada Byron King. Também conhecida como Ada Lovelace, a matemática foi pioneira na programação ao desenvolver o primeiro algoritmo de computador capaz de calcular os números de Bernoulli.\n\nDiante dessas informações, considere que um calouro deseja criar sua senha utilizando apenas as seis letras que compõem a sigla INTELI, de tal forma que as duas letras “I” não fiquem juntas. Sendo assim, de quantas maneiras distintas esse aluno poderá criar a própria senha?",
+      "statement_md": "O aprendizado das máquinas – machine learning – é um dos ramos de desenvolvimento da inteligência artificial mais importantes da última década. Uma exemplificação de aplicabilidade é o corretor ortográfico presente na maioria dos smartphones para correção e ajuste de sentenças digitadas com grafias incorretas ou com vocábulos não identificados nos dicionários da máquina. O processo de correção ortográfica se fundamenta, principalmente, em análises probabilísticas feitas pela máquina e pela recorrência da correção realizada pelo usuário.\n\nConsidere que um indivíduo tenha a correção ortográfica automática habilitada e digite esta frase:\n\nAqui no Inteli, no lugar de discupilnas, há proets.\n\nSupondo que a correção ocorra somente após o término da digitação da frase, a máquina consultará seu banco de dados para correção e verificará quatro possibilidades, junto às suas probabilidades de correção, para cada vocábulo incorreto.\nDessa forma, considera-se:\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 desculpinhas desculpas disciplinas discussões\n\ndiscupilnas 33% 24% 37% 6%\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 projetor profetas profeta projetos\n\nproets 15% 32% 15% 38%\n\nDessa forma, pode-se afirmar que a probabilidade de correção para a frase “Aqui no Inteli, no lugar de disciplinas, há\nprojetos” é de",
       "options": [
         {
           "key": "A",
-          "text_md": "30."
+          "text_md": "11,84%."
         },
         {
           "key": "B",
-          "text_md": "120."
+          "text_md": "14,06%."
         },
         {
           "key": "C",
-          "text_md": "240."
+          "text_md": "37,50%."
         },
         {
           "key": "D",
-          "text_md": "380."
+          "text_md": "56,00%."
         },
         {
           "key": "E",
-          "text_md": "720."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q17",
-      "chapter_code": "CAP 12",
-      "block_number": 2,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 12",
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nA geometria fractal para o desenvolvimento de antenas tem recebido grande atenção do campo da engenharia de antenas. As antenas fractais apresentam características que tornam o seu emprego vantajoso em relação ao modelo convencional de desenvolvimento de antenas. A Ilha Fractal de Von Koch\né uma forma originada a partir de iterações do tipo curva de Koch, que são feitas em cada um dos lados de um triângulo equilátero. Essa geometria tem como uma das principais vantagens o aumento do perímetro de uma determinada antena, sem aumento de sua área.\n\nBARROS, Rafael Costa. MINIATURIZAÇÃO DE ANTENAS ATRAVÉS DO USO DA GEOMETRIA\nFRACTAL DA CURVA DE KOCH. O comunicante, Brasília, p. 45-47, 2019.\n\nUm exemplo de antena que faz uso da geometria fractal da curva de Koch pode ser criado a partir de um triângulo equilátero de lado 1. Então, no meio de cada lado desse triângulo, é colocado externamente um novo triângulo equilátero, cujo lado mede 1/3 do lado do triângulo original. Em seguida, no meio de cada lado desses novos triângulos, são colocados novos triângulos equiláteros, cujos lados medem 1/3 dos triângulos anteriores, e assim sucessivamente, como mostra esta figura:\n\nDe acordo com as informações anteriores e com o padrão descrito, o número de lados do 10º floco de Koch é",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "49."
-        },
-        {
-          "key": "B",
-          "text_md": "3 · 49."
-        },
-        {
-          "key": "C",
-          "text_md": "410."
-        },
-        {
-          "key": "D",
-          "text_md": "3 · 410."
-        },
-        {
-          "key": "E",
-          "text_md": "39."
+          "text_md": "75,00%."
         }
       ],
       "correct_option": "B",
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2025-Q10",
-      "chapter_code": "CAP 11",
+      "external_code": "INTELI-2022-2-Q04",
+      "chapter_code": "CAP 8",
       "block_number": 2,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "medio",
       "tags": [
-        "CAP 11"
+        "CAP 8"
       ],
-      "statement_md": "O arco tem a forma de uma parábola e terá 30 metros de largura na base e uma altura máxima de 9 metros no centro.\n\nConsiderando o eixo 𝒙 sobre a base do arco e o eixo 𝒚 como o eixo de simetria da parábola, determine a equação da parábola que representa o arco decorativo.\n\n1\n𝑦 = − 𝑥2 + 9\n\n5\n\n1\n𝑦 = − 𝑥2 + 9\n\n15\n\n1\n𝑦 = − 𝑥2 + 9\n\n25\n\n1",
+      "statement_md": "Impulsionado pela euforia de mercado acerca das NFT’s, um investidor decidiu direcionar seu dinheiro para a coleção Bored Ape, devido à divulgação realizada por diversas celebridades brasileiras que colocaram essas artes digitais como foto de perfil em suas redes sociais.\n\nPara mapear o comportamento de mercado, o investidor acessou uma plataforma de negociação de diferentes NFT’s e organizou o seguinte quadro:\n\nPreço (em Ether) 50 ETH 100 ETH 150 ETH 200 ETH 250 ETH 300 ETH 350 ETH\n\nQuantidade de exemplares 2 212 174 90 64 53 20\n\nCom base nas informações e no espaço amostral apresentados, qual é o preço médio aproximado de uma peça dessa coleção?",
       "options": [
         {
           "key": "A",
-          "text_md": "𝑦 = − 𝑥2 + 9"
+          "text_md": "88 ETH."
         },
         {
           "key": "B",
-          "text_md": "125"
+          "text_md": "144 ETH."
         },
         {
           "key": "C",
-          "text_md": "1"
+          "text_md": "158 ETH."
         },
         {
           "key": "D",
-          "text_md": "𝑦 = − 𝑥2 + 9"
+          "text_md": "170 ETH."
         },
         {
           "key": "E",
-          "text_md": "225"
+          "text_md": "200 ETH."
         }
       ],
-      "correct_option": "A",
-      "solution_md": "Solução: Como a largura da base da parábola é 30 e 𝑦 é o eixo de simetria, as raízes da função quadrática serão ±15.\nPela forma fatorada,\n𝑦 = 𝑎(𝑥 − 𝑟1)(𝑥 − 𝑟2) ⇒\n𝑦 = 𝑎(𝑥 + 15)(𝑥 − 15) = 𝑎(𝑥2 − 225)\nUsando o vértice da parábola (0, 9), 1 1 9 = −225𝑎 ⇒ 𝑎 = − ⇒ 𝑦 = − 𝑥2 + 9 25 25\nOutra possibilidade para resolver o problema seria usar que se as raízes são ±15,  a soma das raízes é 𝑏\n− = 0 ⇒ 𝑏 = 0 . Como a função corta o eixo 𝑦 no ponto (0,9) temos 𝑐 = 9,\n𝑎\ndaí a função é dada por 𝑦 = 𝑎𝑥2 + 9. Finalmente utilizar que 15 é raiz para determinar o valor de 𝑎."
+      "correct_option": "D",
+      "solution_md": "É necessário realizar a média ponderada, considerando a quantidade de peças e o valor delas: (50.2) + (100.212) + (150.174) + (200.90) + (250.64) + (300.53) + (350.20)\n𝑥̅ =\n(2 + 212 + 174 + 90 + 64 + 53 + 20)\n𝑥̅ = 169,59 ETH\n𝑥̅ ≅ 170 ETH"
     },
     {
       "external_code": "INTELI-2025-Q33",
@@ -498,323 +425,220 @@
       "solution_md": "Solução: Tempo de queda\n𝑦 = 𝑥2 − 4 ⇒ −5𝑡2 = (−2 + 5𝑡)2 − 4 ⇒\n2\n⇒ − 5𝑡2 = 25𝑡2 − 20𝑡 ⇒ 30𝑡2 − 20𝑡 = 0 ⇒ 𝑡 =  s 3\nSubstituindo nas equações horárias: 4\n𝑦 = −5 ∙ = −20/9 9\nÁrea do triângulo: 𝑏ℎ 20 1 40\n𝑆 = = 4 ∙ ∙ =  m2 2 9 2 9"
     },
     {
-      "external_code": "INTELI-2024-Q05",
-      "chapter_code": "CAP 9",
+      "external_code": "INTELI-2024-Q37",
+      "chapter_code": "CAP 11",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 11",
+        "CAP 2"
+      ],
+      "statement_md": "Uma empresa produz jogos no estilo do famoso Angry Birds, onde o jogador deve arremessar objetos contra alvos de modo a derrubá-los.\n\nEm estágios mais avançados do jogo, existem barreiras que tentam impedir que esses objetos atinjam o alvo, então o jogador deve apontar estes em trajetórias adequadas de modo a não colidir ou ser impedido por essas barreiras.\n\nEm uma fase do jogo, a barreira tem o formato de parábola e possui equação 𝑦 = −(𝑥2 − 12).\nO objeto será arremessado do ponto (−4, 0) e deve manter uma trajetória retilínea ao ser lançado. Sabendo que o alvo 𝐴 se encontra sobre a reta 𝑥 =  6, determine a altura mínima que o programador do jogo deve colocar este alvo de modo a ser possível atingi-lo.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "40"
+        },
+        {
+          "key": "B",
+          "text_md": "36"
+        },
+        {
+          "key": "C",
+          "text_md": "24"
+        },
+        {
+          "key": "D",
+          "text_md": "16"
+        },
+        {
+          "key": "E",
+          "text_md": "6"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: A equação reduzida da reta é 𝑦 = 𝑚𝑥 + 𝑞. Como a reta passa pelo ponto (−4, 0): 0 = −4𝑚 + 𝑞 ⇒ 𝑞 = 4𝑚\nAssim, a trajetória do objeto lançado é 𝑦 = 𝑚𝑥 + 4𝑚\nPara o objeto passar pela barreira, esta trajetória no mínimo deve ser tangente a parábola, assim, a reta e a parábola devem ter uma única interseção.\n𝑚𝑥 + 4𝑚 = −(𝑥2 − 12) ⇒ 𝑥2 + 𝑚𝑥 + 4𝑚 − 12 = 0\nPara a interseção ser única: ∆ = 0 ⟹ 𝑚2 − 16𝑚 + 48 = 0 ⇒ 𝑚 = 4 ou 𝑚 = 12\nTemos dois valores, pois existem duas tangentes a parábola passando pelo ponto (−4, 0). Na figura, têm-se uma representação da situação (as duas retas que saem de A são tangentes a parábola), onde vemos que a reta com menor coeficiente angular é a desejada.\nAssim, a reta do objeto lançado é 𝑦 = 4𝑥 + 16.\nComo o alvo está sobre a reta 𝑥 = 6, então 𝑦 = 4 × 6 + 16 = 40"
+    },
+    {
+      "external_code": "INTELI-2022-2-Q17",
+      "chapter_code": "CAP 12",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 12",
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nA geometria fractal para o desenvolvimento de antenas tem recebido grande atenção do campo da engenharia de antenas. As antenas fractais apresentam características que tornam o seu emprego vantajoso em relação ao modelo convencional de desenvolvimento de antenas. A Ilha Fractal de Von Koch\né uma forma originada a partir de iterações do tipo curva de Koch, que são feitas em cada um dos lados de um triângulo equilátero. Essa geometria tem como uma das principais vantagens o aumento do perímetro de uma determinada antena, sem aumento de sua área.\n\nBARROS, Rafael Costa. MINIATURIZAÇÃO DE ANTENAS ATRAVÉS DO USO DA GEOMETRIA\nFRACTAL DA CURVA DE KOCH. O comunicante, Brasília, p. 45-47, 2019.\n\nUm exemplo de antena que faz uso da geometria fractal da curva de Koch pode ser criado a partir de um triângulo equilátero de lado 1. Então, no meio de cada lado desse triângulo, é colocado externamente um novo triângulo equilátero, cujo lado mede 1/3 do lado do triângulo original. Em seguida, no meio de cada lado desses novos triângulos, são colocados novos triângulos equiláteros, cujos lados medem 1/3 dos triângulos anteriores, e assim sucessivamente, como mostra esta figura:\n\nDe acordo com as informações anteriores e com o padrão descrito, o número de lados do 10º floco de Koch é",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "49."
+        },
+        {
+          "key": "B",
+          "text_md": "3 · 49."
+        },
+        {
+          "key": "C",
+          "text_md": "410."
+        },
+        {
+          "key": "D",
+          "text_md": "3 · 410."
+        },
+        {
+          "key": "E",
+          "text_md": "39."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "É necessário observar que, em cada lado do triângulo, surgem quatro lados na etapa seguinte do floco de Koch: Assim, o número de lados quadruplica a cada nova etapa do processo. Trata-se, portanto, de uma progressão geométrica, em que o primeiro termo é 3 (número de lados da primeira figura) e a razão é 4.\nPela fórmula do termo geral, o décimo termo é dado por: a = a q9  a =  9 10 1 10 3 4"
+    },
+    {
+      "external_code": "INTELI-2024-Q24",
+      "chapter_code": "CAP 10",
       "block_number": 3,
       "difficulty_tag": "medio",
       "tags": [
-        "CAP 9"
+        "CAP 10"
       ],
-      "statement_md": "Muitos softwares utilizados nos computadores por engenheiros e arquitetos já ganharam suas versões para smartphones, chamados então de aplicativos. Considere estes aplicativos instalados em um smartphone e seus respectivos tamanhos:\n\nSabendo-se que 1 GB =  210 MB, pode-se afirmar que o tamanho médio desses aplicativos corresponde a:",
+      "statement_md": "Para verificar os custos de novas tecnologias inseridas em seus carros elétricos, uma montadora fez um levantamento dos custos unitários, em reais, de tela LED, de alto-falantes e de sensor de estacionamento, indicados, respectivamente, em cada linha da matriz A abaixo:\n\n550\n𝐴 = [225]\n\n180\n\nA matriz B fornece a quantidade de telas LED, a de alto-falantes e a de sensores de estacionamento utilizados na fabricação de cada modelo – entrada, intermediário e completo –\nindicadas em cada linha e nessa ordem.  Mas veja que a quantidade de sensores de estacionamento para o modelo completo, representada por 𝑥, ainda não está definida.\n\n1 3 5\n𝐵 = [2 5 5]\n\n5 7 𝑥\n\nO gasto total com telas LED, alto-falantes e sensores de estacionamento para a fabricação de 500 veículos do modelo de entrada, 800 veículos do modelo intermediário e 1.000 veículos do modelo completo não pode passar de R$ 9.450.000,00. Nessa situação, o maior valor para 𝑥\ndeve ser:",
       "options": [
         {
           "key": "A",
-          "text_md": "46,38 MB"
+          "text_md": "6"
         },
         {
           "key": "B",
-          "text_md": "57,40 MB"
+          "text_md": "7"
         },
         {
           "key": "C",
-          "text_md": "231,90 MB"
+          "text_md": "8"
         },
         {
           "key": "D",
-          "text_md": "407,82 MB"
+          "text_md": "9"
         },
         {
           "key": "E",
-          "text_md": "639,72 MB"
+          "text_md": "10"
         }
       ],
-      "correct_option": "E",
-      "solution_md": "Solução: Convertendo de unidade os arquivos que estão com seus tamanhos em GB: • CAD: 1,2 GB = 1,2 × 210 MB = 1228,8 MB\n• Modelagem 3D: 1,7 GB = 1,7 × 210 MB = 1740,8 MB\nAssim, o tamanho médio será: 100,9 + 71,9 + 1128,8 + 1740,8 + 56,2\n𝑥̅ = = 639,72 MB\n5"
+      "correct_option": "C",
+      "solution_md": "Solução: O produto das duas matrizes resulta no custo de cada modelo por linha 1 3 5 550 1 × 550 + 3 × 225 + 5 × 180 2125 [2 5 5] [225] = [2 × 550 + 5 × 225 + 5 × 180] = [ 3125 ] 5 7 𝑥 180 5 × 550 + 7 × 225 + 𝑥 × 180 4325 + 180𝑥\nO produto dessa matriz pelo vetor linha que representa a quantidade de cada modelo resulta no custo total da empresa 2125 [500 800 1000] [ 3125 ] =\n4325 + 180𝑥\n= [500 × 2125 + 800 × 3125 + 1000 × (4325 + 180𝑥)] =\n= [7.887.500 + 180.000𝑥]\nAssim, 𝑥 satisfaz a seguinte inequação: 7.887.500 + 180.000𝑥 ≤ 9.450.000 ⟹ 𝑥 ≤ 8,6806.\nComo x é inteiro, 𝑥𝑀Á𝑋  =  8."
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q11",
-      "chapter_code": "CAP 18",
+      "external_code": "INTELI-2022-2-Q12",
+      "chapter_code": "CAP 10",
       "block_number": 3,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "medio",
       "tags": [
-        "CAP 18",
+        "CAP 10",
         "CAP 13",
         "CAP 1"
       ],
-      "statement_md": "O número de vendas de carros elétricos vem crescendo muito nos últimos anos. Esse mercado, no entanto, ainda sofre com a desconfiança de consumidores que pretendem fazer viagens longas e que se preocupam com a baixa autonomia, demora na recarga e quantidade de postos de abastecimento.\n\nUm veículo que se destaca nesse quesito é o sedã Lucid Air, que percorre cerca de 840 km com uma recarga de bateria completa. Para competir com ele, uma startup norte-americana equipou um Tesla Model S com um protótipo de sua bateria e realizou testes de autonomia.\n\nSuponha que, para determinar essas autonomias, ambos os veículos deram voltas nesta pista:\n\nDespreze a largura da pista e use 3 como aproximação para . Considerando que o modelo Tesla Model S foi capaz de dar 148 voltas a mais que o Lucid Air, é possível concluir que, utilizando o protótipo de bateria da startup, a autonomia do\nTesla Model S durante o teste foi de",
+      "statement_md": "Uma montadora produz computadores de três categorias diferentes: Profissional, Iniciante e Gamer. Em cada modelo, pode ser instalado um tipo de ventoinha de resfriamento, cujos tamanhos disponíveis podem ser estes três: P, M, G. A matriz [ventoinha – computador] indica a quantidade de unidades de ventoinhas instaladas em cada modelo:\n\nA quantidade Q de computadores produzidos em certo mês é dada por esta matriz [computador – quantidade]:\n\nO produto da matriz [ventoinha – computador] pela matriz [computador – quantidade] é:\n\nCom base nessas informações, pode-se afirmar que, nesse mês, a quantidade de unidades de computadores produzida por essa montadora foi",
       "options": [
         {
           "key": "A",
-          "text_md": "1 075 km."
+          "text_md": "120."
         },
         {
           "key": "B",
-          "text_md": "1 210 km."
+          "text_md": "150."
         },
         {
           "key": "C",
-          "text_md": "1 267 km."
+          "text_md": "200."
         },
         {
           "key": "D",
-          "text_md": "1 390 km."
+          "text_md": "470."
         },
         {
           "key": "E",
-          "text_md": "1 419 km."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q10",
-      "chapter_code": "CAP 13",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 1",
-        "CAP 8"
-      ],
-      "statement_md": "Almejando expandir seu alcance comercial, uma empresa de investimentos digitais estuda a possibilidade de aplicar capital em advertising, para alcançar pessoas que possuem interesse em criptomoedas e Axie Infinity.\n\nPara verificar a viabilidade do investimento, realizou-se uma simulação em um banco de dados da plataforma de anúncios, a fim de verificar a cobertura e o alcance do advertising. Após o procedimento, observou-se que, de 15 mil pessoas, 3 600 não possuem interesse em nenhum dos temas, 9 175 se interessam por criptomoedas e 6 175 têm interesse em Axie\nInfinity.\n\nConsiderando as informações apresentadas, é correto afirmar que a quantidade de pessoas que atendem simultaneamente às características buscadas pela empresa é de",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "3 250."
-        },
-        {
-          "key": "B",
-          "text_md": "3 950."
-        },
-        {
-          "key": "C",
-          "text_md": "5 225."
-        },
-        {
-          "key": "D",
-          "text_md": "7 450."
-        },
-        {
-          "key": "E",
-          "text_md": "7 675."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2025-Q58",
-      "chapter_code": "CAP 13",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n3\n√2𝑥 − 4 + √2024𝑥 − 2023 = √−𝑥2 + 3𝑥 − 2\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação.\n\nSendo assim, o que podemos afirmar sobre esta equação?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "Não existe solução real."
-        },
-        {
-          "key": "B",
-          "text_md": "Existe exatamente uma solução real."
-        },
-        {
-          "key": "C",
-          "text_md": "Existem exatamente duas soluções reais."
-        },
-        {
-          "key": "D",
-          "text_md": "Existem exatamente seis soluções reais."
-        },
-        {
-          "key": "E",
-          "text_md": "Existem infinitas soluções reais."
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Condição de existência: 2𝑥 − 4 ≥ 0 ⇒ 𝑥 ≥ 2\n−𝑥2 + 3𝑥 − 2 ≥ 0 ⇒ −(𝑥 − 1)(𝑥 − 2) ≥ 0 ⇒ 1 ≤ 𝑥 ≤ 2\nAssim, se existir solução real a única possível seria 𝑥 = 2. Testando 3 0 + √2025 = 0\nLogo, não existe solução real."
-    },
-    {
-      "external_code": "INTELI-2025-Q60",
-      "chapter_code": "CAP 8",
-      "block_number": 3,
-      "difficulty_tag": "muito_dificil",
-      "tags": [
-        "CAP 8"
-      ],
-      "statement_md": "Considere, por exemplo, um cenário em que você está desenvolvendo um modelo Naive\nBayes para um projeto de detecção de spam em uma caixa de mensagens de um novo aplicativo. Para isso, foi desenvolvido um algoritmo que retorna positivo, P, caso uma nova mensagem seja spam, negativo, N, caso a mensagem não seja spam, e inconclusivo, I, caso o algoritmo não consiga chegar a um resultado. Você aplicou o algoritmo em uma série de mensagens e obteve os seguintes resultados para diferentes características que a mensagem poderia ter:\n\nContém link Contém\nResultado Total\n\nincorporado? imagem?\nPositivo 60 40 80\nNegativo 60 100 400\n\nInconclusivo 5 5 20\nTotal 125 145 500\n\nVocê submeteu uma nova mensagem, que contém um link incorporado e uma imagem, ao algoritmo. Qual seria o resultado mais provável fornecido pelo algoritmo?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "Negativo"
-        },
-        {
-          "key": "B",
-          "text_md": "Há chances iguais de ser negativo ou positivo"
-        },
-        {
-          "key": "C",
-          "text_md": "Inconclusivo"
-        },
-        {
-          "key": "D",
-          "text_md": "Há chances iguais de ser inconclusivo"
-        },
-        {
-          "key": "E",
-          "text_md": "Positivo"
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "Solução: Usando a expressão do enunciado\nPositivo: 𝑃(link | +) × 𝑃(imagem | +) × 𝑃(+)\n𝑃(+| link, imagem) = =\n𝑃(link, imagem) 60 40 80\n× × 0,06\n𝑃(+| link, imagem) = 80 80 500 =\n𝑃(link, imagem) 𝑃\nNegativo: 𝑃(link | −) × 𝑃(imagem | −) × 𝑃(−)\n𝑃(−| link, imagem) = =\n𝑃(link, imagem) 60 100 400\n× ×\n𝑃(−| link, imagem) = 400 400 500 0,03\n=\n𝑃(link, imagem) 𝑃\nInconclusivo\n𝑃(link |i) × 𝑃(imagem |i) × 𝑃(𝑖)\n𝑃(𝑖| link, imagem) = =\n𝑃(link, imagem) 5 5 20\n× ×\n𝑃(𝑖| link, imagem) = 20 20 500 0,0025\n=\n𝑃(link, imagem) 𝑃"
-    },
-    {
-      "external_code": "INTELI-2025-Q48",
-      "chapter_code": "CAP 8",
-      "block_number": 3,
-      "difficulty_tag": "muito_dificil",
-      "tags": [
-        "CAP 8"
-      ],
-      "statement_md": "Um dos modelos mais comuns utilizados em Aprendizado de Máquina, chamado Naive\nBayes, envolve um teorema probabilístico chamado Teorema de Bayes. Este teorema utiliza um conceito chamado probabilidade condicional, ou P(A|B), probabilidade de A\ndado B, que mede a probabilidade de um evento A acontecer, dado que um evento B\nocorreu.\n\nPor exemplo, considere as 52 cartas de um baralho de quatro naipes, composto pelas cartas Ás, 2, 3, 4, 5, 6, 7, 8, 9, 10, além das cartas figuradas Valete, Dama e Rei. Em um baralho embaralhado aleatoriamente, a probabilidade de se obter uma carta Valete é:\n\n4 1\n𝑃(valete) = =\n\n52 13\n\nPor outro lado, a probabilidade de se obter uma carta Valete, sabendo que a carta tirada é\numa carta figurada, é igual a:\n\n4 1\n𝑃(valete|figurada) = =\n\n12 3\n\nObserve que, no segundo cálculo, a população usada para calcular a probabilidade é 12, uma vez que existem 12 cartas figuradas no baralho.\n\nConsidere, por exemplo, um cenário em que você está desenvolvendo um modelo Naive\nBayes para um projeto de detecção de spam em uma caixa de mensagens de um novo aplicativo. Para isso, foi desenvolvido um algoritmo que retorna positivo, P, caso uma nova mensagem seja spam, negativo, N, caso a mensagem não seja spam, e inconclusivo, I, caso o algoritmo não consiga chegar a um resultado. Você aplicou o algoritmo em uma série de mensagens e obteve os seguintes resultados para diferentes características que a mensagem poderia ter:\n\nResultado spam não spam Total\nPositivo 80 40 120\nNegativo 10 100 110\n\nInconclusivo 10 60 70\nTotal 100 200 300\n\nVocê submete uma nova mensagem, e este retornou Negativo. Qual seria a probabilidade de a mensagem ser um spam?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "0,080"
-        },
-        {
-          "key": "B",
-          "text_md": "0,091"
-        },
-        {
-          "key": "C",
-          "text_md": "0,100"
-        },
-        {
-          "key": "D",
-          "text_md": "0,111"
-        },
-        {
-          "key": "E",
-          "text_md": "0,201"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Na tabela, basta se restringir a linha Negativo. Nessa linha, 10 são spam, ou seja, 1\n𝑃(𝑠𝑝𝑎𝑚| −) = ≅ 0,091 11"
-    },
-    {
-      "external_code": "INTELI-2025-Q54",
-      "chapter_code": "CAP 13",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 1",
-        "CAP 3"
-      ],
-      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo.\n\n4𝑥 + 2𝑥 = 13\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação.\n\nSendo assim, o que podemos afirmar sobre esta equação?\n\nOpções:\n\nPara 𝑥 = 1, o lado esquerdo vale 6 e para 𝑥 = 2, o lado esquerdo vale 20. Como 13 é uma média entre 6 e 20, 𝑥 = 1,5 será uma solução da equação.\n\nToda função crescente e contínua “atinge” qualquer valor real, ou seja, é sobrejetora em ℝ.\nEntão, independentemente do número do lado direito, e da função crescente e contínua no lado esquerdo, podemos garantir que existirá, sempre, pelo menos uma solução real.\n\nPodemos afirmar que a equação possui uma única solução real, e esta solução está entre 1 e 2. Porém, é impossível determinar se esta solução está no intervalo [1, 1.5) ou no intervalo [1.5, 2].\n\nA equação não possui nenhuma solução real, já que o lado esquerdo é par e o lado direito",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "é ímpar."
-        },
-        {
-          "key": "B",
-          "text_md": "O lado esquerdo é crescente e contínuo e o lado direito é constante. Além disso,"
-        },
-        {
-          "key": "C",
-          "text_md": "substituindo alguns valores de x, vemos que a expressão do lado esquerdo \"atinge\" valores"
-        },
-        {
-          "key": "D",
-          "text_md": "menores que 13 e maiores que 13, portanto, em algum momento, e uma única vez, o lado"
-        },
-        {
-          "key": "E",
-          "text_md": "esquerdo será igual a 13."
+          "text_md": "493."
         }
       ],
       "correct_option": "D",
-      "solution_md": "Solução: O lado esquerdo é a soma de uma função exponencial, com base maior que 1, com uma função afim, portanto é uma função contínua e crescente.\nNote que para 𝑥 = 1 o lado esquerdo vale 6 e para 𝑥 = 2 vale 20, como a função é contínua, em algum momento valerá 13. Como a função é crescente e contínua isso ocorre uma\núnica vez.\nCONTINUA NA PÁGINA SEGUINTE"
+      "solution_md": "Ao multiplicarem-se as duas matrizes, é possível determinar o seguinte sistema de equações: 𝑥 + 2𝑦 + 3𝑧 = 890 → (𝐼)\n{ 4𝑥 + 𝑦 + 3𝑧 = 1370 → (𝐼𝐼) 5𝑥 + 2𝑦 + 𝑧 = 1390 → (𝐼𝐼𝐼)\nMultiplicando-se a equação I por (– 1) e somando-se com a III, obtém-se: 4𝑥 − 2𝑧 = 500 → (𝐼𝑉)\nMultiplicando-se a equação II por (– 2) e somando-se com a III, obtém-se: −3𝑥 − 5𝑧 = −1350 → (𝑉)\nResolvendo-se o sistema de duas equações e duas variáveis formado pelas equações IV e V, obtém-se: 4𝑥 − 2𝑧 = 500 → (× 3)\n{\n−3𝑥 − 5𝑧 = −1350 → (× 4) 12𝑥 − 6𝑧 = 1500\n{\n−12𝑥 − 20𝑧 = −5400\n−26𝑧 = −3900\n𝑧 = 150\nSubstituindo o valor de z na equação IV, obtém-se o valor de x: 4𝑥 − 300 = 500 4𝑥 = 500 + 300\n𝑥 = 200\nSubstituindo os valores de x e z na equação I, obtém-se o valor de y: 𝑥 + 2𝑦 + 3𝑧 = 890 200 + 2𝑦 + 450 = 890\n𝑦 = 120\nPor fim, basta somar os três valores: 200 + 120 + 150 = 470"
     },
     {
-      "external_code": "INTELI-2022-1-S1-Q24",
+      "external_code": "INTELI-2025-Q62",
       "chapter_code": "CAP 18",
-      "block_number": 4,
+      "block_number": 3,
       "difficulty_tag": "dificil",
       "tags": [
         "CAP 18",
-        "CAP 2"
+        "CAP 13",
+        "CAP 1"
       ],
-      "statement_md": "A chefe de uma equipe de quatro programadores desconfia que um deles invadiu o site da empresa e obteve informações sigilosas sobre acesso às contas bancárias empresariais. Diante disso, ela solicitou a presença dos quatro simultaneamente para confrontá-los sobre o ocorrido. As declarações ouvidas pela chefe foram as seguintes:\n\nFraga: “Não foi o Jota”.\nJota: “Foi o Siqueira”.\nLima: “Não fui eu”.\nSiqueira: “Jota está mentindo”.\n\nConduzindo as investigações, a chefe conseguiu concluir que apenas uma dessas afirmações é falsa e que o culpado não\né o mentiroso.\n\nNesse caso, quem seria o culpado pela invasão ao site da empresa?",
+      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n3 7(𝑥 − 1)(√𝑥 + 11 − √6 − 𝑥) = 15𝑥 + 9\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o 𝑥, não faria sentido dada a complexidade da equação. Sendo assim, o que podemos afirmar sobre esta equação?\n\na) 𝑥 = −2 é a única solução real. Basta substituir na equação e verificar que satisfaz!\n\nb) 𝑥 =  −2 é a única solução real. Isso pode ser verificado analisando o comportamento das funções. O lado esquerdo da equação é decrescente e o lado direito crescente, logo se “cortam” em um único ponto.\n\nc) 𝑥 = −2 é uma solução real. Porém, não é única, uma vez que, elevando a sexta, teríamos",
       "options": [
         {
           "key": "A",
-          "text_md": "Fraga."
+          "text_md": "um polinômio do sexto grau no lado direito, garantindo seis soluções reais."
         },
         {
           "key": "B",
-          "text_md": "Jota."
+          "text_md": "d) 𝑥 = −2 é a única solução real. Isso pode ser verificado “passando” o 𝑥 − 1  para o outro"
         },
         {
           "key": "C",
-          "text_md": "Lima."
+          "text_md": "lado dividindo. Nesse caso, o lado esquerdo ficará crescente e o lado direito decrescente,"
         },
         {
           "key": "D",
-          "text_md": "Siqueira."
+          "text_md": "logo se “cortam” em um único ponto."
         },
         {
           "key": "E",
-          "text_md": "Não é possível determinar o culpado apenas com essas afirmações."
+          "text_md": "e) 𝑥 = −2 é uma solução real. Porém, existe exatamente uma outra solução."
         }
       ],
-      "correct_option": "A",
-      "solution_md": "PROCESSO SELETIVO\nGraduação 2022.2"
+      "correct_option": "B",
+      "solution_md": "Solução: Primeiro, note que 𝑥 = −2 e 𝑥 = 5 são soluções, basta substituir. Para formalizar que são\núnicas, reescreva a equação dada da seguinte forma: 3 24 7(√𝑥 + 11 + √𝑥 − 6) = 15 +\n𝑥 − 1\nNote que o lado esquerdo é crescente e o lado direito decrescente. A princípio, se as funções fossem contínuas isso garantiria no máximo uma solução, porém testando já\nvimos que existem duas, por quê?\nCONTINUA NA PÁGINA SEGUINTE\nA função do lado direito é descontínua em 𝑥 = 1, isso permite que exista no máximo duas soluções, uma antes de 𝑥 = 1 e outra depois. Como encontramos estas soluções testando, estas são as únicas soluções.\nEsse argumento já garante que todas as outras opções estão erradas."
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q20",
-      "chapter_code": "CAP 18",
-      "block_number": 4,
+      "external_code": "INTELI-2025-Q13",
+      "chapter_code": "CAP 16",
+      "block_number": 3,
       "difficulty_tag": "dificil",
       "tags": [
-        "CAP 18"
+        "CAP 16"
       ],
-      "statement_md": "Um curso online é composto de 40 módulos e cada módulo é composto por um vídeo e por algumas perguntas de verificação de aprendizagem. Além disso, a plataforma registra o módulo como concluído quando o vídeo foi assistido e quando as perguntas foram respondidas.\n\nA todo momento, é exibida uma barra de progresso em que cada estudante pode verificar seu andamento no curso. Esse progresso é exibido como um número de 0 a 100, sendo “0”, para 0% concluído, e “100”, para curso 100% concluído.\n\nSendo N o número de módulos já concluídos, a fórmula que calcula o número a ser exibido na barra de progresso é\n\n100 N",
+      "statement_md": "Um desenvolvedor de jogos está otimizando a taxa de quadros por segundo (FPS) de um novo jogo de realidade virtual. Durante os testes de desempenho, ele mede a taxa de quadros e precisa calcular a duração de cada quadro para determinar a eficiência gráfica do jogo.\n\nConsiderando que:\n\n• 1 frame por segundo FPS representa a quantidade de quadros exibidos por segundo.\n\nDurante um teste específico, o desenvolvedor observa que o jogo atinge uma taxa de 240 FPS.\n\nQual é a duração, aproximadamente, de cada quadro em milissegundos (ms/frame) para essa configuração?",
       "options": [
         {
           "key": "A",
-          "text_md": "."
+          "text_md": "1,5"
         },
         {
           "key": "B",
-          "text_md": "."
+          "text_md": "4,17"
         },
         {
           "key": "C",
-          "text_md": "."
+          "text_md": "6,25"
         },
         {
           "key": "D",
-          "text_md": "."
+          "text_md": "8,33"
         },
         {
           "key": "E",
-          "text_md": "."
+          "text_md": "9,25"
         }
       ],
-      "correct_option": "A",
-      "solution_md": null
+      "correct_option": "B",
+      "solution_md": "Solução: Basta fazer uma regra de três simples 240 quadrados       1 segundo 1 quadrados       𝑡 segundos 1 1000\n𝑡 =  s =  ms = 4,17 ms 240 240"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q18",
+      "external_code": "INTELI-2023-Q18",
       "chapter_code": "CAP 18",
-      "block_number": 4,
+      "block_number": 3,
       "difficulty_tag": "dificil",
       "tags": [
         "CAP 18"
@@ -844,6 +668,178 @@
       ],
       "correct_option": "C",
       "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q50",
+      "chapter_code": "CAP 1",
+      "block_number": 3,
+      "difficulty_tag": "muito_dificil",
+      "tags": [
+        "CAP 1",
+        "CAP 10"
+      ],
+      "statement_md": "Uma agência de publicidade controla o canal de um influenciador A, que posta um vídeo sobre tecnologia semanalmente, e está testando estratégias para promoção e aumento da audiência desse canal.\n\nAnalisando o comportamento de certo grupo que assiste a vídeos de tecnologia, uma pesquisa identificou algumas informações, que estão descritas na seguinte matriz de transição: Estado Precedente\nA          O\n\n0,70 0,50 A\n𝑃 = [ ] Novo Estado\n\n0,30 0,50 O\n\nNela, vemos que 70% das pessoas do grupo que atualmente seguem o influenciador A querem ver um novo vídeo dele na próxima semana, enquanto 30% deles pretendem assistir aos vídeos de outros canais, indicados por O, em valores aproximados.\n\nNa mesma matriz, ainda podemos ver que entre os que atualmente seguem outros influenciadores, indicados por O, cerca de 50% vão continuar com eles na próxima semana e 50% vão para o canal do influenciador A.\n\nNo início da pesquisa, também foi verificado que o canal A detém 30% dessa audiência e os demais, O, ficam com 70% desse grupo, fornecendo o seguinte vetor de estado inicial:\n\n𝑋0 0,30\n= [ ]\n\n0,70\n\nLogo, o vetor de estado depois da primeira semana 𝑋1 é dado pelo produto 𝑃 ∙ 𝑋0:\n\n0,70 0,50 0,30 0,56\n𝑋1 = 𝑃 ∙ 𝑋0 = [ ] ∙ [ ] = [ ]\n\n0,30 0,50 0,70 0,44\n\nIsso significa que, depois da primeira semana, espera-se que aproximadamente 56% das pessoas do grupo assistirão ao vídeo do canal A e 44% assistirão aos vídeos dos demais canais.\n\nContinuando com esse processo e análise, no qual 𝑋𝑛+1 = 𝑃 ∙ 𝑋𝑛  e sempre usando duas casas decimais após a vírgula, à medida que o tempo passa, depois de qual semana a taxa de visualização estimada do vídeo do canal A apresentará um aumento, em relação à semana anterior, menor do que 2% pela primeira vez?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2ª semana"
+        },
+        {
+          "key": "B",
+          "text_md": "3ª semana"
+        },
+        {
+          "key": "C",
+          "text_md": "4ª semana"
+        },
+        {
+          "key": "D",
+          "text_md": "5ª semana"
+        },
+        {
+          "key": "E",
+          "text_md": "6ª semana"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Depois da primeira semana, o aumento estimado da taxa de visualização do vídeo do canal A é\n0,56−0,30 de ≅ 86,67% em relação à semana anterior.\n0,30\nDepois da segunda semana, o vetor de estado é\n𝑋2 0,7 0,5 0,56 0,61\n= 𝑃 ∙ 𝑋1 = [ ] ∙ [  ] = [  ] 0,3 0,5 0,44 0,39 0,61 − 0,56 e verifica-se um crescimento de ≅ 8,93% em relação à semana anterior.\n0,56\nNote que este valor é bem menor do que a variação anterior, o que indica que a sequência deve convergir.\nDepois da terceira semana, o vetor de estado é\n0,7 0,5 0,61 0,62\n𝑋3 = 𝑃 ∙ 𝑋2 = [ ] ∙ [  ] = [  ] 0,3 0,5 0,39 0,38 0,62 − 0,61 e verifica-se um crescimento de ≅ 1,64% em relação a semana anterior, menor do que 0,61 o 2% procurado."
+    },
+    {
+      "external_code": "INTELI-2024-Q12",
+      "chapter_code": "CAP 10",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 10",
+        "CAP 6"
+      ],
+      "statement_md": "Como forma de manter o sigilo na troca de documentos de forma online entre a matriz de uma empresa e suas filiais, foi criado um código, reconhecido somente entre os usuários autorizados nessa tarefa.\n\nEsse código foi elaborado usando formas triangulares de tal maneira que cada uma representa os algarismos da base 4, seguindo o esquema a seguir:\n\nSempre que um arquivo precisa ser aberto, o sistema gera uma nova sequência com algumas dessas formas triangulares formando um número na base 4. O usuário, então, deve digitar seu valor correspondente na base 16 para poder abri-lo.\n\nAo executar a tarefa de abrir um novo arquivo, um usuário recebeu o seguinte código para decifrar:\n\nNesse caso, o número que o usuário deveria digitar para ter acesso ao arquivo é o:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "15"
+        },
+        {
+          "key": "B",
+          "text_md": "61"
+        },
+        {
+          "key": "C",
+          "text_md": "327"
+        },
+        {
+          "key": "D",
+          "text_md": "363"
+        },
+        {
+          "key": "E",
+          "text_md": "807"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: A figura representa a sequência 30213, lembrando que esta sequência está na base 4.\nPassando para a base 10, através da própria definição de bases de numeração: (30213)4 = 3 ∙ 44 + 0 ∙ 43 + 2 ∙ 42 + 1 ∙ 41 + 3 ∙ 40 = 807\nAgora passando para a base 16, utilizando divisões sucessivas: ou seja, 807 = (327)16"
+    },
+    {
+      "external_code": "INTELI-2025-Q29",
+      "chapter_code": "CAP 10",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 10"
+      ],
+      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nUm uso bem comum em aplicativos de edição de imagem é o de filtros para intensificar determinadas cores. Os filtros são matrizes numéricas 3 x 3 que são aplicados a cada um dos pixels de uma imagem para gerar o resultado com o efeito desejado. Ou seja:\n\nnovo pixel = pixel × filtro\n\nSe o filtro tem por objetivo intensificar uma das cores primárias (vermelho, verde ou azul), ele será representado através de uma matriz diagonal, como no exemplo abaixo, que intensificará a cor vermelha quando aplicado a uma imagem:\n\n1,5 0 0\n𝑓𝑖𝑙𝑡𝑟𝑜 = [ 0 1 0]\n\n0 0 1\n\nConsiderando o filtro acima, e um pixel de cor [𝟏𝟎𝟎 𝟖𝟎 𝟔𝟎], qual seria a cor do pixel resultante?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "[100  80 60]"
+        },
+        {
+          "key": "B",
+          "text_md": "[150   80 60]"
+        },
+        {
+          "key": "C",
+          "text_md": "[150 120 90]"
+        },
+        {
+          "key": "D",
+          "text_md": "[150    0     0]"
+        },
+        {
+          "key": "E",
+          "text_md": "[1,5    1      1]"
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Solução: Basta multiplicar as matrizes 1,5 0 0 [100 80 60] ∙ [ 0 1 0] = [150 80 60] 0 0 1"
+    },
+    {
+      "external_code": "INTELI-2025-Q35",
+      "chapter_code": "CAP 10",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 10"
+      ],
+      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ser ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nUm uso bem comum em aplicativos de edição de imagem é o de filtros para intensificar determinadas cores. Os filtros são matrizes numéricas 3 × 3, que são aplicados a cada um dos pixels de uma imagem para gerar o resultado com o efeito desejado. Ou seja:\n\nnovo_pixel = pixel × filtro\n\nConsidere agora que você está desenvolvendo um novo filtro para uma rede social de imagens, que deve tornar a imagem mais quente. Imagens mais quentes possuem os componentes vermelho e verde mais acentuados (ou seja, maiores), enquanto o componente azul é mantido igual.\n\nDentre as opções abaixo, qual poderia ser usado para cumprir o objetivo do filtro?\n\n1,3 0,1 0,0\n\n[0,1 1,3 0,0] 0,0 0,0 1,0\n\n1,3 0,1 0,0 [0,1 1,3 0,5] 0,0 0,5 1,3\n\n0,8 0,0 0,0 [0,0 1,0 0,0] 0,0 0,0 1,0\n\n1,0 0,0 0,0 [0,0 1,3 0,0]",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,0 0,0 1,0"
+        },
+        {
+          "key": "B",
+          "text_md": "1,3 0,1 0,0"
+        },
+        {
+          "key": "C",
+          "text_md": "[0,1 1,3 0,0]"
+        },
+        {
+          "key": "D",
+          "text_md": "0,0 0,0 0,0"
+        },
+        {
+          "key": "E",
+          "text_md": "𝑎11 𝑎12 𝑎13"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução:  Seja novo_pixel = [𝑅′  𝐺′  𝐵′] = [𝑅  𝐺  𝐵] × [𝑎21 𝑎22 𝑎23] .\n𝑎31 𝑎32 𝑎33 1,3 0,1 0,0 [𝑅′ 𝐺′ 𝐵′] = [𝑅  𝐺  𝐵] × [0,1 1,3 0,0] = [1,3𝑅 + 0,1𝐵    0,1𝑅 + 1,3𝐺     𝐵] 0,0 0,0 1,0\nCONTINUA NA PÁGINA SEGUINTE\nNesse caso, 𝑅′ = 1,3𝑅 + 0,1𝐵 > 𝑅;  𝐺′ = 0,1𝑅 + 1,3𝐺 > 𝐺;  𝐵′ = 𝐵 (satisfaz o enunciado) 1,3 0,1 0,0\nCom a matriz [0,1 1,3 0,5], teríamos 𝐵′ ≠ 𝐵.\n0,0 0,5 1,3 0,8 0,0 0,0\nCom a matriz [0,0 1,0 0,0], teríamos 𝑅′ < 𝑅.\n0,0 0,0 1,0 1,0 0,0 0,0\nCom a matriz [0,0 1,3 0,0], teríamos 𝑅′ = 𝑅.\n0,0 0,0 1,0 1,3 0,1 0,0\nCom a matriz [0,1 1,3 0,0], teríamos 𝐵′ ≠ 𝐵.\n0,0 0,0 0,0"
+    },
+    {
+      "external_code": "INTELI-2025-Q41",
+      "chapter_code": "CAP 10",
+      "block_number": 4,
+      "difficulty_tag": "medio",
+      "tags": [
+        "CAP 10"
+      ],
+      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ser ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nNo entanto, o RGB não é o único formato de representação das cores. Um outro existente, amplamente utilizado em processamento de vídeo, é o YUV, correspondente a luminância (Y), crominância azul (U) e crominância vermelha (V).\n\nPara converter um pixel no formato RGB para YUV, aplica-se uma matriz de transformação, indicada abaixo:\n\n0,299 −0,147    0,615\n𝑌𝑈𝑉 = 𝑅𝐺𝐵 × [0,577 −0,289 −0,515]\n\n0,124 0,436 −0,100\n\nA partir da matriz de transformação acima, qual seriam as representações de um pixel preto (RGB [𝟎 𝟎 𝟎]) e branco (RGB [𝟐𝟓𝟓 𝟐𝟓𝟓 𝟐𝟓𝟓]) no formato YUV?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "preto: [0,299 −0,289 −0,100]; branco: [255 255 255]"
+        },
+        {
+          "key": "B",
+          "text_md": "preto: [0 0 0]; branco: [1 0 0]"
+        },
+        {
+          "key": "C",
+          "text_md": "preto: [0 0 0]; branco: [255 0 0]"
+        },
+        {
+          "key": "D",
+          "text_md": "preto: [1 0 0]; branco: [0 0 0]"
+        },
+        {
+          "key": "E",
+          "text_md": "preto: [0 0 0]; branco: [196 −55 122]"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução:  Pixel preto 0,299 −0,147    0,615\n𝑌𝑈𝑉 = [0 0 0] × [0,577 −0,289 −0,515] = [0 0 0] 0,124 0,436 −0,100\nPixel branco 0,299 −0,147    0,615\n𝑌𝑈𝑉 = [255 255 255] × [0,577 −0,289 −0,515] 0,124 0,436 −0,100\nCONTINUA NA PÁGINA SEGUINTE\n0,299 −0,147    0,615\n= 255 × [1 1 1] × [0,577 −0,289 −0,515] =\n0,124 0,436 −0,100\n= 255 × [0,299 + 0,577 + 0,124 −0,147 − 0,289 + 0,436 0,615 − 0,515 − 0,100] =\n= 255 × [1 0 0] = [255 0 0]"
     }
   ]
 }

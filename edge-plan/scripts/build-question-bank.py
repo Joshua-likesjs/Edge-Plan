@@ -72,6 +72,13 @@ def clean_md(text):
     """Normaliza um bloco de texto extraído para Markdown legível."""
     text = text.replace('\u00ad', '')  # soft hyphen
     lines = [l.rstrip() for l in text.split('\n')]
+    # remove rodapés/cabeçalhos de página que vazam na extração
+    lines = [l for l in lines
+             if 'Processo de Admissão' not in l
+             and not re.match(r'^P[áa]gin', l.strip())
+             and 'PágiPnáagi' not in l
+             and 'PáginPaág' not in l
+             and not re.match(r'^P[áa]g\s*\d', l.strip())]
     # junta linhas quebradas por largura (linha anterior não termina em pontuação
     # e a próxima começa minúscula) preservando parágrafos (linha vazia)
     out = []
@@ -156,6 +163,10 @@ FIGURE_PATTERNS = [
     r'como\s+(mostra|indicado)\s+(na|no)\s+(figura|imagem|gr[aá]fico)',
     r'sinalizadas\s+na\s+imagem',
     r'(imagem|figura|gr[aá]fico)\s+(acima|abaixo|a\s+seguir)',
+    # medida/valor está somente na figura (indispensável para resolver)
+    r'indicad[oa]\s+na\s+figura',
+    r'mostrad[oa]\s+na\s+figura',
+    r'indicad[oa]\s+na\s+imagem',
 ]
 FIGURE_RE = re.compile('|'.join(FIGURE_PATTERNS), re.IGNORECASE)
 
@@ -280,13 +291,51 @@ DIFF_ORDER = {'facil': 0, 'media': 1, 'dificil': 2, 'extra_dificil': 3}
 # Parser: Inteli 2022.1 / 2022.2                                      */
 # ------------------------------------------------------------------ */
 
-def parse_2022(fname, source):
+EXAM_SOURCES = [
+    # (nome do arquivo, source_id base, rótulo) — Inteli-2022.1.txt contém na
+    # verdade TRÊS provas embutidas (2022.1, 2022.2 e 2023), separadas pelos
+    # cabeçalhos "PROCESSO SELETIVO / Graduação / <ano>".
+    ('Inteli-2022.1.txt', '2022.1'),
+    ('Inteli-2022.1.txt', '2022.2'),
+    ('Inteli-2022.1.txt', '2023'),
+    # cópia integral da prova 2022.2 COM soluções completas + justificativa
+    # dos distratores — usada para enriquecer a 2022.2 embutida (que vem sem
+    # solução); é deduplicada automaticamente contra a embutida.
+    ('Inteli-2022.2.txt', '2022.2-full'),
+]
+
+def split_exam_sections(lines):
+    """Divide o arquivo pelos cabeçalhos 'PROCESSO SELETIVO … <ano>'.
+    Retorna {ano: [linha_inicio_exclusiva, linha_fim_exclusiva)} sobre `lines`."""
+    bounds = []
+    for i, l in enumerate(lines):
+        if l.strip() == 'PROCESSO SELETIVO':
+            # ano aparece nas ~4 linhas seguintes
+            window = lines[i:i + 6]
+            year = None
+            for w in window:
+                m = re.match(r'^(20\d{2}(?:\.\d)?)\s*$', w.strip())
+                if m:
+                    year = m.group(1)
+                    break
+            if year:
+                bounds.append((year, i))
+    sections = {}
+    for k, (year, start) in enumerate(bounds):
+        end = bounds[k + 1][1] if k + 1 < len(bounds) else len(lines)
+        sections.setdefault(year, (start, end))
+    return sections
+
+def parse_2022(fname, source, line_range=None):
     """Questões 'QUESTÃO NN | ...' com opções A–E, RASCUNHO, RESOLUÇÃO,
-    ALTERNATIVA CORRETA: X e solução (2022.2 tem JUSTIFICATIVA DOS DISTRATORES)."""
+    ALTERNATIVA CORRETA: X e solução (2022.2 tem JUSTIFICATIVA DOS DISTRATORES).
+    `line_range`=(lo,hi) restringe o parsing a uma prova embutida no arquivo."""
     lines = read_lines(fname)
+    if line_range is not None:
+        lo, hi = line_range
+        lines = lines[lo:hi]
     qidx = [i for i, l in enumerate(lines) if re.match(r'^QUESTÃO \d+ \|', l)]
-    # detecta seções (a numeração reinicia em 1): cada reinício = nova seção/caderno
-    # ex.: 2022.1 tem 3 cadernos de 24 questões (numeração 1–24 três vezes)
+    # cadernos dentro da mesma prova (numeração 1–24 reinicia): prefixo S{n}
     sect_of = {}
     prev_num = 0
     si = 0
@@ -304,7 +353,7 @@ def parse_2022(fname, source):
         header = block[0]
         qnum = int(re.match(r'^QUESTÃO (\d+)', header).group(1))
         sect = sect_of[i0]
-        # external_code distingue a seção (caderno): prefixo S{n} quando há mais de uma
+        # external_code distingue o caderno quando a prova tem mais de um
         sec_prefix = f'S{sect + 1}' if si > 0 else ''
         # opções A–E: 1ª sequência crescente A→B→C→D→E de linhas de opção
         # (linhas em branco entre opções NÃO resetam a sequência)
@@ -382,9 +431,26 @@ def parse_2024(fname, source):
     # cabeçalhos de questão (repetem a cada página de questão)
     headers = [i for i, l in enumerate(lines) if 'Processo de Admissão' in l]
     questions = []
-    prev_boundary = 0
+    # a capa do documento ('Gabarito / Processo Seletivo / 2024.1' + boas-vindas)
+    # ocupa a 1ª página — o enunciado da 1ª questão começa após o 2º header
+    # 'Processo de Admissão'
+    hdrs_ = [i for i, l in enumerate(lines) if 'Processo de Admissão' in l]
+    prev_boundary = hdrs_[1] if len(hdrs_) > 1 else (hdrs_[0] if hdrs_ else 0)
     for k, g in enumerate(gab):
         gval = lines[g].split(':', 1)[1].strip()
+        if not gval:
+            # 'Gabarito:' vazio: o valor (bold math) às vezes fica na linha
+            # imediatamente anterior, entre o separador e o 'Gabarito:'
+            sep0 = None
+            for i in range(g - 1, max(g - 6, prev_boundary), -1):
+                if re.match(r'^-{10,}\s*$', lines[i].strip()):
+                    sep0 = i
+                    break
+            if sep0 is not None:
+                for i in range(sep0 + 1, g):
+                    if lines[i].strip():
+                        gval = lines[i].strip()
+                        break
         # opções: 5 linhas não-vazias imediatamente antes do separador
         sep = None
         for i in range(g - 1, max(g - 15, prev_boundary), -1):
@@ -392,6 +458,16 @@ def parse_2024(fname, source):
                 sep = i
                 break
         if sep is None:
+            # sem separador entre o limite anterior e o 'Gabarito:': as
+            # opções eram imagens (não há 5 textos antes do gabarito) —
+            # a questão não é 100% textual
+            questions.append(dict(
+                source=source, number=len(questions) + 1,
+                statement=clean_md('\n'.join(
+                    l for l in lines[prev_boundary:g] if l.strip())),
+                options=[], correct=None, solution='',
+                skipped_reason='opções_em_imagem'))
+            prev_boundary = g + 1
             continue
         opts = []
         j = sep - 1
@@ -407,11 +483,12 @@ def parse_2024(fname, source):
         stmt_lines = lines[stmt_start:j + 1]
         while stmt_lines and not stmt_lines[0].strip():
             stmt_lines.pop(0)
-        # solução: 'Solução:' até o próximo cabeçalho de questão
+        # solução: 'Solução:' (ou 'Solução' solto, sem dois-pontos, em algumas
+        # páginas) até o próximo cabeçalho de questão
         sol = ''
         sol_idx = None
         for i in range(g, min(g + 60, len(lines))):
-            if lines[i].strip().startswith('Solução:'):
+            if re.match(r'^Solu[çc][ãa]o:?\s*$', lines[i].strip()):
                 sol_idx = i
                 break
         if sol_idx is not None:
@@ -421,17 +498,35 @@ def parse_2024(fname, source):
             sol_lines = [l for l in lines[sol_idx:nxt_hdr] if l.strip()]
             sol = clean_md('\n'.join(sol_lines))
         correct = letter_for(gval, opts)
+        if not correct and sol:
+            # gabarito ausente do texto: deriva da solução comentada
+            # (mesma heurística do 2025)
+            correct = derive_correct_2025(dict(
+                statement=clean_md('\n'.join(stmt_lines)),
+                options=[(chr(65 + i), o) for i, o in enumerate(opts)],
+                solution=sol))
+        # gabarito irrecuperável → a resposta era imagem (ex.: matriz
+        # desenhada); sem gabarito textual a questão não entra no banco
+        skipped = None if correct else 'sem_gabarito_definido'
         questions.append(dict(
             source=source, number=len(questions) + 1,
             statement=clean_md('\n'.join(stmt_lines)),
             options=[(chr(65 + i), o) for i, o in enumerate(opts)],
-            correct=correct, solution=sol, skipped_reason=None))
-        # próximo limite: próximo cabeçalho depois da solução
+            correct=correct, solution=sol, skipped_reason=skipped))
+        # próximo limite: quando a solução foi localizada, o enunciado
+        # seguinte começa após o próximo header 'Processo de Admissão';
+        # quando NÃO foi (algumas páginas trazem a resolução sem marcador,
+        # logo após o 'Gabarito:'), o texto entre o gabarito e o próximo
+        # header É a solução — o enunciado seguinte também começa nele.
         if sol_idx is not None:
             nxt_hdr2 = next((h for h in headers if h > sol_idx), len(lines))
-            prev_boundary = nxt_hdr2 + 1
         else:
-            prev_boundary = g + 1
+            nxt_hdr2 = next((h for h in headers if h > g), len(lines))
+            # captura a solução sem marcador (texto entre gabarito e header)
+            if nxt_hdr2 > g + 1:
+                sol = clean_md('\n'.join(
+                    l for l in lines[g + 1:nxt_hdr2] if l.strip()))
+        prev_boundary = nxt_hdr2 + 1
     return questions
 
 def letter_for(gval, opts):
@@ -467,12 +562,38 @@ def parse_2025(fname, source):
     """Sem numeração nem gabarito explícito: 'Solução:' fecha cada questão.
     As 5 últimas linhas não-vazias antes de 'Solução:' são as alternativas;
     o enunciado começa após o último blank-run (>=3) desde a questão anterior.
-    A solução vai até o início do enunciado da questão seguinte."""
+    A solução vai até o início do enunciado da questão seguinte (o mesmo
+    blank-run que abre o enunciado seguinte fecha a solução atual)."""
     lines = read_lines(fname)
     sol = [i for i, l in enumerate(lines) if l.strip().startswith('Solução:')]
-    questions = []
+
+    # pré-computa, para cada questão, o início do enunciado (stmt_start) e a
+    # 1ª linha das opções — necessários para fechar a solução ANTERIOR no
+    # lugar certo.
+    bounds = []  # (sol_idx, first_opt, stmt_start)
     for k, s in enumerate(sol):
-        nxt = sol[k + 1] if k + 1 < len(sol) else len(lines)
+        lower = sol[k - 1] if k > 0 else 0
+        opts = []
+        j = s - 1
+        while j >= lower and len(opts) < 5:
+            if lines[j].strip():
+                opts.append(lines[j].strip())
+            j -= 1
+        first_opt = j + 1
+        stmt_start = lower + 1
+        blanks = 0
+        for i in range(first_opt - 1, lower, -1):
+            if not lines[i].strip():
+                blanks += 1
+            else:
+                if blanks >= 3:
+                    stmt_start = i + 1
+                    break
+                blanks = 0
+        bounds.append((s, first_opt, stmt_start))
+
+    questions = []
+    for k, (s, first_opt, stmt_start) in enumerate(bounds):
         # opções: 5 não-vazias imediatamente antes de Solução:
         opts = []
         j = s - 1
@@ -486,37 +607,15 @@ def parse_2025(fname, source):
                                   statement='', options=[], correct=None,
                                   solution='', skipped_reason='opcoes_malformadas'))
             continue
-        first_opt = j + 1
-        # início do enunciado: após o último blank-run >= 3 antes das opções
-        # (procura de first_opt para trás até a solução anterior)
-        lower = sol[k - 1] if k > 0 else 0
-        stmt_start = lower + 1
-        blanks = 0
-        for i in range(first_opt - 1, lower, -1):
-            if not lines[i].strip():
-                blanks += 1
-            else:
-                if blanks >= 3:
-                    stmt_start = i + 1
-                    break
-                blanks = 0
         stmt_lines = lines[stmt_start:first_opt]
         while stmt_lines and not stmt_lines[0].strip():
             stmt_lines.pop(0)
-        # solução: de s+1 até o blank-run que precede o próximo enunciado.
-        # O próximo enunciado começa após o último blank-run >=3 antes das
-        # opções da próxima questão; aproximação: procurar o primeiro
-        # blank-run >=3 depois de s e parar a solução ali.
-        sol_end = nxt
-        blanks = 0
-        for i in range(s + 1, nxt):
-            if not lines[i].strip():
-                blanks += 1
-                if blanks >= 3:
-                    sol_end = i - blanks + 1
-                    break
-            else:
-                blanks = 0
+        # solução: de s até o início do enunciado da questão seguinte
+        # (stmt_start da questão k+1); na última, até o fim do arquivo.
+        if k + 1 < len(bounds):
+            sol_end = bounds[k + 1][2]
+        else:
+            sol_end = len(lines)
         sol_lines = [l for l in lines[s:sol_end] if l.strip()]
         solution = clean_md('\n'.join(sol_lines))
         questions.append(dict(
@@ -550,24 +649,77 @@ def parse_ptbr_numbers(text):
         out.append(val * mult)
     return out
 
+_NUM_WORDS = {
+    'zero': 0, 'um': 1, 'uma': 1, 'dois': 2, 'duas': 2, 'três': 3, 'tres': 3,
+    'quatro': 4, 'cinco': 5, 'seis': 6, 'sete': 7, 'oito': 8, 'nove': 9,
+    'dez': 10, 'onze': 11, 'doze': 12, 'meio': 0.5, 'metade': 0.5, 'dobro': 2,
+}
+
+def parse_extenso_numbers(text):
+    """Extrai números por extenso ('três anos e meio' → [3.5])."""
+    vals = []
+    toks = re.findall(r'[a-zà-ÿ]+', strip_accents(text.lower()))
+    i = 0
+    while i < len(toks):
+        if toks[i] in _NUM_WORDS:
+            v = _NUM_WORDS[toks[i]]
+            if (i + 2 < len(toks) and toks[i + 1] == 'e'
+                    and toks[i + 2] in ('meio', 'metade')):
+                v += 0.5
+                i += 3
+            else:
+                i += 1
+            vals.append(v)
+        else:
+            i += 1
+    return vals
+
 def derive_correct_2025(q):
     """2025 não marca a alternativa correta: deriva da solução comentada.
     Estratégia: (1) casa o valor numérico da opção (pt-BR, com 'mil'/'milhões')
-    com os números da solução; (2) texto literal na solução; (3) similaridade."""
+    com os números da solução — com peso extra para o ÚLTIMO número calculado,
+    que costuma ser a resposta final; (2) texto literal na solução; (3) similaridade."""
     sol = q['solution']
     sol_norm = normalize_for_dedup(sol)
     sol_nums = parse_ptbr_numbers(sol)
+    # versões candidatas de cada número da solução: valor, valor×1e3, valor×1e6
+    # e as divisões (a opção traz unidade 'mil'/'milhões' que a solução às
+    # vezes omite, ou vice-versa)
+    sol_variants = set()
+    for sv in sol_nums:
+        sol_variants.add(round(sv, 4))
+        sol_variants.add(round(sv * 1e3, 4))
+        sol_variants.add(round(sv * 1e6, 4))
+        sol_variants.add(round(sv / 1e3, 4))
+        sol_variants.add(round(sv / 1e6, 4))
+    last_num = sol_nums[-1] if sol_nums else None
     best, bi = 0.0, None
     for i, (k, t) in enumerate(q['options']):
         r = 0.0
         ov = normalize_for_dedup(t)
-        # 1) valor numérico da opção presente na solução (tolerância 0,5%)
+        # 1) valor numérico da opção presente na solução (tolerância 0,5%,
+        #    comparando também com variantes de escala mil/milhões)
         t_nums = parse_ptbr_numbers(t)
+        # respostas por extenso ('três anos e meio') vs último número da
+        # solução ('t > 3,418'): casa o menor inteiro >= valor da solução
+        t_ext = parse_extenso_numbers(t)
+        if t_ext and last_num is not None:
+            for tv in t_ext:
+                if abs(tv - last_num) <= 0.75:
+                    r += 0.9
+                    break
         if t_nums and sol_nums:
             for tv in t_nums:
-                for sv in sol_nums:
+                for sv in sol_variants:
                     if sv != 0 and abs(tv - sv) / max(abs(tv), abs(sv)) < 0.005:
                         r += 0.6
+                        # resposta final da solução (último número) → reforço
+                        if last_num is not None:
+                            for lv in (last_num, last_num * 1e3, last_num * 1e6,
+                                       last_num / 1e3, last_num / 1e6):
+                                if abs(tv - lv) / max(abs(tv), abs(lv), 1) < 0.005:
+                                    r += 0.6
+                                    break
                         break
         # 2) opção citada literalmente na solução
         if len(ov) >= 3 and ov in sol_norm:
@@ -616,7 +768,8 @@ def parse_simulado_gabarito(fname, simulado_num):
 def dedup(questions):
     """Mantém a 1ª ocorrência (prova oficial mais antiga como origem);
     registra duplicatas das provas subsequentes e dos simulados.
-    Pré-filtro barato (prefixo normalizado) antes do SequenceMatcher."""
+    Quando a duplicata traz solução/gabarito que a original não tem, faz
+    merge (a original herda) antes de descartá-la."""
     kept = []
     # índice: prefixo de 40 chars da chave -> questões mantidas com esse prefixo
     prefix_index = defaultdict(list)
@@ -631,15 +784,12 @@ def dedup(questions):
             continue
         dup_of = None
         # candidatos: mesma chave exata ou prefixo inicial parecido
-        candidates = prefix_index.get(key[:40], [])
-        # também procura no índice global em blocos: apenas questões com
-        # comprimento comparável (0.8–1.25x) são comparadas com difflib
         for k in kept:
             if k.get('skipped_reason') or 'external_code' not in k:
                 continue
             kkey = k['_dedup_key']
             if key == kkey:
-                dup_of = k['external_code']
+                dup_of = k
                 break
             if not (0.75 <= len(key) / max(len(kkey), 1) <= 1.33):
                 continue
@@ -648,10 +798,17 @@ def dedup(questions):
                     and abs(len(key) - len(kkey)) > 0.2 * max(len(key), len(kkey))):
                 continue
             if similar(key, kkey) >= 0.90:
-                dup_of = k['external_code']
+                dup_of = k
                 break
         if dup_of is not None:
-            q['skipped_reason'] = f'duplicada_de:{dup_of}'
+            # merge: a original herda solução/gabarito da duplicata se não os tem
+            if not (dup_of.get('solution') or '').strip() and (q.get('solution') or '').strip():
+                dup_of['solution'] = q['solution']
+            if not dup_of.get('correct') and q.get('correct'):
+                dup_of['correct'] = q['correct']
+                dup_of.pop('skipped_reason', None)  # caso 'sem_gabarito_definido'
+            dup_of['duplicates_from'].append(q['source_id'])
+            q['skipped_reason'] = f"duplicada_de:{dup_of['external_code']}"
         else:
             q['external_code'] = q['source_id']
             q['_dedup_key'] = key
@@ -686,18 +843,30 @@ def main():
         s = f'-{sect}' if sect else ''
         return f'{prefix}{s}-Q{n:02d}'
 
-    # ---- 2022.1 (72 questões, 3 cadernos de 24) ----
-    qs = parse_2022('Inteli-2022.1.txt', 'Inteli-2022.1')
-    for q in qs:
-        q['source_id'] = sid('INTELI-2022-1', q['number'], q.get('section_prefix'))
-    report['sources']['Inteli-2022.1'] = {'total': len(qs)}
-    all_questions += qs
+    # ---- Provas 2022.1 / 2022.2 / 2023: Inteli-2022.1.txt contém as TRÊS
+    # embutidas, separadas pelos cabeçalhos "PROCESSO SELETIVO … <ano>".
+    # A 2022.2 embutida vem SEM solução; o arquivo individual
+    # Inteli-2022.2.txt é a mesma prova COM soluções completas — processado
+    # em seguida como fonte preferida (a embutida cai como duplicata e a
+    # solução é herdada por merge).
+    lines_2022 = read_lines('Inteli-2022.1.txt')
+    sections = split_exam_sections(lines_2022)
+    SRC_PREFIX = {'2022.1': 'INTELI-2022-1', '2022.2': 'INTELI-2022-2', '2023': 'INTELI-2023'}
+    for year in ('2022.1', '2022.2', '2023'):
+        if year not in sections:
+            report['sources'][f'Inteli-{year}'] = {'total': 0, 'nota': 'seção não encontrada no arquivo'}
+            continue
+        qs = parse_2022('Inteli-2022.1.txt', f'Inteli-{year}', sections[year])
+        for q in qs:
+            q['source_id'] = sid(SRC_PREFIX[year], q['number'], q.get('section_prefix'))
+        report['sources'][f'Inteli-{year}'] = {'total': len(qs)}
+        all_questions += qs
 
-    # ---- 2022.2 (24 questões) ----
+    # ---- 2022.2 com soluções completas (arquivo individual) ----
     qs = parse_2022('Inteli-2022.2.txt', 'Inteli-2022.2')
     for q in qs:
-        q['source_id'] = sid('INTELI-2022-2', q['number'], q.get('section_prefix'))
-    report['sources']['Inteli-2022.2'] = {'total': len(qs)}
+        q['source_id'] = sid('INTELI-2022-2-FULL', q['number'], q.get('section_prefix'))
+    report['sources']['Inteli-2022.2 (gabarito comentado)'] = {'total': len(qs)}
     all_questions += qs
 
     # ---- 2024 (~54 questões) ----
@@ -760,6 +929,17 @@ def main():
         # alternativas vazias = conteúdo era imagem → questão não 100% textual
         if any(not t.strip() for _, t in q['options']):
             report['discarded_by_figure'].append({'code': q['source_id'], 'reason': 'alternativa_vazia_imagem'})
+            continue
+        # alternativas degeneradas (glifo de fonte '.'/'\uf0xx' sozinho) → a
+        # alternativa original era imagem/fórmula não extraída
+        if any(re.fullmatch(r'[.\uF000-\uF8FF·•\-–—]+', t.strip()) for _, t in q['options']):
+            report['discarded_by_figure'].append({'code': q['source_id'], 'reason': 'alternativa_degenerada_imagem'})
+            continue
+        # alternativas textuais duplicadas → o OCR colapsou frações/fórmulas das
+        # opções (ex.: '7/√7' virou '7'); a alternativa real não é recuperável
+        opt_norms = [normalize_for_dedup(t) for _, t in q['options']]
+        if len(set(opt_norms)) < len(opt_norms):
+            report['discarded_other'].append({'code': q['source_id'], 'reason': 'opções_duplicadas_ocr'})
             continue
         if depends_on_figure(q['statement'], opts_text, q.get('solution', '')):
             report['discarded_by_figure'].append({'code': q['source_id'], 'reason': 'dependencia_de_figura'})
@@ -870,6 +1050,7 @@ def build_official_exams(bank, simulado_rows):
     # pré-indexa o banco por cap_num para evitar varreduras repetidas
     for exam_idx in range(1, 6):
         questions = []
+        hard_used_this_exam = 0  # dificil+extra_dificil já alocadas nesta prova
         for block in (1, 2, 3, 4):
             ladder = BLOCK_DIFF_LADDER[block]
             want = Counter(ladder)
@@ -884,9 +1065,13 @@ def build_official_exams(bank, simulado_rows):
                         continue
                     if block in (3, 4):
                         # Blocos 3/4: CAP 13–18 primeiro; fallback CAP 7–12
-                        # (pool de CAPs altos é escasso nas provas oficiais)
+                        # (pool de CAPs altos é escasso nas provas oficiais).
+                        # Questões extra_dificil de CAP baixo (Bayes/Markov, ex.:
+                        # matriz de transição de audiência classificada sob
+                        # CAP 1/10) também pertencem ao topo da escada.
                         c = cap_num_of(e)
-                        if c is None or c < 7:
+                        high_topic = c is not None and c >= 7
+                        if not high_topic and e['difficulty_tag'] != 'extra_dificil':
                             continue
                     else:
                         c = cap_num_of(e)
@@ -899,14 +1084,28 @@ def build_official_exams(bank, simulado_rows):
                 out.sort(key=lambda e: -(cap_num_of(e) or 0))
                 return out
 
-            # 1ª passada: dificuldade exata da escada
+            # 1ª passada: dificuldade exata da escada — com quota ACUMULADA
+            # por exame para não esgotar as difíceis antes da 5ª prova
+            # (41 questões difíceis/extra no acervo ÷ 5 provas ≈ 8 por prova)
+            remaining_exams = 6 - exam_idx
+            avail_hard = sum(1 for e in bank
+                             if e['difficulty_tag'] in ('dificil', 'extra_dificil')
+                             and e['external_code'] not in used
+                             and e['external_code'] not in picked_ids)
+            hard_budget_left = avail_hard // max(remaining_exams, 1) - hard_used_this_exam
             for diff, count in want.items():
                 pool = pool_for(diff)
                 rng.shuffle(pool)
+                if diff in ('dificil', 'extra_dificil'):
+                    count = min(count, max(hard_budget_left, 0))
+                    hard_budget_left -= count
                 for e in pool[:count]:
                     picked.append(e)
                     picked_ids.add(e['external_code'])
+                    if diff in ('dificil', 'extra_dificil'):
+                        hard_used_this_exam += 1
             # 2ª passada: relaxa dificuldade, mantendo o tema do bloco
+            # (respeita o mesmo budget de difíceis da 1ª passada)
             if len(picked) < BLOCK_COUNTS[block]:
                 pool = pool_for(relax_diff=True)
                 # ordena pela distância à escada ideal do bloco
@@ -915,14 +1114,26 @@ def build_official_exams(bank, simulado_rows):
                 for e in pool:
                     if len(picked) >= BLOCK_COUNTS[block]:
                         break
+                    if (e['difficulty_tag'] in ('dificil', 'extra_dificil')
+                            and hard_budget_left <= 0):
+                        continue
                     picked.append(e)
                     picked_ids.add(e['external_code'])
-            # 3ª passada: qualquer questão textual restante (fallback final)
+                    if e['difficulty_tag'] in ('dificil', 'extra_dificil'):
+                        hard_budget_left -= 1
+                        hard_used_this_exam += 1
+            # 3ª passada: qualquer questão textual restante (fallback final),
+            # priorizando (a) proximidade da dificuldade-alvo do bloco e
+            # (b) CAPs altos para os blocos 3/4 (o pool CAP 13–18 é escasso:
+            # 5 provas × 10 questões altas > questões disponíveis)
             if len(picked) < BLOCK_COUNTS[block]:
+                target = max(want, key=lambda d: DIFF_ORDER[d])
                 rest = [e for e in bank
                         if e['external_code'] not in used
                         and e['external_code'] not in picked_ids]
-                rng.shuffle(rest)
+                rest.sort(key=lambda e: (
+                    abs(DIFF_ORDER[e['difficulty_tag']] - DIFF_ORDER[target]),
+                    -(cap_num_of(e) or 0)))
                 for e in rest:
                     if len(picked) >= BLOCK_COUNTS[block]:
                         break
