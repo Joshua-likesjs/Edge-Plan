@@ -222,14 +222,6 @@ async function resolveSubtopicId(
 /* Upsert de um exame                                                  */
 /* ------------------------------------------------------------------ */
 
-/** Mapeia difficulty_tag do question-bank (com extra_dificil) para o enum. */
-const BANK_DIFF_TO_SEED: Record<string, SeedQuestion['difficulty_tag']> = {
-  facil: 'facil',
-  media: 'medio',
-  dificil: 'dificil',
-  extra_dificil: 'muito_dificil',
-};
-
 /**
  * Tarefa 2: converte data/questions/question-bank.json (catálogo deduplicado
  * e filtrado) em um SeedExam virtual 'banco-de-questoes'. Todas as questões
@@ -264,7 +256,8 @@ function buildBankExam(bankPath: string): SeedExam {
       chapter_code: /^CAP \d+$/.test(e.primary_cap) ? e.primary_cap : null,
       subtopic_name: null,
       block_number: null,
-      difficulty_tag: BANK_DIFF_TO_SEED[e.difficulty_tag] ?? null,
+      difficulty_tag: e.difficulty_tag as SeedQuestion['difficulty_tag'],
+      topic_tags: e.topic_tags as SeedQuestion['topic_tags'],
       tags: e.topic_tags,
       statement_md: e.statement_md,
       options: e.options,
@@ -340,6 +333,7 @@ async function seedExam(filePath: string): Promise<SeedReport> {
       subtopic_id: subtopicId,
       block_number: q.block_number ?? null,
       difficulty_tag: q.difficulty_tag ?? null,
+      topic_tags: (q.topic_tags ?? q.tags ?? []) as QuestionInsert['topic_tags'],
       tags: q.tags ?? [],
       // Sem valor explícito, o default do banco (5.50 = MÉDIA) é mantido;
       // o motor de correção também deriva 4.0/5.5/7.0 pela dificuldade.

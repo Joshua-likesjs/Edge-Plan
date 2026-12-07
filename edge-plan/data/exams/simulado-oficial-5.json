@@ -7,110 +7,108 @@
   "duration_minutes": 90,
   "questions": [
     {
-      "external_code": "INTELI-2022-1-S2-Q19",
+      "external_code": "INTELI-2022-2-Q13",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1"
+      ],
+      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nProcura por profissionais de tecnologia cresce 670% durante a pandemia\n\nA procura por profissionais de tecnologia cresceu cerca de 670% em 2020, em relação a 2019. Um dos profissionais mais procurados é o desenvolvedor, fundamental para o avanço da revolução tecnológica em curso.\n\n(...) No Brasil, durante o primeiro ano da pandemia, houve 85 mil novas vagas para quem lida com tecnologia.\n\n“Todas as empresas de tecnologia estão recrutando. Ao mesmo tempo, a gente também tem uma revisão do que é o formato de empresa do mundo de hoje”, diz o co-fundador da 99 Jobs, Eduardo Migliano.\n\nEssa revolução digital colocou os profissionais de tecnologia em um novo mundo. Entre as 10 profissões que mais cresceram no Brasil estão analista de sistemas, analista de suporte, analista de business\n\nintelligence e desenvolvedor.\n\nDisponível em: https://www.cnnbrasil.com.br/business/procura-por-profissionais-de-tecnologia-cresce-671-durante-a-pandemia/\nAcesso: 24 mar. 2022 (Adaptada).\n\nCom base nessas informações, o número de vagas abertas na área de tecnologia no ano de 2019, logo antes do início da pandemia, foi de, aproximadamente,",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "126."
+        },
+        {
+          "key": "B",
+          "text_md": "11 000."
+        },
+        {
+          "key": "C",
+          "text_md": "12 685."
+        },
+        {
+          "key": "D",
+          "text_md": "84 330."
+        },
+        {
+          "key": "E",
+          "text_md": "654 000."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Seja V0 o número de vagas abertas em 2019. Após o aumento de 670%, o novo número de vagas abertas passou a ser, em 2020, VF = 85 000. Da fórmula do aumento percentual, tem-se: V = V0  (1+ i)\nF\n670 85000 =V0 (1+ ) 100 85000 =V0 7,7\nV0  11000"
+    },
+    {
+      "external_code": "INTELI-2024-Q32",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 6",
+        "CAP 13"
+      ],
+      "statement_md": "Uma startup em tecnologia deseja realizar um empréstimo junto a um banco de investimentos.\nEles pretendem levantar uma quantia inicial de R$ 1.000.000,00 e pagar o empréstimo em parcelas de no máximo R$ 20.000,00, de modo a não prejudicar o fluxo de caixa da operação.\nEsse banco concede empréstimos a uma taxa de juros de 1% ao mês.\n\nO departamento financeiro da empresa, após trazer as parcelas mensais que serão pagas a valor presente e realizar uma soma de PG para igualar com o valor do empréstimo, chegou à\nconclusão que as parcelas podem ser calculadas pela seguinte expressão:\n\n𝐶 × (1 + 𝑖)𝑛 × 𝑖\n𝑃 =  ,\n\n(1 + 𝑖)𝑛 − 1\n\nonde 𝑃 é o valor da parcela, 𝐶 é o valor do empréstimo, 𝑖 é a taxa de juros e 𝑛 é o número de parcelas.\n\nDeste modo, qual o número mínimo de parcelas necessárias de modo a não prejudicar o fluxo de caixa da operadora, sabendo que log(1,01) = 0,00432 e log(2) = 0,30102?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "70"
+        },
+        {
+          "key": "B",
+          "text_md": "69"
+        },
+        {
+          "key": "C",
+          "text_md": "61"
+        },
+        {
+          "key": "D",
+          "text_md": "60"
+        },
+        {
+          "key": "E",
+          "text_md": "50"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Substituindo todos os valores na fórmula dada: 1.000.000 × (1,01)𝑛 × 0,01\n≤ 20.000 ⇒\n(1,01)𝑛 − 1 (1,01)𝑛\n⇒\n(1,01)𝑛 ≤ 2 ⇒ (1,01)𝑛 ≤ 2 × (1,01)𝑛 − 2 ⇒ (1,01)𝑛 ≥ 2 ⇒\n− 1 log 2 0,30102\n⇒ 𝑛 ≥ = ≅ 69,68 log 1,01 0,00432\nDesta forma, 𝑛𝑚í𝑛 = 70."
+    },
+    {
+      "external_code": "INTELI-2025-Q08",
       "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 2"
       ],
-      "statement_md": "As fazendas verticais estão se tornando uma saída para a produção de alimentos nos grandes centros urbanos. Em ambientes fechados e automatizados, o cultivo é feito por hidroponia e aeroponia em camadas empilhadas verticalmente. Dessa forma, em uma fazenda vertical, foi possível plantar 36 000 mudas em 8 fileiras, com 3 andares em cada fileira.\n\nMantendo-se essa mesma proporção em uma fazenda vertical composta por 10 fileiras, com 7 andares em cada, será\npossível plantar quantas mudas?",
+      "statement_md": "Sabendo que o município de São Paulo exige uma área mínima de ocupação de 0,4 metro quadrado para cada pessoa no evento, e que cada ingresso será vendido a R$ 200, o valor máximo que a empresa poderá arrecadar com a venda de ingressos é de",
       "options": [
         {
           "key": "A",
-          "text_md": "12 343."
+          "text_md": "R$ 6,25 milhões"
         },
         {
           "key": "B",
-          "text_md": "45 000."
+          "text_md": "R$ 7 milhões"
         },
         {
           "key": "C",
-          "text_md": "67 200."
+          "text_md": "R$ 7,5 milhões"
         },
         {
           "key": "D",
-          "text_md": "84 000."
+          "text_md": "R$ 8,75 milhões"
         },
         {
           "key": "E",
-          "text_md": "105 000."
+          "text_md": "R$ 9,5 milhões"
         }
       ],
-      "correct_option": "E",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q06",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 16",
-        "CAP 13"
-      ],
-      "statement_md": "A vida útil dos equipamentos da TI é extremamente importante para as empresas planejarem seus investimentos de forma mais rentável. Conhecer o ciclo de vida desses equipamentos otimiza os negócios, o que favorece a produtividade e possibilita investimentos mais eficazes. Portanto, procurar entender o que impacta na depreciação de computadores, por exemplo, possibilita planejar por quanto tempo esse equipamento poderá ser usado. Um campo de pesquisa bastante importante é o de produzir equipamentos com maior vida útil.\n\nSuponha que, ao testar a depreciação de um equipamento, tenha sido verificado que sua capacidade de atendimento, calculado percentualmente em relação ao equipamento novo, variou, em função do tempo, de forma linear durante o período de teste, conforme este gráfico:\n\nConsiderando que essa depreciação se mantenha constante, em quantos dias, a partir de um equipamento novo, ele estará completamente depreciado?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "2 100 dias."
-        },
-        {
-          "key": "B",
-          "text_md": "3 000 dias."
-        },
-        {
-          "key": "C",
-          "text_md": "4 500 dias."
-        },
-        {
-          "key": "D",
-          "text_md": "5 200 dias."
-        },
-        {
-          "key": "E",
-          "text_md": "6 300 dias."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "PPáággiinnaa | 6 11"
-    },
-    {
-      "external_code": "INTELI-2024-Q52",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 4",
-        "CAP 7"
-      ],
-      "statement_md": "Como as startups são diferentes, é necessário permutar, ou seja, multiplicar por 4! = 24.\nEntão, o número de formas de alocar as startups seria 45 × 24 = 1.080.\n\nFaltando agora, alocar as 6 pessoas nas startups sem que nenhuma fique vazia.\n\nPor serem 6 pessoas podemos distribuir das seguintes formas:\n\n1º caso: 3/1/1/1: 4 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,3 ∙ 𝐶3,1 ∙ 𝐶2,1 ∙ 𝐶1,1 = 20 × 3 × 2 × 1 = 120\nNesse caso então temos: 120 × 4 = 480 possibilidades de distribuir as pessoas\n\n2º caso: 2/2/1/1: 6 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,2 ∙ 𝐶4,2 ∙ 𝐶2,1 ∙ 𝐶1,1 = 15 × 6 × 2 × 1 = 180\nNesse caso então temos: 6 × 180 = 1080 possibilidades de distribuir as pessoas\nSomando os casos: 1.080 + 480 = 1.560 formas de distribuir as pessoas nas startups.\n\nAssim, o número pedido é 1080 × 1560 = 1.684.800.\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nUm complexo formado por 6 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, com centro no segmento A̅̅ ̅̅B, está identificada pela linha tracejada que contém exatamente dois pontos do complexo, conforme mostra a planta baixa a seguir.\n\nA\n.\n\nB\n\nNessa planta, os prédios são todos em formato de quadrados, sendo que o maior deles tem lado 40 m e os cinco menores têm lado 20 m. Nessas condições, qual é o percentual da área de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "50%"
-        },
-        {
-          "key": "B",
-          "text_md": "47,82%"
-        },
-        {
-          "key": "C",
-          "text_md": "45,86%"
-        },
-        {
-          "key": "D",
-          "text_md": "42,71%"
-        },
-        {
-          "key": "E",
-          "text_md": "38,23%"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
+      "correct_option": "D",
+      "solution_md": "Solução: Área do salão (𝐵 + 𝑏) (250 + 100)\n𝐴𝑡𝑟𝑎𝑝é𝑧𝑖𝑜 = ∙ ℎ = ∙ 100 = 17.500 m2 2 2\nComo cada pessoa deve ter no mínimo 0,4 m2 disponível, a arrecadação máxima será\n17.500\n× R$ 200 = R$ 8.750.000 0,4"
     },
     {
       "external_code": "INTELI-2025-Q07",
@@ -146,43 +144,41 @@
         }
       ],
       "correct_option": "C",
-      "solution_md": "Solução: Sejam 𝑎 e 𝑏 o retorno em visualizações gerados por mil reais de investimentos nas redes sociais A e B, respectivamente, temos o seguinte sistema: 50𝑎 + 25𝑏 = 20.000\n{\n25𝑎 + 50𝑏 = 25.000\nMultiplicando a 2ª equação por 2, e subtraindo uma da outra: 75𝑏 = 30.000 ⇒ 𝑏 = 400"
+      "solution_md": "Solução: Sejam 𝑎 e 𝑏 o retorno em visualizações gerados por mil reais de investimentos nas redes sociais A e B, respectivamente, temos o seguinte sistema: 50𝑎 + 25𝑏 = 20.000\n{\n25𝑎 + 50𝑏 = 25.000\nMultiplicando a 2ª equação por 2, e subtraindo uma da outra: 75𝑏 = 30.000 ⇒ 𝑏 = 400\nPara a gestão de grandes eventos, é de extrema importância que seja calculada a capacidade máxima de pessoas do espaço selecionado, de forma a conseguir estimar a receita potencial através da venda de ingressos.\nUma empresa de festivais de música está organizando um show em um salão que possui as dimensões abaixo."
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q16",
-      "chapter_code": "CAP 1",
+      "external_code": "INTELI-2025-Q09",
+      "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 1",
-        "CAP 8",
-        "CAP 9"
+        "CAP 2"
       ],
-      "statement_md": "Softwares de recuperação física de dados tentam fazer a leitura de um mesmo setor danificado várias vezes. Sob certas condições, é razoável assumir que leituras iguais correspondem ao conteúdo correto daquele setor, de modo que aquela informação será, então, copiada para uma área não danificada de armazenamento.\n\nConsidere que um setor, ao ser lido, tem 40% de probabilidade de ter sua leitura feita com sucesso (S) e 60% de probabilidade de fracasso (F). Em um ciclo, o software tentará ler o setor danificado cinco vezes e necessita de três sucessos, no mínimo, para considerar que a informação pode ser recuperada.\n\nDiante dessas informações, pode-se afirmar que a probabilidade de a informação ser recuperada em um ciclo é de",
+      "statement_md": "Uma empresa de tecnologia distribui os seus lucros e resultados para os seus colaboradores no formato de um multiplicador do salário base de cada colaborador 𝑀(𝑥), onde 𝑥 é a sua nota da avaliação de desempenho individual, sendo uma função baseada em dois critérios:\n\n• Um componente constante, que é o mesmo para toda a empresa;\n\n• Um componente variável que é diretamente proporcional à 𝑥, onde 𝑥 pode variar de 0 a 10.\n\nPortanto, o multiplicador final do bônus para cada colaborador é dado pela função 𝑀(𝑥) =\n𝑎𝑥 + 𝑏.\n\nEm 2023, a empresa teve um resultado positivo e realizou a distribuição de lucros e resultados. Marta teve um desempenho excelente, com avaliação de nota 9,5, e recebeu um bônus de 1,45 vezes o seu salário. Já André teve um desempenho um pouco menor, tendo sua avaliação com nota 7,0, e recebeu um bônus de 1,2 vezes o seu salário.\n\nJúlia teve um ótimo desempenho, com sua avaliação ficando em 𝟖, 𝟓. Como base nos critérios apresentados acima, pode-se afirmar que o seu bônus será de",
       "options": [
         {
           "key": "A",
-          "text_md": "0,43  0,62 ."
+          "text_md": "1,05 vezes o seu salário"
         },
         {
           "key": "B",
-          "text_md": "0,6 + 10  0,4   0,6 + 10  0,4   0,6 ."
+          "text_md": "1,15 vezes o seu salário"
         },
         {
           "key": "C",
-          "text_md": "10  0,43  0,62 ."
+          "text_md": "1,25 vezes o seu salário"
         },
         {
           "key": "D",
-          "text_md": "0,6 + 5  0,4   0,6 + 0,4 ."
+          "text_md": "1,35 vezes o seu salário"
         },
         {
           "key": "E",
-          "text_md": "0,4  3 + 0,6  2 ."
+          "text_md": "1,45 vezes o seu salário"
         }
       ],
       "correct_option": "D",
-      "solution_md": null
+      "solution_md": "Solução: Substituindo os valores dados na função 9,5𝑎 + 𝑏 = 1,45\n{\n7𝑎 + 𝑏 = 1,2\nSubtraindo as equações: 2,5𝑎 = 0,25 ⇒ 𝑎 = 0,1. Substituindo em uma equação, 𝑏 = 0,5\n𝑀(𝑥) = 0,1𝑎 + 0,5 ⇒ 𝑀(8,5) = 1,35\nO departamento de marketing de um shopping center decidiu instalar um arco decorativo na entrada principal para um evento especial de promoção de um novo produto. O arco, além de ser uma peça central da decoração, servirá para atrair a atenção dos visitantes e criar um impacto visual marcante."
     },
     {
       "external_code": "INTELI-2024-Q22",
@@ -216,10 +212,44 @@
         }
       ],
       "correct_option": "B",
-      "solution_md": null
+      "solution_md": "Solução 3+4+2+5+6 100+120+80+150+200\nCalcular as médias:  𝑋̅ = = 4  e  𝑌̅ = = 130 5 5\nOs desvios são as diferenças entre os dados da amostra e sua respectiva média.\n(𝑋𝑖 − 𝑋) → (3 − 4, 4 − 4, 2 − 4, 5 − 4, 6 − 4) = (−1, 0, −2, 1, 2) (𝑌𝑖 − 𝑌) → (100 − 130, 120 − 130, 80 − 130, 150 − 130, 200 − 130) = (−30, −10, −50, 20, 70)\nProduto: (𝑋𝑖 − 𝑋)(𝑌𝑖 − 𝑌) → (30, 0, 100, 20, 140) 30+0+100+20+140\nA covariância é a média desses valores: 𝐶𝑜𝑣(𝑋, 𝑌) = = 58.\n5"
     },
     {
-      "external_code": "INTELI-2024-Q23",
+      "external_code": "INTELI-2024-Q34",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3"
+      ],
+      "statement_md": "Um experimento realizado para testar um sistema de autenticação biométrica facial utilizou 5 pessoas. Entre essas pessoas, a média de idade foi de 21 anos; a mediana, 20 anos; e a moda, sendo um valor único, 26 anos.\n\nNessa situação, pode-se afirmar que a menor idade possível para um participante desse experimento foi de:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "13 anos"
+        },
+        {
+          "key": "B",
+          "text_md": "14 anos"
+        },
+        {
+          "key": "C",
+          "text_md": "18 anos"
+        },
+        {
+          "key": "D",
+          "text_md": "19 anos"
+        },
+        {
+          "key": "E",
+          "text_md": "21 anos"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Considere 𝑥, 𝑦, 𝑧, 𝑤 e 𝑞 as idades das 5 pessoas em ordem crescente. Uma vez que a quantidade de termos é ímpar, a mediana é o termo central, portanto z=20.\nComo a moda é 26 e existem dois termos acima de 20, é obrigatório que 𝑤 = 𝑞 = 26, caso contrário a sequência ou seria amodal (todos os termos apareceriam uma vez), ou a moda seria menor que 20, absurdo!\nUsando a média e os fatos anteriores\n𝑥 + 𝑦 + 20 + 26 + 26\n= 21 ⇒ 𝑥 + 𝑦 = 33 5\nO enunciado pede a menor idade possível de um dos participantes devemos, ou seja, 𝑥 mínimo e, portanto, 𝑦 máximo. Porém, 𝑦𝑚á𝑥 = 19 já que a sequência é unimodal e 𝑦 ≤ 𝑧.\nLogo, 𝑥𝑚í𝑛 = 14."
+    },
+    {
+      "external_code": "INTELI-2025-Q05",
       "chapter_code": "CAP 3",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -228,592 +258,459 @@
         "CAP 2",
         "CAP 6"
       ],
-      "statement_md": "Solução 3+4+2+5+6 100+120+80+150+200\n\nCalcular as médias:  𝑋̅ = = 4  e  𝑌̅ = = 130 5 5\n\nOs desvios são as diferenças entre os dados da amostra e sua respectiva média.\n\n(𝑋𝑖 − 𝑋) → (3 − 4, 4 − 4, 2 − 4, 5 − 4, 6 − 4) = (−1, 0, −2, 1, 2)\n\n(𝑌𝑖 − 𝑌) → (100 − 130, 120 − 130, 80 − 130, 150 − 130, 200 − 130) = (−30, −10, −50, 20, 70)\n\nProduto: (𝑋𝑖 − 𝑋)(𝑌𝑖 − 𝑌) → (30, 0, 100, 20, 140)\n\n30+0+100+20+140\nA covariância é a média desses valores: 𝐶𝑜𝑣(𝑋, 𝑌) = = 58.\n\n5\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nNo hall de entrada do Inteli, Instituto de Tecnologia e Liderança, encontra-se um dos pontos mais procurados pelos visitantes para tirar fotos ou gravarem vídeos para suas mídias sociais.\n\nComo pode ser visto na foto, esta entrada consiste em dois lances de escadas e uma arquibancada, local onde os alunos podem acompanhar de um telão tudo que está acontecendo dentro do auditório.\n\nUma criança de 1 m encontra-se ao pé da escada, e deseja ouvir o som que sai da base do totem instalado ao final do primeiro lance de escadas. Esse lance de escadas tem 7 m de altura e 8 m de profundidade.\n\nA seguinte figura geométrica descreve a situação\n\n1 m\n\nEsta é uma vista lateral onde o triângulo ABC representa o primeiro lance de escadas. O\nsegmento 𝐴𝐷 = 1 m representa a criança ao pé da escada, e C é o ponto de onde parte o som do totem.\n\nQual o tempo, aproximadamente, que o som emitido pelo totem leva para chegar até à criança, em milissegundos, sabendo que o som se propaga em linha reta com velocidade de 343 m/s?",
+      "statement_md": "A latência de um jogo refere-se ao tempo que um comando enviado pelo jogador leva para ser processado e refletido no servidor do jogo, e para que a resposta seja enviada de volta para o dispositivo do jogador. Em resumo, é o atras entre a ação do jogador e o momento que a ação aparece na tela.\n\nDiz-se que uma experiência de jogo é fluida quando a média de latência dos servidores disponíveis é, no máximo, 30 ms.\n\nDurante alguns testes, foram registrados os seguintes tempos de latência para quatro de cinco servidores disponíveis:\n\n28,  32,  27,  29\n\nNo entanto, devido a uma falha técnica, o tempo de latência do quinto servidor não foi registrado corretamente.\n\nConsiderando que queremos uma experiência de jogo fluida, qual é o valor máximo permitido para a latência do quinto servidor?",
       "options": [
         {
           "key": "A",
-          "text_md": "24"
+          "text_md": "30"
         },
         {
           "key": "B",
-          "text_md": "29"
+          "text_md": "31"
         },
         {
           "key": "C",
-          "text_md": "37"
+          "text_md": "32"
         },
         {
           "key": "D",
-          "text_md": "81"
+          "text_md": "34"
         },
         {
           "key": "E",
-          "text_md": "200"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Seja E o pé da perpendicular traçada por D.\n𝐸𝐷 = 𝐴𝐵 = 8 m e 𝐸𝐶 = 𝐶𝐵 − 𝐸𝐵 = 7 − 1 = 6 m, portando o triângulo ECD é pitagórico e 𝐶𝐷 = 10 m.\nA velocidade média é a razão entre deslocamento e tempo: ∆𝑠 10\n𝑉𝑚 = = ≅ 0,029 s = 29 ms.\n∆𝑡 343"
-    },
-    {
-      "external_code": "INTELI-2024-Q28",
-      "chapter_code": "CAP 3",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 3"
-      ],
-      "statement_md": "Uma empresa de comércio eletrônico pretende usar a estatística para trazer maior satisfação de seus clientes. Ao calcular o tempo previsto para a entrega de uma compra, essa empresa exibirá\nno site a seguinte mensagem:\n\n“Tempo de entrega previsto: D dias”\n\nPara calcular D, o sistema acessará todos os pedidos anteriores para a mesma cidade e somará\na média dos tempos de entrega com três vezes o desvio padrão dos mesmos tempos. Caso D não resulte em um número inteiro, será informado o número inteiro imediatamente superior.\n\nCom isso, é sabido que 99% dos pedidos serão entregues dentro do prazo informado.\n\nPara determinada cidade, os tempos dos pedidos anteriores são estes:\n\nAssim, é possível afirmar que a empresa, no sétimo pedido, mostrará a seguinte mensagem:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "Tempo de entrega previsto: 3 dias."
-        },
-        {
-          "key": "B",
-          "text_md": "Tempo de entrega previsto: 10 dias."
-        },
-        {
-          "key": "C",
-          "text_md": "Tempo de entrega previsto: 13 dias."
-        },
-        {
-          "key": "D",
-          "text_md": "Tempo de entrega previsto: 16 dias."
-        },
-        {
-          "key": "E",
-          "text_md": "Tempo de entrega previsto: 19 dias."
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "Solução: 10+6+12+15+10+7\nCálculo da média: 𝑥̅ = = 10 6\nCálculo do desvio padrão: (10−10)2+(6−10)2+(12−10)2+(15−10)2+(10−10)2+(7−10)2 0+16+4+25+0+9\n𝜎 = √ = √ = √9 = 3.\n6 6\nIntervalo de confiança: (𝑥̅ − 3𝜎, 𝑥̅ + 3𝜎) = (1,19). O problema pede o limite superior, ou seja, 19 dias."
-    },
-    {
-      "external_code": "INTELI-2024-Q51",
-      "chapter_code": "CAP 7",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 7"
-      ],
-      "statement_md": "3𝜋 √2 √2\n𝑡 = :  − = 0  (ok)\n\n4 2 2\n\n𝑡 = 𝜋:  0 − 1 = 1  (absurdo)\n\n3𝜋\n𝑡 = : − 1 + 0 = −1  (ok)\n\n2\n\n7𝜋 √2 √2\n𝑡 = : − + = 0  (ok)\n\n4 2 2\n\n3𝜋 3𝜋 7𝜋\nTemos então as seguintes respostas: 𝑡 = 0, , , , ou seja, 4 soluções.\n\n4 2 4\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nEm uma feira de inovação tecnológica, há um setor que contém 12 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 12 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1.684.800"
-        },
-        {
-          "key": "B",
-          "text_md": "224.640"
-        },
-        {
-          "key": "C",
-          "text_md": "9.360"
-        },
-        {
-          "key": "D",
-          "text_md": "1.080"
-        },
-        {
-          "key": "E",
-          "text_md": "720"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Primeiro será definido apenas o local das startups. Olhando da esquerda para a direita, chame os estandes ocupados de 1, 2, 3 e 4, na ordem que forem sendo ocupados (conforme a figura do enunciado).\nComo o estande 1 não pode ficar isolado, a sua direita sempre teremos o estande 2.\nComo o estande 4 não pode ficar isolado, a sua esquerda sempre teremos o estande 3.\nAssim, existe o bloco 12 e o bloco 34 que podem estar juntos ou separados.\nSeja 𝑥 o número de estandes vazios antes do bloco 12, 𝑦 o número de estandes vazios entre os blocos 12 e 34 e 𝑧 a quantidade de estandes vazios depois do bloco 34, então: 𝑥 + 𝑦 + 𝑧 = 8 (total de estandes vazios) 10!\nO número de soluções inteiras não-negativas dessa equação é: 𝐶𝑅3,8 = = 45 8!2!"
-    },
-    {
-      "external_code": "INTELI-2025-Q24",
-      "chapter_code": "CAP 7",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 7",
-        "CAP 9"
-      ],
-      "statement_md": "Em computação, é muito comum desenvolver soluções baseadas em números binários.\nOs circuitos digitais são construídos utilizando essa base numérica, mas as aplicações vão muito além, cobrindo casos como redes neurais, manipulação de bits e criptografia.\nParticularmente em criptografia, uma aplicação de números binários é na chamada cifra de chave única ou cifra de uso único, uma técnica de criptografia que é considerada inquebrável. Nessa técnica, as chaves são usadas apenas uma vez e precisam ser descartadas logo em seguida.\n\nPara desenvolver o algoritmo da cifra de chave única, é utilizado um operador chamado 𝑿𝑶𝑹, também conhecido por ou exclusivo. Esse operador é usado para combinar dois valores binários com mesmo número de algarismos. Para cada algarismo, o resultado da operação é 0 se eles forem iguais entre si, e 1 se forem diferentes entre si. Ou seja:\n\n1 𝑋𝑂𝑅 0 =  1\n\n1 𝑋𝑂𝑅 1 =  0\n\n0 𝑋𝑂𝑅 1 =  1\n\n0 𝑋𝑂𝑅 0 =  0\n\nUma empresa de segurança cibernética usa o algoritmo de cifra de chave única para criptografar imagens sensíveis. Para um teste realizado, um analista júnior da empresa combinou duas imagens fornecidas em base decimal, 𝑨 = 𝟔 e 𝑩 = 𝟑, através de uma operação de soma, e então aplicou a criptografia utilizando uma chave 𝑪 = 𝟏𝟎𝟏𝟏𝟏.\n\nSabendo desses valores, qual é o resultado da operação (𝑨 + 𝑩) 𝑿𝑶𝑹 𝑪?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "11111"
-        },
-        {
-          "key": "B",
-          "text_md": "11110"
-        },
-        {
-          "key": "C",
-          "text_md": "00000"
-        },
-        {
-          "key": "D",
-          "text_md": "00111"
-        },
-        {
-          "key": "E",
-          "text_md": "10101"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Podemos calcular 𝐴 + 𝐵 na base 10 para depois passar o resultado para base 2.\n𝐴 + 𝐵 = 6 + 3 = 9 = (1001)2\nPara utilizar o operador a quantidade de dígitos deve ser igual, ou seja, 𝐴 + 𝐵 = (01001)2.\nNote que entre 𝐴 + 𝐵 e 𝐶 apenas o quinto algarismo é igual, portanto, (𝐴 + 𝐵) 𝑋𝑂𝑅 𝐶 = 11110"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q15",
-      "chapter_code": "CAP 8",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 8",
-        "CAP 6"
-      ],
-      "statement_md": "O aprendizado das máquinas – machine learning – é um dos ramos de desenvolvimento da inteligência artificial mais importantes da última década. Uma exemplificação de aplicabilidade é o corretor ortográfico presente na maioria dos smartphones para correção e ajuste de sentenças digitadas com grafias incorretas ou com vocábulos não identificados nos dicionários da máquina. O processo de correção ortográfica se fundamenta, principalmente, em análises probabilísticas feitas pela máquina e pela recorrência da correção realizada pelo usuário.\n\nConsidere que um indivíduo tenha a correção ortográfica automática habilitada e digite esta frase:\n\nAqui no Inteli, no lugar de discupilnas, há proets.\n\nSupondo que a correção ocorra somente após o término da digitação da frase, a máquina consultará seu banco de dados para correção e verificará quatro possibilidades, junto às suas probabilidades de correção, para cada vocábulo incorreto.\nDessa forma, considera-se:\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 desculpinhas desculpas disciplinas discussões\n\ndiscupilnas 33% 24% 37% 6%\n\nVocábulo Sugestão 1 Sugestão 2 Sugestão 3 Sugestão 4 projetor profetas profeta projetos\n\nproets 15% 32% 15% 38%\n\nDessa forma, pode-se afirmar que a probabilidade de correção para a frase “Aqui no Inteli, no lugar de disciplinas, há\nprojetos” é de",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "11,84%."
-        },
-        {
-          "key": "B",
-          "text_md": "14,06%."
-        },
-        {
-          "key": "C",
-          "text_md": "37,50%."
-        },
-        {
-          "key": "D",
-          "text_md": "56,00%."
-        },
-        {
-          "key": "E",
-          "text_md": "75,00%."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q23",
-      "chapter_code": "CAP 8",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 8"
-      ],
-      "statement_md": "Determinada empresa de tecnologia, em multiparceria publicitária com algumas marcas de hardware, realizará o sorteio virtual de um computador. No ato da inscrição, recebe-se um Ticket de participação, entretanto, se o participante cumprir determinadas condições, receberá mais Tickets, elevando sua probabilidade de seleção.\n\nAs condições são as seguintes:\n\nCondição Quantidade de recebidos\n\nSeguir a página da empresa nas redes sociais + 4\nSeguir a página da marca do Processador nas redes sociais + 1\nSeguir a página da marca da Placa Mãe nas redes sociais + 1\nSeguir a página da marca da Placa de Vídeo nas redes sociais + 1\nSeguir a página da marca da Memória RAM nas redes sociais + 1\nSeguir a página da marca da Fonte nas redes sociais + 1\n\nConsiderando-se que a probabilidade de um participante, que cumpriu todas as condições após se inscrever, ganhar o sorteio é de 0,005%, é correto afirmar que a quantidade total de Tickets distribuídos é igual a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1 800."
-        },
-        {
-          "key": "B",
-          "text_md": "2 000."
-        },
-        {
-          "key": "C",
-          "text_md": "20 000."
-        },
-        {
-          "key": "D",
-          "text_md": "180 000."
-        },
-        {
-          "key": "E",
-          "text_md": "200 000."
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "PágPiángian a2 446"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q04",
-      "chapter_code": "CAP 8",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 8"
-      ],
-      "statement_md": "Impulsionado pela euforia de mercado acerca das NFT’s, um investidor decidiu direcionar seu dinheiro para a coleção Bored Ape, devido à divulgação realizada por diversas celebridades brasileiras que colocaram essas artes digitais como foto de perfil em suas redes sociais.\n\nPara mapear o comportamento de mercado, o investidor acessou uma plataforma de negociação de diferentes NFT’s e organizou o seguinte quadro:\n\nPreço (em Ether) 50 ETH 100 ETH 150 ETH 200 ETH 250 ETH 300 ETH 350 ETH\n\nQuantidade de exemplares 2 212 174 90 64 53 20\n\nCom base nas informações e no espaço amostral apresentados, qual é o preço médio aproximado de uma peça dessa coleção?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "88 ETH."
-        },
-        {
-          "key": "B",
-          "text_md": "144 ETH."
-        },
-        {
-          "key": "C",
-          "text_md": "158 ETH."
-        },
-        {
-          "key": "D",
-          "text_md": "170 ETH."
-        },
-        {
-          "key": "E",
-          "text_md": "200 ETH."
+          "text_md": "35"
         }
       ],
       "correct_option": "D",
-      "solution_md": null
+      "solution_md": "Solução: Seja 𝑥 a média do quinto servidor, então, 28 + 32 + 27 + 29 + 𝑥\n≤ 30 ⇒\n5 116 + 𝑥 ≤ 150 ⇒ 𝑥 ≤ 34\nLogo, 𝑥𝑚á𝑥 = 34."
     },
     {
-      "external_code": "INTELI-2025-Q19",
-      "chapter_code": "CAP 8",
+      "external_code": "INTELI-2025-Q31",
+      "chapter_code": "CAP 18",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "dificil",
       "tags": [
-        "CAP 8"
-      ],
-      "statement_md": "Diversos jogos modernos utilizam uma geração de mapas de forma procedural. Essa técnica envolve a construção de mapas aleatórios, de forma a incrementar a experiência de quem estiver jogando, possibilitando assim uma característica importantíssima na indústria, que é a \"rejogabilidade\".\n\nPara se criar mapas e dados aleatórios em um software, são desenvolvidos algoritmos que utilizam diversas propriedades de números naturais. Uma empresa de jogos está se preparando para lançar o próximo jogo de uma importante franquia.\n\nA sua equipe decidiu desenvolver um novo algoritmo para criar os seus mapas, que calcula a área do mapa a partir de uma função 𝑓(𝑥) = 2𝑥 − 1, onde 𝑥 é o número de divisores positivos da quantidade de experiência que o personagem do jogador possui no momento em que o mapa é carregado.\n\nEm um teste, um personagem possuía uma experiência total de 𝟖𝟒𝟎. Quando o mapa for carregado, qual será o valor da área do mapa?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "7"
-        },
-        {
-          "key": "B",
-          "text_md": "11"
-        },
-        {
-          "key": "C",
-          "text_md": "19"
-        },
-        {
-          "key": "D",
-          "text_md": "63"
-        },
-        {
-          "key": "E",
-          "text_md": "1679"
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": "Solução: Seja 𝛼\n𝑛 = 𝑝 1 𝛼 𝛼\n1 ∙ 𝑝 2 2 ∙ … ∙ 𝑝 𝑘\n𝑘  a fatoração em primos de um natural 𝑛 > 1, seu número de divisores é dado por,\n𝑑(𝑛) = (1 + 𝛼1)(1 + 𝛼2) … (1 + 𝛼𝑘) ⇒\nFatorando 840 = 23 × 3 × 5 × 7, logo\n𝑑(840) = 4 × 2 × 2 × 2 = 32\nAssim, 𝑓(𝑥) = 2 × 32 − 1 = 63."
-    },
-    {
-      "external_code": "INTELI-2024-Q44",
-      "chapter_code": "CAP 1",
-      "block_number": 3,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 4"
-      ],
-      "statement_md": "Um complexo formado por 5 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, está identificada pela linha tracejada que contêm exatamente 12 pontos, conforme mostra a planta baixa a seguir.\n\nOs prédios são todos quadrados, sendo que o maior deles tem lado 60 m. Nessas condições, qual é o percentual da área de cobertura de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "81,25%"
-        },
-        {
-          "key": "B",
-          "text_md": "78,45%"
-        },
-        {
-          "key": "C",
-          "text_md": "73,86%"
-        },
-        {
-          "key": "D",
-          "text_md": "65,58%"
-        },
-        {
-          "key": "E",
-          "text_md": "58,29%"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: A diagonal do quadrado maior é um diâmetro da circunferência. Assim,  2𝑟 = 𝐿√2 = 60√2 ⇒\n𝑟 = 30√2.\nFormando o triângulo retângulo abaixo e usando o teorema de Pitágoras 2\n𝑙 2 𝐿 2 𝐿√\n( ) + ( + 𝑙) = 𝑟2 2\n= ( ) ⇒\n2 2 2 5𝑙2 𝐿2 𝐿2 𝐿2 5𝑙2\n⇒ + + 𝐿𝑙 = ⇒ − 𝐿𝑙 − = 0 ⇒\n4 4 2 4 4\n⇒ 𝐿2 − 4𝑙𝐿 − 5𝑙2 = 0 ⇒\n𝐿\n⇒ 𝐿 = 5𝑙 ou 𝐿 = −𝑙 (impossível) ⇒ 𝑙 = = 12 m 5\nÁrea dos prédios: 602 + 4 × 122 = 4176 m2\nÁrea de cobertura: 𝜋𝑟2 = 3,14 × 1800 = 5652 m2 4176\nPercentual: = 73,86% 5652"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q14",
-      "chapter_code": "CAP 1",
-      "block_number": 3,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 17",
-        "CAP 8"
-      ],
-      "statement_md": "A blockchain é uma ferramenta de conexão, validação e segurança para negociações online e tráfego de informações. Ela se constitui como uma rede de inúmeros computadores que constantemente verificam a procedência de transações protegidas por criptografia de ponta a ponta. Com isso, essa rede tecnológica é fundamental para o funcionamento da bitcoin e de outras criptomoedas. Entretanto, o fato de o valor da moeda e a necessidade de força computacional aumentarem, o que resulta em um alto nível de poluição devido à alta exigência de consumo de energia elétrica, é uma preocupação que recentemente se intensifica.\n\nO Centro de Finanças Alternativas da Universidade de Cambridge estimou que, em fevereiro de 2021, época de um dos picos de valores da bitcoin, a rede blockchain demandava uma quantia energética de, aproximadamente, 130 Terawatt-\nhora (TWh). A título de comparação, segundo informações da Empresa de Pesquisa Energética (EPE), o consumo de energia elétrica anual de toda região Norte do Brasil em 2014 foi de, aproximadamente, 32,5 mil Gigawatt-hora (GWh).\n\nSabendo que 1 TWh equivale a 1 000 GWh, o percentual de consumo energético da blockchain, em fevereiro de 2021, corresponde a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "4% da demanda energética da região Norte em 2014."
-        },
-        {
-          "key": "B",
-          "text_md": "40% da demanda energética da região Norte em 2014."
-        },
-        {
-          "key": "C",
-          "text_md": "400% da demanda energética da região Norte em 2014."
-        },
-        {
-          "key": "D",
-          "text_md": "4 000% da demanda energética da região Norte em 2014."
-        },
-        {
-          "key": "E",
-          "text_md": "40 000% da demanda energética da região Norte em 2014."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2024-Q43",
-      "chapter_code": "CAP 7",
-      "block_number": 3,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 7"
-      ],
-      "statement_md": "Em uma feira de inovação tecnológica, há um setor que contém 6 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 6 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma:\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "224.640"
-        },
-        {
-          "key": "B",
-          "text_md": "9.360"
-        },
-        {
-          "key": "C",
-          "text_md": "1.560"
-        },
-        {
-          "key": "D",
-          "text_md": "720"
-        },
-        {
-          "key": "E",
-          "text_md": "6"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução:  x x x x\nListando as possíveis disposições nos estandes 6 configurações.   x x x x\nPermutando as startups: 4!  =  24 x x  x x x x   x x\nPor serem 6 pessoas podemos distribuir das seguintes formas:   x x  x x 3/1/1/1: 4 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,3 ∙ 𝐶3,1 ∙ 𝐶2,1 ∙ 𝐶1,1 = 20 × 3 × 2 × 1 = 120\nNesse caso então temos: 120 × 4 = 480 possibilidades de distribuir as pessoas 2/2/1/1: 6 possibilidades permutando esses números\nEscolha das pessoas: 𝐶6,2 ∙ 𝐶4,2 ∙ 𝐶2,1 ∙ 𝐶1,1 = 15 × 6 × 2 × 1 = 180\nNesse caso então temos: 6 × 180 = 1080 possibilidades de distribuir as pessoas\nSomando os casos: 1.080 + 480 = 1.560 formas de distribuir as pessoas nas startups.\nEntão, o número de distribuições das startups e das pessoas será: 6 × 24 × 1.560 = 224.640"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q01",
-      "chapter_code": "CAP 7",
-      "block_number": 3,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 7",
+        "CAP 18",
         "CAP 13",
         "CAP 1"
       ],
-      "statement_md": "Os metaversos são espaços virtuais cujo objetivo é criar uma realidade por meio de um mundo virtual –\nusualmente – online, multijogador e compartilhado. Diante disso, uma ferramenta indispensável para esses espaços é a possibilidade de criar e personalizar determinado personagem, adicionando variedade, representatividade e unicidade no universo ficcional.\n\nAdemais, um projeto embrionário de um metaverso tem as seguintes possibilidades para personalização do personagem no ato de sua criação:\n\nTipo de personalização Quantidade de possibilidades\nCabelo 8\n\nCor dos olhos 5\nFormato de rosto 4\n\nBlusa 5\nCalça 8\n\nSapato 7\n\nConsiderando que os desenvolvedores decidam adicionar um novo tipo de personalização para que existam, no mínimo, 200 000 combinações distintas, qual a menor quantidade de possibilidades que deve haver para essa nova categoria?",
+      "statement_md": "Se for considerado um tempo suficientemente longo, esse tipo de gráfico pode ser aproximado por polinômios, bastando o grau 𝒏 ser suficientemente grande, possibilitando algumas análises rápidas.\n\nSuponha um índice fictício INTL, se comporta ao longo do tempo conforme o polinômio abaixo:\n\n𝑃(𝑥) = 𝑥5 − 8𝑥3 + 16𝑥 + 50,\n\nonde 𝑥 é o tempo transcorrido, em anos, após o início da medição do índice.\n\nA partir dessa informação, é possível afirmar que o número de vezes que o índice atinge o marco de 50 pontos entre o primeiro e o quinto ano de medição é de:",
       "options": [
         {
           "key": "A",
-          "text_md": "4 possibilidades."
+          "text_md": "0"
         },
         {
           "key": "B",
-          "text_md": "5 possibilidades."
+          "text_md": "1"
         },
         {
           "key": "C",
-          "text_md": "22 possibilidades."
+          "text_md": "2"
         },
         {
           "key": "D",
-          "text_md": "23 possibilidades."
+          "text_md": "3"
         },
         {
           "key": "E",
-          "text_md": "41 possibilidades."
+          "text_md": "4"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: Como queremos que o índice seja 50, devemos ter 𝑃(𝑥) = 50\n𝑥5 − 8𝑥3 + 16𝑥 + 50 = 50 ⇒\n⇒ 𝑥5 − 8𝑥3 + 16𝑥 = 0 ⇒\n⇒ 𝑥(𝑥4 − 8𝑥2 + 16) = 𝑥(𝑥2 − 4)2 = 0 ⇒\n⇒ 𝑥 = 0 ou 𝑥 = ±√2\nComo 𝑥 é o tempo após o início da medição do índice, devemos ter 𝑥 > 0.\nAssim, 𝑥 = √2 (uma solução).\nUma empresa de logística programou um robô para que ele buscasse objetos do dia a dia em quatro centros de distribuição que se encontram sobre a mesma reta 𝑥 = 𝑘 (constante).\nO robô está configurado de modo que sua direção inicial já aponta para o centro de distribuição 𝐴, situada sobre a reta 𝑦 = 0.\nCaso o robô tenha que buscar algum objeto no centro de distribuição 𝐵 ele andará sobre a reta 𝑦 = 𝑥, para o centro de distribuição 𝐶 ele andará sobre a reta 𝑦 = 2𝑥 e para o 𝐷 sobre a reta 𝑦 = 3𝑥. Considere que o robô se encontra na origem desse sistema de coordenadas.\nA figura abaixo ilustra a situação descrita por essa empresa de logística:"
+    },
+    {
+      "external_code": "INTELI-2025-Q43",
+      "chapter_code": "CAP 18",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 18",
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Se for considerado um tempo suficientemente longo, esse tipo de gráfico pode ser aproximado por polinômios, bastando o grau 𝒏 ser suficientemente grande, possibilitando algumas análises rápidas.\n\nSuponha um índice fictício INTL, se comporta ao longo do tempo conforme o polinômio abaixo:\n\n𝑃(𝑥) = 𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 62,\n\nonde 𝑥 é o tempo transcorrido, em anos, após o início da medição do índice.\n\nA partir dessa informação, é possível afirmar que o número de vezes que o índice atinge o marco de 50 pontos entre o primeiro e o quinto ano de medição é de:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0"
+        },
+        {
+          "key": "B",
+          "text_md": "1"
+        },
+        {
+          "key": "C",
+          "text_md": "2"
+        },
+        {
+          "key": "D",
+          "text_md": "3"
+        },
+        {
+          "key": "E",
+          "text_md": "4"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: Como queremos que o índice seja 50, devemos ter 𝑃(𝑥) = 50\n𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 62 = 50 ⇒ 𝑥4 − 2𝑥3 − 7𝑥2 + 8𝑥 + 12 = 0\nTestando 𝑥 = −1 é solução. Usando o algoritmo de Briot-Ruffini para abaixar o grau\nAssim, as outras raízes são zeros de\n𝑥3 − 3𝑥2 − 4𝑥 + 12 = 0 ⇒ 𝑥2(𝑥 − 3) − 4(𝑥 − 3) = 0 ⇒ (𝑥 − 3)(𝑥2 − 4) = 0\n⇒ 𝑥 = 3 ou 𝑥 = ±2\nComo 𝑥 é o tempo após o início da medição do índice, devemos ter 𝑥 > 0.\nAssim, 𝑥 = 2 ou 𝑥 = 3 (duas soluções)\nUma empresa de logística programou um robô para que ele buscasse objetos do dia a dia em quatro centros de distribuição que se encontram sobre a mesma reta 𝑥 = 𝑘 (constante).\nO robô está configurado para que sua direção inicial já aponte para o centro de distribuição\n𝐴, situada sobre a reta 𝑦 = 0.\nCaso o robô tenha que buscar algum objeto no centro de distribuição 𝐵 ele andará sobre a reta 𝑦 = 𝑥, para o centro de distribuição 𝐶 ele andará sobre a reta 𝑦 = 2𝑥 e para o 𝐷 sobre a reta 𝑦 = 3𝑥. Considere que o robô se encontra na origem desse sistema de coordenadas.\nA figura abaixo ilustra a situação descrita por essa empresa de logística:"
+    },
+    {
+      "external_code": "INTELI-2023-Q04",
+      "chapter_code": "CAP 17",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 17",
+        "CAP 2"
+      ],
+      "statement_md": "Nos smartphones modernos, é comum a implementação de uma placa onboard de controle de carregamento integrada que liga e desliga. O intuito dessa placa é evitar sobrecargas e prevenir, principalmente quando o usuário deixa o celular carregando durante a noite, o desgaste da bateria e, consequentemente, a redução da vida útil dela. Dessa forma, é cabível a inclusão de um software que analisa o comportamento do usuário para melhor administrar os ciclos de carregamento do aparelho durante a noite.\n\nPara isso, um programador desenvolveu um algoritmo que registra os horários em que o usuário conectou o celular para carregar e os horários em que ele acordou para interromper o carregamento, conforme apresentado neste quadro:\n\nHorário de conexão Horário de interrupção para carregamento do carregamento\n\nsegunda-feira 21h30 05h30 terça-feira 23h20 08h20\n\nquarta-feira 00h18 06h18 quinta-feira 22h 06h sexta-feira 00h 05h\n\nCom isso, pode-se afirmar que os ciclos – de liga e desliga – devem considerar um tempo médio de carregamento igual a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "6 horas."
+        },
+        {
+          "key": "B",
+          "text_md": "7 horas e 12 minutos."
+        },
+        {
+          "key": "C",
+          "text_md": "8 horas."
+        },
+        {
+          "key": "D",
+          "text_md": "10 horas e 50 minutos."
+        },
+        {
+          "key": "E",
+          "text_md": "16 horas e 48 minutos."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "PágPiángain 4a | 7"
+    },
+    {
+      "external_code": "INTELI-2025-Q30",
+      "chapter_code": "CAP 15",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 15"
+      ],
+      "statement_md": "Sua equipe está desenvolvendo um novo jogo de tiro em 2𝐷 em que o jogador só consegue enxergar o que o seu personagem enxergaria. Portanto, o jogo deve renderizar apenas os elementos de coordenadas (𝑥,  𝑦) que satisfizerem as seguintes condições:\n\n- O elemento se encontra sobre ou dentro de uma circunferência 𝐶1 de raio 5, com centro no personagem;\n\n- O elemento está dentro do campo de visão do personagem, região formada por duas semirretas que se originam no personagem e possuem um ângulo de 90 graus entre si.\n\nUm outro elemento importante no jogo é a linha de tiro do personagem. A linha de tiro é\nformada pela bissetriz das duas semirretas que compõem o seu campo de visão.\n\nEm um dado momento do jogo, o personagem está posicionado nas coordenadas (3,  2). A\nlinha de tiro é dada pela equação 𝑥 − 𝑦 − 1 = 0 (apontando para o primeiro quadrante de\n𝐶1). Sabendo que as alternativas abaixo correspondem a diferentes elementos do jogo, marque aquele que deve ser renderizado:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "(3, 8)"
+        },
+        {
+          "key": "B",
+          "text_md": "(4, 3)"
+        },
+        {
+          "key": "C",
+          "text_md": "(8, 5)"
+        },
+        {
+          "key": "D",
+          "text_md": "(4, −2)"
+        },
+        {
+          "key": "E",
+          "text_md": "(2, 3)"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Como o coeficiente angular da bissetriz é 1, e o ângulo de visão do atirador é 90𝑜, as retas que definem o ângulo de visão serão paralelas aos eixos passando pelo ponto (3,2). Assim, a região renderizada deve ter 𝑥 > 3 e 𝑦 > 2.\nDeste modo, os pontos (3, 8), (4, −2) e (2, 3) não satisfazem.\nO ponto (8, 5) é externo ao círculo, basta calcular a distância até o ponto (3, 2).\n𝑑 = √(∆𝑥)2 + (∆𝑦)2\nPonto (8, 5): 𝑑 = √(8 − 3)2 + (5 − 2)2 = √34 > 5\nPor fim, note que o ponto (4, 3) tem 𝑥 > 3, 𝑦 > 2 e tem distância 𝑑 =\n√(4 − 3)2 + (3 − 2)2 = √2 < 5.\nUm índice de ações, como o Ibovespa, é um índice que mede o desempenho de um determinado conjunto ou subconjunto de ações negociadas em bolsa de valores. Os\níndices de ações são utilizados como base para apoiar investidores na análise de preços de mercado, sendo parte do processo de tomada de decisão com relação a compra e venda de ativos. O gráfico abaixo representa, por exemplo, a variação do índice IBOVESPA."
+    },
+    {
+      "external_code": "INTELI-2025-Q53",
+      "chapter_code": "CAP 14",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 14"
+      ],
+      "statement_md": "O prédio de pesquisa e desenvolvimento (𝐶1) de uma certa empresa tem formato circular e centro em 𝑂, podendo ser descrito pela equação 𝑥2 + 𝑦2 = 16. Dentro deste prédio encontra-se o laboratório (𝐶2), também em formato circular e centro 𝐶, sendo descrito pela equação (𝑥 − 3)2 + 𝑦2 = 1\n\nUma estrada (𝑡) de acesso foi construída externamente ao prédio, sendo tangente comum ao prédio e ao laboratório.\n\nA partir do centro administrativo da empresa, localizado no centro do prédio de pesquisa e desenvolvimento, traçam-se duas rotas de acesso, tangentes ao laboratório. Essas rotas, se prolongadas, chegariam na estrada nos pontos A e B.\n\nDetermine a área delimitada pelo triângulo OAB.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4√2"
+        },
+        {
+          "key": "B",
+          "text_md": "2√2"
+        },
+        {
+          "key": "C",
+          "text_md": "2"
+        },
+        {
+          "key": "D",
+          "text_md": "4"
+        },
+        {
+          "key": "E",
+          "text_md": "2√3"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: A figura abaixo representa a situação descrita no problema, pois, a distância entre os centros é\n√(3 − 0)2 + (0 − 0)2 = 3 = 𝑅 − 𝑟\nSeja 𝐷 o ponto de tangência da reta 𝐴𝑂 em 𝐶2 e 𝐸 o ponto de tangência da reta t as duas circunferências. Marcando os ângulos vemos que Δ𝑂𝐶𝐷~Δ𝑂𝐴𝐸,\n𝐶𝐷 𝑂𝐶 1 3 9𝑏2 𝑏2\n= ⇒ = ⇒ = + 16 ⇒ 𝑏 = 2√2\n𝐴𝐸 𝑂𝐴 𝑏/2 4 4\n√𝑏2\n+ 16 4\n𝑏ℎ 2√2 ∙ 4\n𝑆 = = = 4√2 2 2"
+    },
+    {
+      "external_code": "INTELI-2022-1-Q10",
+      "chapter_code": "CAP 13",
+      "block_number": 2,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 1",
+        "CAP 8"
+      ],
+      "statement_md": "Almejando expandir seu alcance comercial, uma empresa de investimentos digitais estuda a possibilidade de aplicar capital em advertising, para alcançar pessoas que possuem interesse em criptomoedas e Axie Infinity.\n\nPara verificar a viabilidade do investimento, realizou-se uma simulação em um banco de dados da plataforma de anúncios, a fim de verificar a cobertura e o alcance do advertising. Após o procedimento, observou-se que, de 15 mil pessoas, 3 600 não possuem interesse em nenhum dos temas, 9 175 se interessam por criptomoedas e 6 175 têm interesse em Axie\nInfinity.\n\nConsiderando as informações apresentadas, é correto afirmar que a quantidade de pessoas que atendem simultaneamente às características buscadas pela empresa é de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "3 250."
+        },
+        {
+          "key": "B",
+          "text_md": "3 950."
+        },
+        {
+          "key": "C",
+          "text_md": "5 225."
+        },
+        {
+          "key": "D",
+          "text_md": "7 450."
+        },
+        {
+          "key": "E",
+          "text_md": "7 675."
         }
       ],
       "correct_option": "B",
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q02",
-      "chapter_code": "CAP 7",
+      "external_code": "INTELI-2023-Q07",
+      "chapter_code": "CAP 13",
       "block_number": 3,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "dificil",
       "tags": [
-        "CAP 7",
-        "CAP 2"
+        "CAP 13"
       ],
-      "statement_md": "Um programador gera uma lista de todos os anagramas da palavra INTELI e, em seguida, exibe-os um a um, em ordem alfabética, em um letreiro na entrada da faculdade.\n\nA intenção do programador é exibir todos os anagramas, um de cada vez e em intervalos iguais, em um prazo de 6 horas.\nPara isso, cada anagrama deverá ficar exposto por",
+      "statement_md": "No âmbito do desenvolvimento de jogos digitais, mais especificamente no que se refere ao level design dentro de games multijogadores, há uma preocupação em que o jogador evolua cada vez mais devagar, sendo necessários mais pontos de experiência a cada novo nível atingido. De modo simplório, pode-se afirmar que é mais fácil subir 5 níveis no início de um jogo do que subir 1 nível quando se está mais próximo do fim. Para isso, um bom método de evolução e capaz de romper com a linearidade de evolução é o uso do logaritmo para calcular a quantidade de experiência necessária para subir de nível.\n\nA título de exemplificação, considere uma função descrita como f(x) = x + x  log(x) , em que f(x) é a quantidade de experiência necessária para evoluir e x é o nível do jogador.\n\nDessa forma, pode-se afirmar que a diferença de experiência necessária para subir do nível 1 000 e para subir do nível 100 é de",
       "options": [
         {
           "key": "A",
-          "text_md": "1 segundo."
+          "text_md": "900."
         },
         {
           "key": "B",
-          "text_md": "30 segundos."
+          "text_md": "2 700."
         },
         {
           "key": "C",
-          "text_md": "60 segundos."
+          "text_md": "3 000."
         },
         {
           "key": "D",
-          "text_md": "360 segundos."
+          "text_md": "3 700."
         },
         {
           "key": "E",
-          "text_md": "720 segundos."
+          "text_md": "9 000."
         }
       ],
-      "correct_option": "C",
-      "solution_md": null
+      "correct_option": "D",
+      "solution_md": "PPáággiinnaa | 7 13"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q02",
-      "chapter_code": "CAP 7",
+      "external_code": "INTELI-2022-2-Q07",
+      "chapter_code": "CAP 13",
       "block_number": 3,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "dificil",
       "tags": [
-        "CAP 7",
-        "CAP 9"
+        "CAP 13",
+        "CAP 2"
       ],
-      "statement_md": "Com o desenvolvimento da tecnologia, novas maneiras de fraude foram surgindo e, com isso, as instituições financeiras tiveram que se adequar para garantir mais segurança aos seus clientes. Um sistema gerador de senhas, chamado de token digital, foi criado para gerar senhas temporárias durante transações bancárias por meio da internet ou de aplicativos, em que os clientes recebem um SMS para suas transações serem validadas.\n\nDiante dessas informações, considere que o token de um aplicativo bancário gere senhas de seis dígitos, formadas pelos algarismos de 0 a 9, a cada nova transação bancária. Entretanto, para aumentar ainda mais a segurança, o token foi habilitado para não gerar senhas com 5 ou mais dígitos repetidos. Nessas condições, quantas senhas o token poderá\ngerar?",
+      "statement_md": "No universo de problemas da computação, existem aqueles considerados intratáveis, que são caracterizados por não admitirem um algoritmo eficiente, seja pelo tempo gasto para a execução completa do programa, seja pelo espaço necessário para gerá-lo.\n\nSuponha que um algoritmo possua seu tempo de execução regido de forma exponencial. Ademais, considere que, para uma entrada numérica , o tempo de execução T(n) do programa seja T(n) = 10n, dado em milissegundos. Devido ao rápido crescimento da função exponencial, se a entrada for consideravelmente grande, o período de execução do programa pode se tornar inviável.\n\nDessa forma, considerando uma entrada n = 9, pode-se afirmar que o período de execução do programa será de, aproximadamente,",
       "options": [
         {
           "key": "A",
-          "text_md": "999 450."
+          "text_md": "2 dias."
         },
         {
           "key": "B",
-          "text_md": "999 630."
+          "text_md": "12 dias."
         },
         {
           "key": "C",
-          "text_md": "999 900."
+          "text_md": "28 dias."
         },
         {
           "key": "D",
-          "text_md": "999 936."
+          "text_md": "278 dias."
         },
         {
           "key": "E",
-          "text_md": "1 000 000."
+          "text_md": "11 574 dias."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Aplicando-se o valor na função descrita: T(9) = 109\nPosteriormente, converte-se esse valor (milissegundos) em segundos, ou seja, 109 ÷ 103 = 106 segundos.\nPor fim, converte-se tal valor utilizando uma divisão por 3 600, para encontrar a quantidade de horas passadas: 106: 3 600 ≅ 278 horas. Para a conversão em dias, 278: 24 ≅ 12."
+    },
+    {
+      "external_code": "INTELI-2025-Q04",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Uma empresa do ramo de logística abriu um processo de seleção para contratar novos profissionais para operarem os caminhões que transportam insumos dos mais variados tipos. Esses caminhões são dotados de uma nova tecnologia, e precisam ser operados por um tablet para realizar o processo de carga e descarga. Além disso, sendo uma empresa multinacional, há uma necessidade dos profissionais dirigirem por diferentes países da\nAmérica Latina, portanto é necessário que o candidato possua um passaporte válido.\n\nA empresa recebeu um total de 145 candidaturas. Dessas, foram levantadas as seguintes informações:\n\n• 68 candidatos possuem o conhecimento necessário para operar o tablet; • 78 possuem carteira de habilitação compatível com os veículos da empresa; • 40 estão com o passaporte em dia; • 13 possuem conhecimento para operar o tablet e a habilitação necessária para\n\nconduzir os caminhões; • 18 possuem a habilitação para os caminhões e o passaporte em dia; • 23 estão com o passaporte em dia e possuem o conhecimento em tecnologia\n\nnecessário para operar os caminhões; • 3 candidatos possuem as três qualificações.\n\nDessa forma, o número de candidatos que não possui nenhuma das três qualificações\né:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "10"
+        },
+        {
+          "key": "B",
+          "text_md": "15"
+        },
+        {
+          "key": "C",
+          "text_md": "20"
+        },
+        {
+          "key": "D",
+          "text_md": "25"
+        },
+        {
+          "key": "E",
+          "text_md": "30"
         }
       ],
       "correct_option": "A",
-      "solution_md": "PágiPnáag i2na | 3"
+      "solution_md": "Solução: O Diagrama de Venn abaixo representa a situação descrita pelo problema.\nO problema poderia ser resolvido diretamente por inclusão-exclusão,\n𝑛(𝐴 ∪ 𝐵 ∪ 𝐶) = 𝑛(𝐴) + 𝑛(𝐵) + 𝑛(𝐶) − 𝑛(𝐴 ∩ 𝐵) − 𝑛(𝐴 ∩ 𝐶) − 𝑛(𝐵 ∩ 𝐶) + 𝑛(𝐴 ∩ 𝐵 ∩ 𝐶)\n⇒\n⇒ 𝑛(𝐴 ∪ 𝐵 ∪ 𝐶) = 68 + 78 + 40 − 13 − 18 − 23 + 3 = 135\nComo foram 145 candidatos, 10 candidatos não possuem nenhuma das qualificações."
     },
     {
-      "external_code": "INTELI-2024-Q20",
-      "chapter_code": "CAP 2",
-      "block_number": 4,
-      "difficulty_tag": "facil",
+      "external_code": "INTELI-2025-Q06",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
       "tags": [
-        "CAP 2",
-        "CAP 8"
+        "CAP 13",
+        "CAP 1"
       ],
-      "statement_md": "Nós vivemos na era em que os sonhos de colonizar Marte começam a sair do papel.\n\n“Serão necessários 1.000 espaçonaves e um milhão de toneladas de vitamina C para fazer a vida em Marte sustentáve”l, diz o CEO da SpaceX Elon Musk. ... “Nós precisamos ter uma cidade autossustentável lá.”\n\nDisponível em: https://www.cnbc.com/2020/03/09/spacex-plans-how-elon-musk-see-life-on-mars.html.\nAcesso em: 15 jul. 2023.\n\nOs números de Musk para a colonização de Marte surpreendem pois indicam que serão necessários 1.000.000 de seres humanos para a colonização ser realmente bem-sucedida.\n\nConsidere que a probabilidade de uma colônia em Marte ter sucesso seja diretamente proporcional à raiz quadrada do número 𝑥 de seres humanos da colônia, para valores de 𝑥\nvariando de 0 a 1 milhão. E, adicionalmente, considere que, para 𝑥 =  1.000.000, essa probabilidade seja exatamente 100%.\n\nSendo assim, para que a colônia tenha 25% de probabilidade de sucesso, são necessárias:",
+      "statement_md": "Um IPO, ou Oferta Pública Inicial, é um evento em que uma empresa inicia a negociação das suas ações em uma bolsa de valores. Uma startup altamente inovadora estava há um ano desenvolvendo um produto no estado da arte, e finalmente anunciou o seu IPO na\nBolsa de Valores de São Paulo, a B3. A oferta das ações foi realizada inicialmente a um preço de R$ 30 por ação e Pedro, um jovem investidor brasileiro, resolveu tomar a decisão de adquirir 10 mil ações dessa startup.\n\nNo entanto, meses depois do IPO, foi identificado que a nova tecnologia desenvolvida pela empresa, tão antecipada pelo mercado, não foi bem-sucedida em cumprir os seus objetivos de negócio. Em uma questão de dias, as ações despencaram, chegando a um décimo do seu valor inicial. O CEO foi substituído, e um plano de ação foi traçado para que a empresa voltasse a subir na bolsa. Neste momento, com a ação em baixa, Pedro resolveu adquirir mais 5 mil ações da startup.\n\nPara que Pedro recupere todo o seu valor investido, a ação deve voltar a subir e chegar a pelo menos",
       "options": [
         {
           "key": "A",
-          "text_md": "25.000 pessoas"
+          "text_md": "R$ 20"
         },
         {
           "key": "B",
-          "text_md": "62.500 pessoas"
+          "text_md": "R$ 21"
         },
         {
           "key": "C",
-          "text_md": "250.000 pessoas"
+          "text_md": "R$ 22"
         },
         {
           "key": "D",
-          "text_md": "500.000 pessoas"
+          "text_md": "R$ 23"
         },
         {
           "key": "E",
-          "text_md": "625.000 pessoas"
+          "text_md": "R$ 24"
         }
       ],
       "correct_option": "B",
-      "solution_md": "Solução: Se a probabilidade de sucesso é diretamente proporcional a raiz da população, então 𝑃 = 𝑘√𝑥, onde 𝑃 é a probabilidade, 𝑥 o tamanho da população e 𝑘 a constante de proporcionalidade.\nCom 1.000.000 a probabilidade é 100%, ou seja, 1 1 = 𝑘√106 ⇒ 𝑘 =\n1.000\nPara a probabilidade ser 25% 1 0,25 = √𝑥 ⇒ √𝑥 = 250 ⇒ 𝑥 = 62.500 1.000"
+      "solution_md": "Solução: Investimento total 1\nR$ 30 × 10.000 + × R$ 30 × 5.000 = R$ 315.000 10\nNúmero de ações adquiridas ao final: 10.000 + 5.000 = 15.000\nValor por ação para retorno de investimento\nR$ 315.000\n= R$ 21 15.000"
     },
     {
-      "external_code": "INTELI-2024-Q40",
-      "chapter_code": "CAP 1",
-      "block_number": 4,
-      "difficulty_tag": "facil",
+      "external_code": "INTELI-2025-Q50",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
       "tags": [
+        "CAP 13",
+        "CAP 9",
+        "CAP 1"
+      ],
+      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n|log(3𝑥)| + 𝑥 = 0\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação. Sendo assim, o que podemos afirmar sobre esta equação?\n\nObs: log 𝑥 representa o logaritmo de 𝑥 na base 10.\n\nOpções:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Não existe solução real"
+        },
+        {
+          "key": "B",
+          "text_md": "Existe exatamente uma solução real"
+        },
+        {
+          "key": "C",
+          "text_md": "Existem exatamente duas soluções reais"
+        },
+        {
+          "key": "D",
+          "text_md": "Existem exatamente 6 soluções reais"
+        },
+        {
+          "key": "E",
+          "text_md": "Existem infinitas soluções reais"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Pela condição de existência de logaritmos, 𝑥 > 0. Como |log(3𝑥)| ≥ 0, temos\n|log(3𝑥)| + 𝑥 > 0\nLogo, não existe solução real para a equação"
+    },
+    {
+      "external_code": "INTELI-2025-Q54",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
         "CAP 1",
-        "CAP 4"
+        "CAP 3"
       ],
-      "statement_md": "Um complexo formado por 3 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, está identificada pela linha tracejada que contêm exatamente cinco pontos do complexo, conforme mostra a planta baixa a seguir.\n\nOs prédios são todos quadrados, sendo que os dois maiores têm lado 40 m. Sabe-se que os três quadrados possuem exatamente um ponto de interseção. Nessas condições, qual é o percentual da área de cobertura do Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo.\n\n4𝑥 + 2𝑥 = 13\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação.\n\nSendo assim, o que podemos afirmar sobre esta equação?\n\nOpções:\n\nPara 𝑥 = 1, o lado esquerdo vale 6 e para 𝑥 = 2, o lado esquerdo vale 20. Como 13 é uma média entre 6 e 20, 𝑥 = 1,5 será uma solução da equação.\n\nToda função crescente e contínua “atinge” qualquer valor real, ou seja, é sobrejetora em ℝ.\nEntão, independentemente do número do lado direito, e da função crescente e contínua no lado esquerdo, podemos garantir que existirá, sempre, pelo menos uma solução real.\n\nPodemos afirmar que a equação possui uma única solução real, e esta solução está entre 1 e 2. Porém, é impossível determinar se esta solução está no intervalo [1, 1.5) ou no intervalo [1.5, 2].\n\nA equação não possui nenhuma solução real, já que o lado esquerdo é par e o lado direito",
       "options": [
         {
           "key": "A",
-          "text_md": "65,23%"
+          "text_md": "é ímpar."
         },
         {
           "key": "B",
-          "text_md": "61,15%"
+          "text_md": "O lado esquerdo é crescente e contínuo e o lado direito é constante. Além disso,"
         },
         {
           "key": "C",
-          "text_md": "57,32%"
+          "text_md": "substituindo alguns valores de x, vemos que a expressão do lado esquerdo \"atinge\" valores"
         },
         {
           "key": "D",
-          "text_md": "52,36%"
+          "text_md": "menores que 13 e maiores que 13, portanto, em algum momento, e uma única vez, o lado"
         },
         {
           "key": "E",
-          "text_md": "48,18%"
+          "text_md": "esquerdo será igual a 13."
         }
       ],
-      "correct_option": "C",
-      "solution_md": null
+      "correct_option": "D",
+      "solution_md": "Solução: O lado esquerdo é a soma de uma função exponencial, com base maior que 1, com uma função afim, portanto é uma função contínua e crescente.\nNote que para 𝑥 = 1 o lado esquerdo vale 6 e para 𝑥 = 2 vale 20, como a função é contínua, em algum momento valerá 13. Como a função é crescente e contínua isso ocorre uma\núnica vez.\nCONTINUA NA PÁGINA SEGUINTE\nCom isso, garantimos que a opção e é verdadeira e que a letra d é incorreta.\nPara garantir que as outras opções são incorretas, coloque 𝑥 = 1,5 no lado esquerdo, termos 41,5 + 2 × 1,5 = 11\nIsso mostra que a opção a está incorreta e que a raiz está entre 1,5 e 2, ou seja, a letra c também é falsa.\nA letra b é falsa pois uma função crescente e contínua pode ser, por exemplo, limitada superiormente, assim não seria sobrejetora. Um exemplo, 1 𝑥\n𝑓(𝑥) = − ( ) , nunca atinge 2 valores reais não negativos.\nSua empresa desenvolveu um protótipo para um novo sistema embarcado utilizando o microcontrolador Arduino. Para distribuir versões de teste desse protótipo para clientes selecionados, você recebeu a responsabilidade de desenvolver um case para acomodar todo o equipamento. Esse case será impresso em 3D utilizando um filamento ABS de densidade 1,08 g/cm3.\nO case é formado por dois elementos independentes entre si: a parte de baixo é um cilindro oco de raio externo 5 cm, altura externa 5 cm e 1 cm de espessura (lateral). Já a parte de cima, uma \"tampa\" decorativa, é uma pirâmide maciça, cuja base é um hexágono regular inscrito na circunferência de raio 5 cm, e altura 3 cm. Considere a espessura da base do cilindro desprezível. A figura abaixo representa o case."
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q22",
-      "chapter_code": "CAP 2",
-      "block_number": 4,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 2"
-      ],
-      "statement_md": "Os asteroides possuem diversas matérias-primas que estão escassas no planeta Terra, como ferro, ouro, platina, lítio e água. Devido a essa escassez, a ideia da mineração de asteroides é cogitada desde a década de 80, mas nunca foi levada adiante por causa dos altos custos envolvidos no processo. Recentemente, vários empresários bilionários começaram a se interessar por essa possibilidade, o que poderá adiar o esgotamento desses elementos.\n\nAtualmente, as reservas mundiais de lítio parecem enormes: 14 milhões de toneladas. Cada carro elétrico, no entanto, que é grande esperança para reduzir o aquecimento global, usa cerca de 8 quilos de lítio e, no mundo, são produzidos, a cada ano, 71 milhões de carros.\n\nNesse cenário, se todos os carros produzidos fossem elétricos, em quantos anos, aproximadamente, as reservas mundiais de lítio estariam totalmente consumidas?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "0,025."
-        },
-        {
-          "key": "B",
-          "text_md": "2,5."
-        },
-        {
-          "key": "C",
-          "text_md": "25."
-        },
-        {
-          "key": "D",
-          "text_md": "250."
-        },
-        {
-          "key": "E",
-          "text_md": "2500."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q04",
+      "external_code": "INTELI-2022-1-Q04",
       "chapter_code": null,
       "block_number": 4,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
         "SUPLEMENTO"
       ],
@@ -842,6 +739,109 @@
       ],
       "correct_option": "B",
       "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q08",
+      "chapter_code": null,
+      "block_number": 4,
+      "difficulty_tag": "media",
+      "tags": [
+        "SUPLEMENTO"
+      ],
+      "statement_md": "Enquanto os carros autônomos não chegam às lojas, os fabricantes investem em soluções tecnológicas que facilitam a condução, como o sistema avançado de assistência à direção (ADAS), que possui como uma de suas finalidades o Active Park Assist ou assistente de estacionamento.\nPara que essa tecnologia funcione, são necessários sensores e câmeras nos veículos que auxiliarão o computador de bordo a analisar o espaço e a verificar obstáculos ao redor.\n\nCom base nessas informações, considere que o sensor traseiro de um veículo, ao estacionar utilizando o Active Park Assist, identificou outro veículo estacionado, como é apresentado por meio desta figura:\n\nSabendo-se que o setor circular, indicando o campo de detecção do sensor traseiro, possui uma\nárea de 1,125𝜋 m2 e ângulo central de 125°, pode-se afirmar que a distância que separa os dois veículos, considerando-se que estão alinhados, é de:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1,061 m"
+        },
+        {
+          "key": "B",
+          "text_md": "1,125 m"
+        },
+        {
+          "key": "C",
+          "text_md": "1,620 m"
+        },
+        {
+          "key": "D",
+          "text_md": "1,800 m"
+        },
+        {
+          "key": "E",
+          "text_md": "3,240 m"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: 𝛼 125𝑜\nÁrea do setor circular: 𝐴 = 𝜋𝑟2 125𝜋 ⟹ 𝑟2 ∙ = 1,125 ⇒\n360𝑜 = 1, 360𝑜\n360𝑜 1125 72 9 81 9\n⇒ 𝑟2 = ∙ = ∙ = ⇒ 𝑟 = = 1,800 m 125𝑜 1000 25 8 25 5"
+    },
+    {
+      "external_code": "INTELI-2024-Q27",
+      "chapter_code": null,
+      "block_number": 4,
+      "difficulty_tag": "media",
+      "tags": [
+        "SUPLEMENTO"
+      ],
+      "statement_md": "Veículos autônomos já estão sendo testados e, em breve, será possível parar na porta de embarque de um aeroporto e enviar o carro de forma autônoma para um estacionamento. Prova disso é o fato de as empresas Mercedes-Benz e Bosch já receberem autorização da KBA, uma espécie de federação automobilística da Alemanha, para o uso de um sistema autônomo de estacionamento no aeroporto de Stuttgart.\n\nSabe-se que sistemas autônomos como esse precisam trabalhar com distâncias calculadas entre o veículo e os pontos de referência em um sistema de coordenadas.\n\nSuponha que, para um sistema de estacionamento autônomo, três antenas localizadas em regiões próximas emitam sinais para um veículo e, com isso, forneçam a distância entre as antenas e o veículo. Considerando que as antenas estão localizadas nos pontos 𝐴(2,1), 𝐵(7,6) e\n𝐶(10, −3), pode-se afirmar que a posição 𝑃 de um veículo autônomo que estivesse, simultaneamente, à mesma distância das três antenas seria:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑃(6,1)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑃(6,2)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑃(7,1)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑃(8,0)"
+        },
+        {
+          "key": "E",
+          "text_md": "𝑃(8,3)"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Queremos o centro da circunferência que passa pelos pontos A, B e C.\nO centro da circunferência circunscrita é o ponto de encontro das mediatrizes, portanto, basta calcular a mediatriz de AB e de AC. A mediatriz de um segmento é a perpendicular que passa pelo ponto médio deste segmento.\nMediatriz de AB: reta perpendicular a AB que passa pelo ponto médio do segmento AB.\n𝐴+𝐵 (2,1)+(7,6) 9 7 ∆𝑦 6−1\n𝑃𝑚é𝑑𝑖𝑜(𝐴𝐵) = = = ( , ) e 𝑚\n2 2 2 2 𝐴𝐵 = = = 1 ⇒ 𝑚 = −1\n∆𝑥 7−2 ⊥𝐴𝐵\n7 9\n𝑦 − = (−1) (𝑥 − ) ⇒ 𝑦 = −𝑥 + 8 2 2\nMediatriz de AC: reta perpendicular a AC que passa pelo ponto médio do segmento AC.\n𝐴+𝐶 (2,1)+(10,−3) ∆𝑦 −3−1 1\n𝑃𝑚é𝑑𝑖𝑜(𝐴𝐶) = = = (6, −1) e 𝑚𝐴𝐵 = = = −  ⇒ 𝑚 = 2 2 2 ∆𝑥 10−2 2 ⊥𝐴𝐶\n𝑦 + 1 = 2(𝑥 − 6) ⇒ 𝑦 = 2𝑥 − 13\nIgualando: −𝑥 + 8 = 2𝑥 − 13 ⇒ 𝑥 = 7, 𝑦 = 1 ⇒ 𝑃(7,1)"
+    },
+    {
+      "external_code": "INTELI-2025-Q58",
+      "chapter_code": "CAP 13",
+      "block_number": 4,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n3\n√2𝑥 − 4 + √2024𝑥 − 2023 = √−𝑥2 + 3𝑥 − 2\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação.\n\nSendo assim, o que podemos afirmar sobre esta equação?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Não existe solução real."
+        },
+        {
+          "key": "B",
+          "text_md": "Existe exatamente uma solução real."
+        },
+        {
+          "key": "C",
+          "text_md": "Existem exatamente duas soluções reais."
+        },
+        {
+          "key": "D",
+          "text_md": "Existem exatamente seis soluções reais."
+        },
+        {
+          "key": "E",
+          "text_md": "Existem infinitas soluções reais."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Condição de existência: 2𝑥 − 4 ≥ 0 ⇒ 𝑥 ≥ 2\n−𝑥2 + 3𝑥 − 2 ≥ 0 ⇒ −(𝑥 − 1)(𝑥 − 2) ≥ 0 ⇒ 1 ≤ 𝑥 ≤ 2\nAssim, se existir solução real a única possível seria 𝑥 = 2. Testando 3 0 + √2025 = 0\nLogo, não existe solução real."
     }
   ]
 }

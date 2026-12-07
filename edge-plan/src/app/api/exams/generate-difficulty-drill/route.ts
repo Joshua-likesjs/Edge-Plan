@@ -32,9 +32,11 @@ export async function POST(req: NextRequest) {
   // 1. Tópicos ativos (mastery_streak < 3), do maior sangramento para o menor.
   const { data: activeTopics, error: utdError } = await supabase
     .from('user_topic_difficulties')
-    .select('topic_tag, error_count, attempt_count, mastery_streak')
+    .select('topic_tag, mastery_streak')
+    .eq('user_id', 'anonymous')
+    .eq('is_active', true)
     .lt('mastery_streak', 3)
-    .order('error_count', { ascending: false })
+    .order('last_seen_at', { ascending: false })
     .limit(5);
 
   if (utdError) {
@@ -143,8 +145,8 @@ export async function POST(req: NextRequest) {
   }
 
   // 6. Questões vinculadas ao drill, em escada crescente de dificuldade.
-  const rank = { facil: 0, medio: 1, dificil: 2, muito_dificil: 3 } as const;
-  selected.sort((a, b) => rank[a.difficulty_tag ?? 'medio'] - rank[b.difficulty_tag ?? 'medio']);
+  const rank = { facil: 0, media: 1, dificil: 2, extra_dificil: 3 } as const;
+  selected.sort((a, b) => rank[a.difficulty_tag ?? 'media'] - rank[b.difficulty_tag ?? 'media']);
 
   const inserts = selected.map((q, i) => ({
     external_code: `${slug.toUpperCase()}-Q${String(i + 1).padStart(2, '0')}`,

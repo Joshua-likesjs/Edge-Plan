@@ -7,218 +7,183 @@
   "duration_minutes": 90,
   "questions": [
     {
-      "external_code": "INTELI-2022-1-S1-Q17",
+      "external_code": "INTELI-2022-1-Q18",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "Insatisfeito com a velocidade de sua internet, um cliente realiza um teste on-line para detectar seu valor atual e verifica que está 20% abaixo do valor contratado. Ao ligar para o serviço de atendimento ao consumidor, o atendente promete que aumentará a velocidade atual em 40% a fim de que o cliente fique satisfeito. Ao realizar novamente o teste, ele obteve o seguinte resultado:\n\nCom base nessas informações, é correto afirmar que a velocidade de internet contratada pelo cliente era de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "32 Mbps."
+        },
+        {
+          "key": "B",
+          "text_md": "40 Mbps."
+        },
+        {
+          "key": "C",
+          "text_md": "42 Mbps."
+        },
+        {
+          "key": "D",
+          "text_md": "48 Mbps."
+        },
+        {
+          "key": "E",
+          "text_md": "50 Mbps."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q16",
       "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 2"
       ],
-      "statement_md": "Uma estudante de algoritmos precisa escrever um programa que, ao receber quatro valores distintos, identifique o maior valor numérico entre os quatro dados. Para isso, ela deverá fazer comparações entre dois valores por vez. Após cada comparação, é possível saber qual é o maior e qual é o menor dos dois valores comparados.\n\nPara garantir que o sistema dela sempre retorne corretamente ao maior valor, o mínimo de comparações necessárias corresponde a",
+      "statement_md": "O valor do ingresso na área VIP é R$ 800,00, enquanto o valor na pista é R$ 400,00. Dentro da área VIP serão permitidas no máximo 3 pessoas por metro quadrado e fora da área VIP\n4 pessoas. Qual seria a arrecadação máxima do evento?\n\nObs.: Considere 𝜋 = 3,14",
       "options": [
         {
           "key": "A",
-          "text_md": "2."
+          "text_md": "R$ 14.325.500"
         },
         {
           "key": "B",
-          "text_md": "3."
+          "text_md": "R$ 15.550.000"
         },
         {
           "key": "C",
-          "text_md": "4."
+          "text_md": "R$17.640.000"
         },
         {
           "key": "D",
-          "text_md": "6."
+          "text_md": "R$ 18.750.000"
         },
         {
           "key": "E",
-          "text_md": "24."
+          "text_md": "R$ 19.140.000"
         }
       ],
-      "correct_option": "B",
-      "solution_md": "PágPáingiana 1 384"
+      "correct_option": "E",
+      "solution_md": "Solução: Tamanho da área disponível: 𝐴 = 100 × 100 = 10.000 m2\nÁrea VIP: 𝜋𝑅2 3,14 ×502\n𝐴𝑉𝐼𝑃 = = = 3.925 m2 2 2\nÁrea pista: 𝐴𝑝 = 10.000 − 3.925 = 6.075 m2\nMáximo de pessoas na área VIP: 𝑃𝑉𝐼𝑃 = 3 × 𝐴𝑉𝐼𝑃 = 3 × 3.925 = 11.755 m2\nMáximo de pessoas na pista: 𝑃𝑝 = 4 × 𝐴𝑝 = 4 × 6.075 = 24.300 m2\nArrecadação na área VIP: 𝑅𝑉𝐼𝑃 = 800 × 11.755 = R$ 9.420.000\nArrecadação na pista: 𝑅𝑝 = 400 × 24.300 = R$ 9.720.000\nArrecadação total:  R$ 9.420.000 + R$ 9.720.000 = R$ 19.140.000"
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q15",
+      "external_code": "INTELI-2025-Q15",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 13"
+      ],
+      "statement_md": "Em um investimento, Pedro aplicou uma certa quantia em dois tipos de investimentos diferentes: um que rende juros simples e outro que rende juros compostos. Após dois anos, ele recebeu um montante R$ 10.000,00.\n\nO investimento que rende juros simples gerou um montante R$ 500,00 acima do montante gerado pelos juros compostos.\n\nSabendo que a taxa de juros simples é de 𝟓% ao ano e a taxa de juros compostos é\nde 𝟒% ao ano, determine, aproximadamente, o módulo da diferença entre os valores investidos em cada tipo de investimento.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "R$ 500"
+        },
+        {
+          "key": "B",
+          "text_md": "R$ 463"
+        },
+        {
+          "key": "C",
+          "text_md": "R$ 415"
+        },
+        {
+          "key": "D",
+          "text_md": "R$ 381"
+        },
+        {
+          "key": "E",
+          "text_md": "R$ 327"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução:  Seja 𝑥 montante final aplicado em juros simples e 𝑦 o montante final aplicado em juros compostos.\n𝑥 + 𝑦 = 10.000\n{ ⇒ 𝑥 = 5.250  e   𝑦 = 4.750\n𝑥 − 𝑦 = 500\nLembrando que estes são os montantes finais, vamos determinar os valores investidos.\n5250\n𝑀𝑠𝑖𝑚𝑝𝑙𝑒𝑠 = 𝐶 ∙ (1 + 𝑖% × 𝑡) ⇒ 5.250 = 𝐶𝑠 ∙ (1 + 0,05 × 2) ⇒ 𝐶𝑠 = = R$ 4.772,72 1,10 4.750\n𝑀𝑐𝑜𝑚𝑝𝑜𝑠𝑡𝑜𝑠 = 𝐶 ∙ (1 + 𝑖%)𝑡 ⇒ 4.750 = 𝐶𝐶 ∙ (1 + 0,04)2 ⇒ 𝐶𝑠 = = R$ 4.391,64 1,0816\nAssim, a diferença entre valores investidos será\n4772,72 − 4391,64 = 381,08\nUm evento ao ar livre será realizado em uma área disponível de formato quadrado com 100 metros de lado. A região mais próxima do palco será destinada à área VIP, que é uma área semicircular com raio de 50 metros. O restante da área será a “pista”."
+    },
+    {
+      "external_code": "INTELI-2024-Q51",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 3",
+        "CAP 14"
+      ],
+      "statement_md": "A função 𝑓(𝑡) = 𝐴 ∙ sen(𝜔𝑡) + 𝐵 ∙ cos(𝜔𝑡) é frequentemente utilizada para modelar fenômenos oscilatórios, sendo um importante modelo para propagação de sinais sonoros. Esta mesma função pode ser reescrita no formato 𝑓(𝑡) = 𝐶 ∙ cos(𝜔𝑡 + 𝜑0).\n\nImagine um alto-falante reproduzindo um sinal sonoro de acordo com esta última função. Nesse caso, a constante C determina a amplitude da onda, a constante 𝜔 controla a frequência, e o deslocamento de fase 𝜑0 ajusta o início da saída da onda sonora, sendo essencial para sincronizar o som reproduzido com outras fontes.\n\nUma empresa de tecnologia, responsável pela instalação de alto-falantes numa faculdade, utilizou o seguinte modelo de propagação de som 𝑓(𝑡) = sen𝑡 + cos𝑡. Porém, ao tentar escrever no segundo formato, um funcionário da mesma empresa escreveu a função da seguinte forma 𝑓(𝑡) = cos(2𝑡), sendo esta função diferente da apresentada anteriormente.\n\nPara quantos valores de 𝑡, considerando 𝑡 𝜖 [0,2𝜋[, ambos os funcionários encontrarão o mesmo resultado?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1"
+        },
+        {
+          "key": "B",
+          "text_md": "2"
+        },
+        {
+          "key": "C",
+          "text_md": "3"
+        },
+        {
+          "key": "D",
+          "text_md": "4"
+        },
+        {
+          "key": "E",
+          "text_md": "5"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: Usando a fórmula do arco duplo:  sen𝑡 + cos𝑡 = cos(2𝑡)\nElevando ao quadrado (usando a relação fundamental e sen(2𝑡) = 2 ∙ sen𝑡 ∙ cos𝑡) 1 + sen(2𝑡) = cos2(2𝑡) = 1 − sen2(2𝑡) ⟹ sen(2𝑡) = 0 ou sen(2𝑡) = −1 ⇒\n𝑡 𝜖 [0,2𝜋[ ⇒ 2𝑡 𝜖 [0,4𝜋[\n3𝜋 7𝜋 𝜋 3𝜋 3𝜋 7𝜋\n2𝑡 ∈ [0, 𝜋, , 2𝜋, 3𝜋, ] ⇒ 𝑡 ∈ [0, , , 𝜋, , ] 2 2 2 4 2 4\nComo elevamos ao quadrado temos que testar todas as raízes\n𝑡 = 0:   0 + 1 = 1  (ok)\n𝜋\n𝑡 = :   1 + 0 = −1  (absurdo) 2"
+    },
+    {
+      "external_code": "INTELI-2025-Q17",
       "chapter_code": "CAP 1",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 1",
         "CAP 8",
-        "CAP 11"
+        "CAP 13"
       ],
-      "statement_md": "Phishing é uma técnica fortemente utilizada para enganar usuários, cuja intenção é obter informações confidenciais, como CPF, senhas e números de cartões. Um esquema bastante comum consiste em registrar sites com domínios parecidos aos originais e, neles, é feita a alteração de uma letra ou a adição de um caractere. Diante desses sites maliciosos, as pessoas acreditam acessar os domínios corretos, porém a eles são enviados milhares de e-mails com links.\n\nComo a interface dos sites falsos é muito parecida com a dos domínios originais, o usuário acredita na idoneidade da plataforma, porém todas as informações registradas por ele são enviadas para um computador que armazenará e disponibilizará essas informações a terceiros. Portanto, para adicionar segurança e proteção aos seus usuários, é natural que provedores de e-mail se organizem de modo a detectar automaticamente mensagens relacionadas a esquemas de phishing como spam.\n\nConsidere que os provedores tenham 98% de probabilidade de detectar um e-mail malicioso antes de ele chegar ao usuário e que, se esse e-mail conseguir contornar a proteção do provedor, a chance de o usuário abri-lo e divulgar suas informações pessoais seja de 90%. Dessa forma, pode-se afirmar que a probabilidade de o usuário receber um e-mail de phishing, sem este ser detectado como spam, e divulgar suas informações pessoais é de",
+      "statement_md": "Venture Capital (VC), também conhecido como capital de risco, é uma forma de investimento de alto risco em que fundos formados por investidores aportam um capital para empresas, usualmente startups em início de operação, com pouco ou até mesmo nenhum faturamento. Devido ao alto risco das startups não terem sucesso, os fundos de\nVC trabalham com uma estratégia de pulverização dos investimentos, ou seja, eles aportam quantias em diversas empresas em formação, analisando que o sucesso de uma delas pode compensar o fracasso de outras, garantindo assim um investimento global com altos retornos.\n\nUm fundo de VC desenvolveu uma metodologia de análise de probabilidade de sucesso de novas startups após um certo tempo, baseada em indicadores financeiros, apetite do mercado para a inovação proposta, experiência dos fundadores e outros fatores estratégicos. Este fundo está analisando o investimento em três startups promissoras. A\nstartup A teve uma probabilidade de sucesso avaliada em 30%, enquanto a startup B teve uma probabilidade de sucesso avaliada em 50% e a C, em 60%.\n\nConsiderando que o sucesso, ou fracasso, de uma startup não influência em outra, qual a probabilidade de nenhuma das três startups ser bem-sucedida?",
       "options": [
         {
           "key": "A",
-          "text_md": "1,8%."
+          "text_md": "28%"
         },
         {
           "key": "B",
-          "text_md": "2%."
+          "text_md": "14%"
         },
         {
           "key": "C",
-          "text_md": "2,22%."
+          "text_md": "100%"
         },
         {
           "key": "D",
-          "text_md": "88,2%."
+          "text_md": "12%"
         },
         {
           "key": "E",
-          "text_md": "92%."
+          "text_md": "24%"
         }
       ],
-      "correct_option": "A",
-      "solution_md": null
+      "correct_option": "B",
+      "solution_md": "Solução: Vamos calcular a probabilidade de fracasso (complementar de sucesso)\n𝑃(𝐴𝑐) = 1 − 𝑃(𝐴)\n𝑃(𝐴) = 30% ⇒ 𝑃(𝐴𝐶) = 70%\n𝑃(𝐵) = 50% ⇒ 𝑃(𝐵𝑐) = 50%\n𝑃(𝐶) = 60% ⇒ 𝑃(𝐶𝑐) = 40%\nEntão, a probabilidade de nenhuma delas ser bem-sucedida é, 70% × 50% × 40% = 14%"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q03",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1"
-      ],
-      "statement_md": "Um estabelecimento de ensino oferece a seus alunos três opções de curso: robótica (R), desenvolvedor de games (DG) e multimídia (M). Ao se matricular, o aluno deve optar por uma, duas ou pelas três opções disponíveis. A\nquantidade de alunos matriculados está indicada neste quadro:\n\nOpções de curso Quantidade de alunos\nR 46\n\nDG 69\nM 46\n\nR e DG 19\nDG e M 18\nM e R 16\n\nR, DG e M 12\n\nDessa forma, os alunos, ao se matricularem, além das opções escolhidas, devem informar o gênero com o qual se identificam, por exemplo, neutro, masculino ou feminino. No quadro a seguir, está indicada a porcentagem de alunos desse estabelecimento conforme o gênero com o qual se identificam:\n\nGênero Porcentagem\nNeutro 5%\n\nMasculino 60%\nFeminino 35%\n\nNesse estabelecimento, pode-se afirmar que a quantidade de alunos que informou se identificar com o gênero feminino corresponde a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "120."
-        },
-        {
-          "key": "B",
-          "text_md": "72."
-        },
-        {
-          "key": "C",
-          "text_md": "70."
-        },
-        {
-          "key": "D",
-          "text_md": "42."
-        },
-        {
-          "key": "E",
-          "text_md": "6."
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": "PágPiángain 3a | 5"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q14",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1",
-        "CAP 11",
-        "CAP 2"
-      ],
-      "statement_md": "Uma grande integralização entre o campo estatístico e o machine learning é a criação de bibliotecas, como a scikit-learn, para Python, que possibilita algoritmos capazes de realizar a regressão linear. Ou seja, são criados códigos que quantificam e interpretam uma relação existente entre uma ou mais variáveis dependentes com uma variável independente.\n\nPara precificar terrenos de um condomínio particular que será construído, utilizou-se uma modelagem matemática por meio da regressão linear de valores referentes aos preços a partir do preço por metro quadrado da região. O gráfico expressa o preço futuro f(x) do terreno, em reais, em função de sua metragem, x, em metros quadrados, representada por f (x) = 1 400x – 14 000.\n\nNo escritório de vendas do referido condomínio, está catalogado um terreno com 300 m² cujo preço para venda atual é\nde R$ 350 000,00. Fazendo uma estimativa a partir da função obtida pela regressão linear, o preço desse terreno terá\numa variação percentual igual a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "+ 24% em relação à precificação catalogada."
-        },
-        {
-          "key": "B",
-          "text_md": "+ 20% em relação à precificação catalogada."
-        },
-        {
-          "key": "C",
-          "text_md": "+ 16% em relação à precificação catalogada."
-        },
-        {
-          "key": "D",
-          "text_md": "– 20% em relação à precificação catalogada."
-        },
-        {
-          "key": "E",
-          "text_md": "– 24% em relação à precificação catalogada."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2024-Q26",
-      "chapter_code": "CAP 2",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 2",
-        "CAP 7",
-        "CAP 9"
-      ],
-      "statement_md": "Os mecanismos de busca estão cada vez mais rápidos e precisos. São algoritmos que, por meio de engenharias sofisticadas, rastreiam páginas Web e as indexam a grandes bases de dados.\nQuando solicitados, a partir de algum termo ou palavra-chave de busca, ranqueiam certo número delas. Para que os mecanismos sejam ágeis, os dados na base precisam estar ordenados por critérios definidos pelo desenvolvedor.\n\nExistem vários métodos de ordenação que se diferenciam pela rapidez, ou pela robustez, ou pelo uso de memória etc. Diante dessas informações, suponha que um mecanismo de busca, ao realizar a ordenação de uma quantidade 𝑛 de elementos, consiga realizar 𝑛2 operações no pior caso, e 𝑛 · 𝑙𝑜𝑔𝑛 operações no melhor caso.\n\nEm uma lista com 1.000.000 de elementos, a razão entre a quantidade de operações no pior caso e a quantidade de operações no melhor caso é um número:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "igual a 10"
-        },
-        {
-          "key": "B",
-          "text_md": "igual a 105"
-        },
-        {
-          "key": "C",
-          "text_md": "entre 104 e 105"
-        },
-        {
-          "key": "D",
-          "text_md": "entre 105 e 106"
-        },
-        {
-          "key": "E",
-          "text_md": "entre 106 e 107"
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": "Solução: No pior caso, a quantidade de operações será: (106)2 = 1012\nNo melhor caso, a quantidade de operações será: 106 ∙ 𝑙𝑜𝑔106  =  106 ∙ 6 ∙ 𝑙𝑜𝑔10 =  6 ∙ 106 1012 106\nRazão: 𝑟 = ≅ 1,67 ∙ 105 ⇒ 105 < 𝑟 < 106.\n6∙106 =\n6"
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q09",
-      "chapter_code": "CAP 3",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 3",
-        "CAP 8"
-      ],
-      "statement_md": "Uma jovem investidora, pensando em expandir seus negócios, decide estudar um pouco sobre criptomoedas. Essas moedas digitais são compradas e vendidas em todo o mundo por meio de um sistema eletrônico, no entanto seus valores são muito oscilantes ao longo do dia.\nPensando nisso, a investidora decidiu analisar os valores máximos atingidos por uma criptomoeda a cada duas horas ao longo de um dia.\n\nHora 2 4 6 8 10 12 14 16 18 20 22 24\nValor máximo da\n\ncriptomoeda em reais (R$) 6,68 6,62 6,55 6,54 6,62 6,66 6,74 6,65 6,86 6,94 6,92 6,98\n\nDiante dessas informações, a mediana dos valores máximos da criptomoeda apresentados nessa tabela corresponde a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "R$ 6,62."
-        },
-        {
-          "key": "B",
-          "text_md": "R$ 6,66."
-        },
-        {
-          "key": "C",
-          "text_md": "R$ 6,67."
-        },
-        {
-          "key": "D",
-          "text_md": "R$ 6,70."
-        },
-        {
-          "key": "E",
-          "text_md": "R$ 6,73."
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q22",
+      "external_code": "INTELI-2022-1-Q22",
       "chapter_code": "CAP 3",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -252,7 +217,7 @@
       "solution_md": "PáPgáigninaa  2443"
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q05",
+      "external_code": "INTELI-2022-2-Q05",
       "chapter_code": "CAP 3",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -285,221 +250,501 @@
         }
       ],
       "correct_option": "D",
-      "solution_md": null
+      "solution_md": "No próprio gráfico, encontram-se os dados relativos às velocidades de download na tecnologia 5G nas barras de cor vermelha. Calculando a média aritmética dos valores obtidos, tem-se o seguinte: 50,9+79,2,+102+133,5+142,8 +150,7 +171,5 +178,1+210,2+ 215,7+312,7+ 414,2 x =\n12 2160 x  =180 12"
     },
     {
-      "external_code": "INTELI-2025-Q52",
-      "chapter_code": "CAP 8",
-      "block_number": 2,
-      "difficulty_tag": "medio",
+      "external_code": "INTELI-2024-Q04",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
       "tags": [
-        "CAP 8"
+        "CAP 3",
+        "CAP 4",
+        "CAP 13"
       ],
-      "statement_md": "Você submeteu uma nova mensagem ao algoritmo de análise e recebeu um resultado positivo. Qual é a probabilidade de a mensagem ser spam?",
+      "statement_md": "Uma empresa de desenvolvimento de aplicativos mobile realizou uma pesquisa survey com o intuito de observar os tipos de aplicativos mais recorrentes nos celulares domésticos. Dessa forma, a partir dos dados coletados, foram obtidas as seguintes informações:\n\n• 120 participantes utilizam aplicativos de redes sociais; • 80 participantes utilizam aplicativos de jogos; • 60 participantes utilizam aplicativos de produção profissional; • 40 participantes utilizam aplicativos tanto de redes sociais quanto de jogos; • 30 participantes utilizam aplicativos tanto de redes sociais quanto de produção profissional; • 20 participantes utilizam aplicativos tanto de jogos quanto de produção profissional; • 10 participantes utilizam os três tipos de aplicativos.\n\nCom base nas respostas apresentadas, pode-se afirmar que o número de participantes que utilizou apenas um tipo de aplicativo corresponde a:",
       "options": [
         {
           "key": "A",
-          "text_md": "0,29"
+          "text_md": "110"
         },
         {
           "key": "B",
-          "text_md": "0,33"
+          "text_md": "160"
         },
         {
           "key": "C",
-          "text_md": "0,37"
+          "text_md": "180"
         },
         {
           "key": "D",
-          "text_md": "0,41"
+          "text_md": "240"
         },
         {
           "key": "E",
-          "text_md": "0,45"
+          "text_md": "360"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Seja A o conjunto das pessoas que utilizam aplicativos de redes sociais, B conjunto das pessoas que utilizam aplicativo de jogos e C conjunto das pessoas que utilizam aplicativos para produção profissional\nO Diagrama de Venn abaixo representa todas as informações do problema: Logo, o número de pessoas que utilizam apenas um dos aplicativos é: 60 +  30 +  20 = 110."
+    },
+    {
+      "external_code": "INTELI-2025-Q18",
+      "chapter_code": "CAP 7",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Em computação, é muito comum desenvolver soluções baseadas em números binários.\nOs circuitos digitais são construídos utilizando essa base numérica, mas as aplicações vão muito além, cobrindo casos como redes neurais, manipulação de bits e criptografia.\nParticularmente em criptografia, uma aplicação de números binários é na chamada cifra de chave única ou cifra de uso único, uma técnica de criptografia que é considerada inquebrável. Nessa técnica, as chaves são usadas apenas uma vez e precisam ser descartadas logo em seguida.\n\nPara desenvolver o algoritmo da cifra de chave única, é utilizado um operador chamado 𝑿𝑶𝑹, também conhecido por ou exclusivo. Esse operador é usado para combinar dois valores binários com mesmo número de algarismos. Para cada algarismo, o resultado da operação é 0 se eles forem iguais entre si, e 1 se forem diferentes entre si. Ou seja:\n\n1 𝑋𝑂𝑅 0 =  1 1 𝑋𝑂𝑅 1 =  0 0 𝑋𝑂𝑅 1 =  1 0 𝑋𝑂𝑅 0 =  0\n\nUma empresa de segurança cibernética usa o algoritmo de cifra de chave única para criptografar imagens sensíveis. Uma imagem de teste, convertida em um número binário, possui valor 𝑨 =  𝟏𝟎𝟎𝟏𝟏. A chave usada para o teste foi 𝑩 =  𝟎𝟎𝟏𝟏𝟏.\n\nSabendo desses valores, qual é o resultado da operação 𝑨 𝑿𝑶𝑹 𝑩?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "00111"
+        },
+        {
+          "key": "B",
+          "text_md": "10011"
+        },
+        {
+          "key": "C",
+          "text_md": "11100"
+        },
+        {
+          "key": "D",
+          "text_md": "10100"
+        },
+        {
+          "key": "E",
+          "text_md": "10101"
         }
       ],
       "correct_option": "D",
-      "solution_md": "Solução: 𝑃(+ | 𝑠𝑝𝑎𝑚) × 𝑃(spam)\n𝑃(spam | +) = =\n𝑃(+) 80% × 15% 80 × 15\n𝑃(spam | +) = = ≅ 0,41 80% × 15% + 20% × (100 − 15)% 80 × 15 + 20 × 85"
+      "solution_md": "Solução: Comparando algarismo a algarismo vemos que, o segundo, o quarto e o quinto algarismos são iguais, enquanto o primeiro e terceiro diferentes.\nLembrando que para algarismos iguais o operador 𝑋𝑂𝑅 retorna 0, e para diferentes retorna 1 a sequência será: 10100"
     },
     {
-      "external_code": "INTELI-2024-Q06",
-      "chapter_code": "CAP 9",
+      "external_code": "INTELI-2025-Q19",
+      "chapter_code": "CAP 8",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
-        "CAP 9"
+        "CAP 8"
       ],
-      "statement_md": "Para liberar espaço em seu smartphone, um usuário decide contratar um serviço de armazenamento em nuvem. O serviço a ser contratado deverá comportar 16.384 fotos e 2.048 vídeos, considerando que cada foto possui um tamanho médio de 4 MB e cada vídeo possui um tamanho médio de 16 MB. Sabendo-se que 1 GB = 210 MB, o serviço de armazenamento em nuvem contratado deverá ter, pelo menos:",
+      "statement_md": "Diversos jogos modernos utilizam uma geração de mapas de forma procedural. Essa técnica envolve a construção de mapas aleatórios, de forma a incrementar a experiência de quem estiver jogando, possibilitando assim uma característica importantíssima na indústria, que é a \"rejogabilidade\".\n\nPara se criar mapas e dados aleatórios em um software, são desenvolvidos algoritmos que utilizam diversas propriedades de números naturais. Uma empresa de jogos está se preparando para lançar o próximo jogo de uma importante franquia.\n\nA sua equipe decidiu desenvolver um novo algoritmo para criar os seus mapas, que calcula a área do mapa a partir de uma função 𝑓(𝑥) = 2𝑥 − 1, onde 𝑥 é o número de divisores positivos da quantidade de experiência que o personagem do jogador possui no momento em que o mapa é carregado.\n\nEm um teste, um personagem possuía uma experiência total de 𝟖𝟒𝟎. Quando o mapa for carregado, qual será o valor da área do mapa?",
       "options": [
         {
           "key": "A",
-          "text_md": "18 GB"
+          "text_md": "7"
         },
         {
           "key": "B",
-          "text_md": "42 GB"
+          "text_md": "11"
         },
         {
           "key": "C",
-          "text_md": "96 GB"
+          "text_md": "19"
         },
         {
           "key": "D",
-          "text_md": "128 GB"
+          "text_md": "63"
         },
         {
           "key": "E",
-          "text_md": "264 GB"
+          "text_md": "1679"
         }
       ],
-      "correct_option": "C",
-      "solution_md": "Solução: Para facilitar as contas, note que o número de fotos e vídeos é uma potência de 2: • Fotos: 16.384 = 214 ⇒ Tamanho: 214 × 22 = 216 MB\n• Vídeos: 2.048 = 211 ⇒ Tamanho: 211 × 24 = 215 MB\nSomando: 216 + 215 (216 + 215) MB = (\n210 ) GB = (26 + 25) GB = 96 GB"
+      "correct_option": "D",
+      "solution_md": "Solução: Seja 𝛼\n𝑛 = 𝑝 1 𝛼 𝛼\n1 ∙ 𝑝 2 2 ∙ … ∙ 𝑝 𝑘\n𝑘  a fatoração em primos de um natural 𝑛 > 1, seu número de divisores é dado por,\n𝑑(𝑛) = (1 + 𝛼1)(1 + 𝛼2) … (1 + 𝛼𝑘) ⇒\nFatorando 840 = 23 × 3 × 5 × 7, logo\n𝑑(840) = 4 × 2 × 2 × 2 = 32\nAssim, 𝑓(𝑥) = 2 × 32 − 1 = 63."
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q20",
-      "chapter_code": "CAP 9",
+      "external_code": "INTELI-2024-Q15",
+      "chapter_code": "CAP 7",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
-        "CAP 9",
-        "CAP 2",
-        "CAP 6"
+        "CAP 7",
+        "CAP 13",
+        "CAP 1"
       ],
-      "statement_md": "É no disco rígido que fica armazenada a maioria dos arquivos usados em um computador. Atualmente, os discos rígidos podem ser de duas tecnologias, chamadas HDD e SSD. Leia, a seguir, um pequeno texto sobre as diferenças entre elas.\n\nQual é a diferença entre SSD e HDD?\n\nSSDs são dispositivos de armazenamento de dados mais recentes e rápidos. Assim como as\nHDDs, elas podem conter terabytes de dados, mas, ao contrário das HDDs, todos os dados em uma SSD podem ser acessados instantaneamente. Isso significa que, com uma SSD, você pode carregar arquivos grandes em segundos em vez de minutos.\n(...)\nEm uma HDD típica, a cópia de um arquivo grande, como um filme ou um projeto de design gráfico, é feita a uma taxa relativamente comum de 15 MB/s. Uma SSD SATA pode copiar o mesmo arquivo a 500 MB/s, enquanto uma SSD NVMe mais recente atinge velocidades de 3.500 MB/s, ou seja, 3,5 GB por segundo.\n\nDisponível em :https://www.avg.com/pt/signal/ssd-hdd-which-is-best. Acesso em 22 ago. 2022 (Adaptado).\n\nBeatriz tinha em seu laptop um HDD. Com essa tecnologia mais antiga, ela fez a cópia de determinado arquivo em 4 minutos. Contudo, buscando maiores velocidades, ela fará a substituição de seu HDD por um SSD SATA.\n\nPara fazer a cópia desse mesmo arquivo, utilizando o novo dispositivo de armazenamento de dados e considerando as velocidades médias apresentadas no texto, o tempo esperado será de, aproximadamente,",
+      "statement_md": "Para guardar seus ativos digitais numa carteira digital, um usuário optou por fazer a segurança com palavras-chave. Esse tipo de segurança consistia em 20 palavras distintas que deveriam ser digitadas em determinada ordem para ter acesso ao conteúdo da carteira.\n\nDessa forma, esse usuário anotou as 20 palavras arbitrariamente em um papel, fotografou-o e guardou essa foto em seu e-mail. Entretanto, por segurança, ele mudou a ordem das palavras ao colocá-las no papel.\n\nCom base nessas informações, suponha que uma quadrilha de cibercriminosos consiga acesso à\nfotografia do usuário e que seja capaz de inserir cada ordem na carteira em 1 segundo. Diante disso, pode-se afirmar que a quadrilha conseguirá acessar a carteira após inserir:",
       "options": [
         {
           "key": "A",
-          "text_md": "1 segundo."
+          "text_md": "20! ordens distintas, o que é inviável de ser feito em um mês."
         },
         {
           "key": "B",
-          "text_md": "7 segundos."
+          "text_md": "20! ordens distintas, o que é viável de ser feito em um mês."
         },
         {
           "key": "C",
-          "text_md": "12 segundos."
+          "text_md": "400 ordens distintas, o que é viável de ser feito em um mês."
         },
         {
           "key": "D",
-          "text_md": "15 minutos."
+          "text_md": "2020 ordens distintas, o que é inviável de ser feito em um mês."
         },
         {
           "key": "E",
-          "text_md": "133 minutos."
+          "text_md": "2020 ordens distintas, o que é viável de ser feito em um mês."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Ele deve testar todas as 20! permutações.\nEstimando o a ordem de grandeza: 20! = 20 × 19 × … × 10 × 9! > 1011 × 9! = 362.880 × 1011 ≅ 3600 × 1013  𝑠 = 1013 h tempo muito superior a um mês: 24 × 30 = 720 h"
+    },
+    {
+      "external_code": "INTELI-2024-Q01",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 8",
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Após cadastrar todos os estudantes de uma nova turma do Inteli, o administrador do sistema precisa gerar aleatoriamente senhas provisórias para cada um deles. Estas senhas podem ter quatro ou cinco dígitos e para gerá-las ele procede da seguinte forma:\n\n● Considera-se a data de aniversário do estudante na forma DDMM, isto é, dia de nascimento com dois dígitos e mês de nascimento com dois dígitos.\n\n● Considera-se o número DDMM como 𝑥 e, então, a senha é dada pela função:\n\n𝑆(𝑥) = 2020 + 4𝑥,\n\nsendo 2020 escolhido como uma homenagem ao ano de fundação do Inteli.\n\nPor exemplo: Alice nasceu em 04/10/2003. Portanto, sua senha será:\n\n2020 + 4 ∙ (0410) = 3660\n\nSabendo-se que a senha de acesso de Maíra é 8428, pode-se afirmar que a data de aniversário dela corresponde a:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "17/01"
+        },
+        {
+          "key": "B",
+          "text_md": "16/02"
+        },
+        {
+          "key": "C",
+          "text_md": "08/07"
+        },
+        {
+          "key": "D",
+          "text_md": "21/07"
+        },
+        {
+          "key": "E",
+          "text_md": "26/12"
         }
       ],
       "correct_option": "B",
+      "solution_md": "Solução: A senha de acesso é o 𝑆(𝑥), logo, 𝑆(𝑥) = 8428 ⇒ 2020 + 4𝑥 = 8428 ⇒ 𝑥 = 1602.\nEntão, a data de aniversário é 16/02."
+    },
+    {
+      "external_code": "INTELI-2022-2-Q21",
+      "chapter_code": "CAP 7",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nO metaverso, utopia futurista que busca unir os mundos real e virtual, ainda está em construção. No entanto, algumas plataformas já começaram a desenhar essa nova camada de realidade e desenvolveram universos digitais, em que é possível comprar pedaços de terra para construir casas e negócios digitais, que ficaram conhecidos como “terrenos no metaverso”.\n\nDisponível em: https://www.infomoney.com.br/guias/terrenos-no-metaverso/.\nAcesso: 16 mar. 2022.\n\nEm 2021, um terreno virtual, formado por 116 sublotes idênticos, foi comprado na Decentraland (MANA), que é uma plataforma de metaverso, em que é possível adquirir terrenos virtuais e participar de uma comunidade virtual por 618 000 MANA. Considerando que 1 MANA é vendida a R$ 11,60 e que cada dólar é vendido a R$ 5,15, o valor pago nessa negociação, em dólares, por cada sublote, foi de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2 365,26."
+        },
+        {
+          "key": "B",
+          "text_md": "12 000,00."
+        },
+        {
+          "key": "C",
+          "text_md": "27 437,07."
+        },
+        {
+          "key": "D",
+          "text_md": "61 800,00."
+        },
+        {
+          "key": "E",
+          "text_md": "1 392 000,00."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Para calcular o valor de cada sublote, é preciso, inicialmente, converter o valor da venda do terreno em MANA para reais: 618 000 × 11,60 = 7 168 800 reais\nEm seguida, é necessário realizar-se a conversão do valor em reais para dólares: 7 168 800 ÷ 5,15 = 1 392 000 dólares\nEsse valor calculado corresponde ao valor da venda do terreno em dólares. Para finalizar, basta dividir o valor em dólares pela quantidade de sublotes: 1 392 000 ÷ 116 = 12 000 dólares cada sublote"
+    },
+    {
+      "external_code": "INTELI-2025-Q48",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "extra_dificil",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Um dos modelos mais comuns utilizados em Aprendizado de Máquina, chamado Naive\nBayes, envolve um teorema probabilístico chamado Teorema de Bayes. Este teorema utiliza um conceito chamado probabilidade condicional, ou P(A|B), probabilidade de A\ndado B, que mede a probabilidade de um evento A acontecer, dado que um evento B\nocorreu.\n\nPor exemplo, considere as 52 cartas de um baralho de quatro naipes, composto pelas cartas Ás, 2, 3, 4, 5, 6, 7, 8, 9, 10, além das cartas figuradas Valete, Dama e Rei. Em um baralho embaralhado aleatoriamente, a probabilidade de se obter uma carta Valete é:\n\n4 1\n𝑃(valete) = =\n\n52 13\n\nPor outro lado, a probabilidade de se obter uma carta Valete, sabendo que a carta tirada é\numa carta figurada, é igual a:\n\n4 1\n𝑃(valete|figurada) = =\n\n12 3\n\nObserve que, no segundo cálculo, a população usada para calcular a probabilidade é 12, uma vez que existem 12 cartas figuradas no baralho.\n\nConsidere, por exemplo, um cenário em que você está desenvolvendo um modelo Naive\nBayes para um projeto de detecção de spam em uma caixa de mensagens de um novo aplicativo. Para isso, foi desenvolvido um algoritmo que retorna positivo, P, caso uma nova mensagem seja spam, negativo, N, caso a mensagem não seja spam, e inconclusivo, I, caso o algoritmo não consiga chegar a um resultado. Você aplicou o algoritmo em uma série de mensagens e obteve os seguintes resultados para diferentes características que a mensagem poderia ter:\n\nResultado spam não spam Total\nPositivo 80 40 120\nNegativo 10 100 110\n\nInconclusivo 10 60 70\nTotal 100 200 300\n\nVocê submete uma nova mensagem, e este retornou Negativo. Qual seria a probabilidade de a mensagem ser um spam?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,080"
+        },
+        {
+          "key": "B",
+          "text_md": "0,091"
+        },
+        {
+          "key": "C",
+          "text_md": "0,100"
+        },
+        {
+          "key": "D",
+          "text_md": "0,111"
+        },
+        {
+          "key": "E",
+          "text_md": "0,201"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Na tabela, basta se restringir a linha Negativo. Nessa linha, 10 são spam, ou seja, 1\n𝑃(𝑠𝑝𝑎𝑚| −) = ≅ 0,091 11"
+    },
+    {
+      "external_code": "INTELI-2023-Q02",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7",
+        "CAP 9"
+      ],
+      "statement_md": "Com o desenvolvimento da tecnologia, novas maneiras de fraude foram surgindo e, com isso, as instituições financeiras tiveram que se adequar para garantir mais segurança aos seus clientes. Um sistema gerador de senhas, chamado de token digital, foi criado para gerar senhas temporárias durante transações bancárias por meio da internet ou de aplicativos, em que os clientes recebem um SMS para suas transações serem validadas.\n\nDiante dessas informações, considere que o token de um aplicativo bancário gere senhas de seis dígitos, formadas pelos algarismos de 0 a 9, a cada nova transação bancária. Entretanto, para aumentar ainda mais a segurança, o token foi habilitado para não gerar senhas com 5 ou mais dígitos repetidos. Nessas condições, quantas senhas o token poderá\ngerar?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "999 450."
+        },
+        {
+          "key": "B",
+          "text_md": "999 630."
+        },
+        {
+          "key": "C",
+          "text_md": "999 900."
+        },
+        {
+          "key": "D",
+          "text_md": "999 936."
+        },
+        {
+          "key": "E",
+          "text_md": "1 000 000."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "PágiPnáag i2na | 3"
+    },
+    {
+      "external_code": "INTELI-2025-Q20",
+      "chapter_code": "CAP 13",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 13"
+      ],
+      "statement_md": "A Inteli and Energy, uma startup no setor de energia renovável, está expandindo seu negócio de instalação de painéis solares em residências e empresas. A empresa prevê que a adoção dessa tecnologia irá crescer de forma exponencial nos próximos anos, devido à\ncrescente demanda por soluções sustentáveis e incentivos governamentais.\n\nOs analistas da startup estimam que o número de clientes que adotam seus serviços pode ser modelado pela função exponencial\n\n𝑁(𝑡) = 𝑁0 ∙ 𝑒𝑘𝑡\n\nonde, 𝑁(𝑡) é o número de clientes após 𝑡 anos, 𝑁0 é o número inicial de clientes, 𝑘 é uma constante e 𝑡 é o tempo medido em anos.\n\nSabendo que, inicialmente (𝒕 = 𝟎), o número de clientes era 𝟓𝟎𝟎 e que após um ano (𝒕 = 𝟏) existiam 𝟕𝟓𝟎 clientes, determine a quantidade de clientes após o segundo ano.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "875"
+        },
+        {
+          "key": "B",
+          "text_md": "1.000"
+        },
+        {
+          "key": "C",
+          "text_md": "1.125"
+        },
+        {
+          "key": "D",
+          "text_md": "1.250"
+        },
+        {
+          "key": "E",
+          "text_md": "1.500"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Usando 𝑡 = 0: 𝑁(0) = 𝑁0 = 500\nUsando 𝑡 = 1: 3 750 = 500 ∙ 𝑒𝑘 ⇒ 𝑒𝑘 =\n2\nUsando 𝑡 = 2: 𝑁(2) = 500 ∙ 𝑒2𝑘 3 2\n= 500 ∙ ( ) = 1125 2\nObservação: O candidato poderia notar que de um ano para outro o valor subiu 50%. Como a função é exponencial, ela pode ser modelada como uma aplicação de juros compostos, ou seja, todo ano sobe o mesmo percentual. Logo, o valor final seria 750 + 50% ∙ 750 = 1125"
+    },
+    {
+      "external_code": "INTELI-2022-2-Q18",
+      "chapter_code": "CAP 17",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 17",
+        "CAP 2"
+      ],
+      "statement_md": "Uma das inovações trazidas pela tecnologia 5G é o aumento na densidade de dispositivos conectados à\nrede. Enquanto uma rede 4G original admite 10 000 dispositivos conectados por quilômetro quadrado, a rede 5G permite a conexão de 1 milhão de dispositivos na mesma área. Isso será essencial para o desenvolvimento de casas inteligentes, com centenas de dispositivos conectados simultaneamente.\n\nDe acordo com essas informações, a quantidade máxima de dispositivos conectados a uma rede 5G em um quarteirão quadrado, cujos lados medem 200 m, é de\n\n(Dado: 1 quilômetro quadrado é a área de um quadrado com lado medindo 1 000 m)",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "400 dispositivos."
+        },
+        {
+          "key": "B",
+          "text_md": "2 000 dispositivos."
+        },
+        {
+          "key": "C",
+          "text_md": "40 000 dispositivos."
+        },
+        {
+          "key": "D",
+          "text_md": "200 000 dispositivos."
+        },
+        {
+          "key": "E",
+          "text_md": "40 000 000 dispositivos."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "A área do quarteirão dado é 200 · 200 = 40 000 m2.\nA área de um quilômetro quadrado expressa em metros quadrados é 1 000 · 1 000 = 1 000 000 m2.\nObtém-se a resposta procurada, portanto, pela regra de três: 1 000 000 𝑚2  → 1 000 000 𝑑𝑖𝑠𝑝𝑜𝑠𝑖𝑡𝑖𝑣𝑜𝑠\n40 000 𝑚2  → 𝑁\nObtém-se N = 40 000 dispositivos."
+    },
+    {
+      "external_code": "INTELI-2023-Q24",
+      "chapter_code": "CAP 18",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 18"
+      ],
+      "statement_md": "A segurança cibernética (cybersecurity em inglês) deve estar presente em vários níveis em redes físicas, processamento de dados, servidores ou qualquer outro sistema informatizado, a fim de proteger ativos de uma empresa, evitar o vazamento de dados, interromper operações, entre outros. Investir em cybersecurity, portanto, é uma forma de manter uma rede ou um sistema em segurança.\n\nUma empresa de segurança cibernética disponibiliza os planos mensais premium e master. Um de seus clientes contratou 2 planos premium e 1 plano master pelo valor mensal de U$ 280,00. Outro cliente contratou 1 plano premium e 2 planos master pelo valor mensal de U$ 320,00.\n\nComo os preços mensais dos planos não são alterados de cliente para cliente, qual o valor mensal do plano master?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "U$ 80,00."
+        },
+        {
+          "key": "B",
+          "text_md": "U$ 100,00."
+        },
+        {
+          "key": "C",
+          "text_md": "U$ 120,00."
+        },
+        {
+          "key": "D",
+          "text_md": "U$ 200,00."
+        },
+        {
+          "key": "E",
+          "text_md": "U$ 300,00."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "PPáággiinnaa | 2 447"
+    },
+    {
+      "external_code": "INTELI-2022-1-Q24",
+      "chapter_code": "CAP 18",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 18",
+        "CAP 2"
+      ],
+      "statement_md": "A chefe de uma equipe de quatro programadores desconfia que um deles invadiu o site da empresa e obteve informações sigilosas sobre acesso às contas bancárias empresariais. Diante disso, ela solicitou a presença dos quatro simultaneamente para confrontá-los sobre o ocorrido. As declarações ouvidas pela chefe foram as seguintes:\n\nFraga: “Não foi o Jota”.\nJota: “Foi o Siqueira”.\nLima: “Não fui eu”.\nSiqueira: “Jota está mentindo”.\n\nConduzindo as investigações, a chefe conseguiu concluir que apenas uma dessas afirmações é falsa e que o culpado não\né o mentiroso.\n\nNesse caso, quem seria o culpado pela invasão ao site da empresa?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Fraga."
+        },
+        {
+          "key": "B",
+          "text_md": "Jota."
+        },
+        {
+          "key": "C",
+          "text_md": "Lima."
+        },
+        {
+          "key": "D",
+          "text_md": "Siqueira."
+        },
+        {
+          "key": "E",
+          "text_md": "Não é possível determinar o culpado apenas com essas afirmações."
+        }
+      ],
+      "correct_option": "A",
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2025-Q29",
-      "chapter_code": "CAP 10",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 10"
-      ],
-      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nUm uso bem comum em aplicativos de edição de imagem é o de filtros para intensificar determinadas cores. Os filtros são matrizes numéricas 3 x 3 que são aplicados a cada um dos pixels de uma imagem para gerar o resultado com o efeito desejado. Ou seja:\n\nnovo pixel = pixel × filtro\n\nSe o filtro tem por objetivo intensificar uma das cores primárias (vermelho, verde ou azul), ele será representado através de uma matriz diagonal, como no exemplo abaixo, que intensificará a cor vermelha quando aplicado a uma imagem:\n\n1,5 0 0\n𝑓𝑖𝑙𝑡𝑟𝑜 = [ 0 1 0]\n\n0 0 1\n\nConsiderando o filtro acima, e um pixel de cor [𝟏𝟎𝟎 𝟖𝟎 𝟔𝟎], qual seria a cor do pixel resultante?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "[100  80 60]"
-        },
-        {
-          "key": "B",
-          "text_md": "[150   80 60]"
-        },
-        {
-          "key": "C",
-          "text_md": "[150 120 90]"
-        },
-        {
-          "key": "D",
-          "text_md": "[150    0     0]"
-        },
-        {
-          "key": "E",
-          "text_md": "[1,5    1      1]"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Basta multiplicar as matrizes 1,5 0 0 [100 80 60] ∙ [ 0 1 0] = [150 80 60] 0 0 1"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q21",
-      "chapter_code": "CAP 9",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9"
-      ],
-      "statement_md": "A OpenAI é uma empresa que explora conceitos de manipulação da linguagem humana, desenvolvendo modelos chamados de Generative Pre-Training Transformer (GPT).\n\nO GPT-3, algoritmo mais atual da empresa, é capaz de produzir textos muito semelhantes àquilo que os seres humanos conseguem, sendo possível utilizá-lo para diálogo com o homem, para escrever artigos científicos, notícias e até mesmo induzir o algoritmo à produção de fake news.\n\nEssa capacidade é resultado do treinamento da inteligência artificial, que foi submetida à análise de, aproximadamente, 43 terabytes de texto.\n\nA título de comparação, uma versão textual da Bíblia possui apenas 4 megabytes. Dessa forma, considerando que um terabyte possua 1012 bytes e um megabyte possua 106 bytes, pode-se afirmar que a GPT-3 foi treinada por um material",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1 075 vezes maior que a Bíblia."
-        },
-        {
-          "key": "B",
-          "text_md": "3 900 vezes maior que a Bíblia."
-        },
-        {
-          "key": "C",
-          "text_md": "1 000 000 vezes maior que a Bíblia."
-        },
-        {
-          "key": "D",
-          "text_md": "3 900 000 vezes maior que a Bíblia."
-        },
-        {
-          "key": "E",
-          "text_md": "10 750 000 vezes maior que a Bíblia."
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "PPáággininaa | 2 411"
-    },
-    {
-      "external_code": "INTELI-2022-1-S3-Q22",
-      "chapter_code": "CAP 9",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9",
-        "CAP 2",
-        "CAP 6"
-      ],
-      "statement_md": "Um CD antigo, gravado em formato de áudio (com arquivos .wav sem compactação), era capaz de armazenar 720 MB de dados, o que correspondia a, aproximadamente, 64 minutos de música.\n\nNa época do lançamento, esses valores eram quase impensáveis para um mundo que vinha do disquete. Ademais, a velocidade de leitura era bem maior do que a dos outros meios de armazenamento removíveis da época.\n\nPara que a música desse CD possa tocar sem interrupções, a capacidade de leitura de dados, em KB por segundo, do leitor\nótico deverá ser de: (Use: 1 MB = 1 000 KB)",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "no mínimo, 187,5 KB por segundo."
-        },
-        {
-          "key": "B",
-          "text_md": "no máximo, 187,5 KB por segundo."
-        },
-        {
-          "key": "C",
-          "text_md": "no mínimo, 11 250 KB por segundo."
-        },
-        {
-          "key": "D",
-          "text_md": "no máximo, 11 250 KB por segundo."
-        },
-        {
-          "key": "E",
-          "text_md": "no mínimo, 200 KB por segundo."
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "PPáággiinnaa | 2 423"
-    },
-    {
-      "external_code": "INTELI-2024-Q39",
-      "chapter_code": "CAP 7",
+      "external_code": "INTELI-2025-Q12",
+      "chapter_code": "CAP 18",
       "block_number": 3,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 18"
+      ],
+      "statement_md": "No cenário atual da educação, as plataformas de LMS (Learning Management System) desempenham um papel crucial no apoio ao ensino e aprendizado digital. Esses sistemas são projetados para facilitar o gerenciamento, distribuição e acompanhamento de atividades educacionais online, oferecendo uma gama de recursos que incluem desde a criação de cursos até a avaliação e feedback dos alunos.\n\nUma pesquisa de mercado mostra que poucas são as instituições que possuem plataforma própria, caso do Inteli e de sua plataforma Adalove.\n\nA maioria é contratante das empresas 𝐴, 𝐵 ou 𝐶, existindo instituições que inclusive contratam mais de uma dessas plataformas com o objetivo de utilizar as melhores ferramentas de cada uma.\n\nConsidere que, nesta pesquisa,\n\nI.    30% utilizam a plataforma 𝐴\nII.   40% utilizam a plataforma 𝐵\nIII.  50% utilizam a plataforma 𝐶\nIV.   20% utilizam as plataformas 𝐴 e 𝐵\nV.    10% utilizam as plataformas 𝐴 e 𝐶\nVI.  15% utilizam as plataformas 𝐵 e 𝐶\nVII.  20 instituições utilizam as plataformas 𝐴, 𝐵 e 𝐶\n\nSabendo que apenas 5% das instituições pesquisadas possuem plataforma própria ou utilizam uma plataforma diferente de 𝐴, 𝐵 ou 𝐶, determine quantas utilizam a plataforma 𝐶",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "5"
+        },
+        {
+          "key": "B",
+          "text_md": "10"
+        },
+        {
+          "key": "C",
+          "text_md": "50"
+        },
+        {
+          "key": "D",
+          "text_md": "100"
+        },
+        {
+          "key": "E",
+          "text_md": "125"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: O Diagrama de Venn abaixo representa as informações de I até VI.\nSomando todos os valores do diagrama (5 + 𝑥 + 20 − 𝑥 + 𝑥 + 15 − 𝑥 + 𝑥 + 10 − 𝑥 + 25 + 𝑥 + 5)% = 100% ⇒ 𝑥 = 20\nDa informação VII, sendo 𝑛 o total de pessoas, 20% ∙ 𝑛 = 20 ⇒ 𝑛 = 100.\nAssim, o número de pessoas que utilizam 𝐶 é 50% ∙ 100 = 50"
+    },
+    {
+      "external_code": "INTELI-2023-Q17",
+      "chapter_code": "CAP 7",
+      "block_number": 4,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7",
+        "CAP 2"
+      ],
+      "statement_md": "Selection Sort é um método conhecido em programação para organizar uma lista de valores que, inicialmente, pode estar toda desordenada. Para ordenar uma lista de 10 elementos, por exemplo, inicialmente são feitas 10 operações para identificar e separar o menor elemento da lista. Esse elemento é transferido para outro lugar da memória e, então, resta uma lista com 9 elementos. Com mais 9 operações, seleciona-se o menor elemento dessa nova lista, e assim por diante. Nesse exemplo, para ordenar a lista inteira, são necessárias 10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 operações.\n\nDiante do exposto, para organizar uma lista com 1 000 elementos, a quantidade de operações necessárias é mais próxima de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "55 operações."
+        },
+        {
+          "key": "B",
+          "text_md": "1 000 operações."
+        },
+        {
+          "key": "C",
+          "text_md": "meio milhão de operações."
+        },
+        {
+          "key": "D",
+          "text_md": "um milhão de operações."
+        },
+        {
+          "key": "E",
+          "text_md": "meio bilhão de operações."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q40",
+      "chapter_code": "CAP 7",
+      "block_number": 4,
+      "difficulty_tag": "media",
       "tags": [
         "CAP 7"
       ],
@@ -527,322 +772,76 @@
         }
       ],
       "correct_option": "A",
-      "solution_md": "Solução:   x x x x x x x x\nListando as possíveis disposições nos estandes, x x x x vemos que há 15 configurações     x x x x x x  x x x x   x x\nObservação: Existe uma forma de determinar este valor, x x    x x sem listar. Essa solução é feita na prova P43. x x     x x x x  x x x x   x x\nPermutando as startups: 4! = 24  x x    x x x x  x x x x   x x\nUsando o princípio multiplicativo: 15 × 24 = 360    x x  x x"
+      "solution_md": "Solução: Primeiro será definido apenas o local das startups. Olhando da esquerda para a direita, chame os estandes ocupados de 1, 2, 3 e 4, na ordem que forem sendo ocupados (conforme a figura do enunciado).\nComo o estande 1 não pode ficar isolado, a sua direita sempre teremos o estande 2.\nComo o estande 4 não pode ficar isolado, a sua esquerda sempre teremos o estande 3.\nAssim, existe o bloco 12 e o bloco 34 que podem estar juntos ou separados.\nSeja 𝑥 o número de estandes vazios antes do bloco 12, 𝑦 o número de estandes vazios entre os blocos 12 e 34 e 𝑧 a quantidade de estandes vazios depois do bloco 34, então: 𝑥 + 𝑦 + 𝑧 = 8 (total de estandes vazios) 10!\nO número de soluções inteiras não-negativas dessa equação é: 𝐶𝑅3,8 = = 45 8!2!\nComo as startups são diferentes, é necessário permutar, ou seja, multiplicar por 4! = 24.\nEntão, a resposta seria 45 × 24 = 1.080."
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q23",
-      "chapter_code": "CAP 9",
-      "block_number": 3,
-      "difficulty_tag": "medio",
+      "external_code": "INTELI-2025-Q24",
+      "chapter_code": "CAP 7",
+      "block_number": 4,
+      "difficulty_tag": "media",
       "tags": [
+        "CAP 7",
         "CAP 9"
       ],
-      "statement_md": "Telas flexíveis são realmente uma tecnologia inovadora, mas está surgindo uma tecnologia ainda mais surpreendente: telas que se esticam ou se retraem, permitindo a criação de imagens em relevo. A novidade foi apresentada na Global Tech Korea 2021 e promete revolucionar a experiência do usuário com a projeção de imagens.\n\nComo nas telas convencionais de OLED ou em outras tecnologias que produzem imagens por meio de emissão luminosa, os controladores de vídeo trabalham com o padrão de cores RGB, que utiliza o sistema hexadecimal em sua representação.\n\nNesse sistema de cores, cada dois dígitos representam a intensidade de luz vermelha, verde ou azul, nessa ordem. A cor mostarda, por exemplo, é representada por FFDB58, que, numa representação no sistema de numeração decimal, traduz-\nse por uma terna com valores (255, 219, 88), pois:\n\n(FF)16 = (15 161 + 15 160)10 = (240 + 15)10 = (255)10\n\n(DB)16 = (13 161 + 11 160)10 = (208 + 11)10 = (219)10\n\n(58)16 = (5 161 + 8 160)10 = (80 + 8)10 = (88)10\n\nPara isso, é utilizada uma correspondência entre os dígitos da base hexadecimal com os números da base decimal.\n\nHex (16n) 0 1 2 3 4 5 6 7 8 9 A B C D E F\nDec (10n) 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n\nCom base nessas informações, como seria a representação decimal da cor lightskyblue, que é um tom de azul, cuja representação hexadecimal é 87CEFA?",
+      "statement_md": "Em computação, é muito comum desenvolver soluções baseadas em números binários.\nOs circuitos digitais são construídos utilizando essa base numérica, mas as aplicações vão muito além, cobrindo casos como redes neurais, manipulação de bits e criptografia.\nParticularmente em criptografia, uma aplicação de números binários é na chamada cifra de chave única ou cifra de uso único, uma técnica de criptografia que é considerada inquebrável. Nessa técnica, as chaves são usadas apenas uma vez e precisam ser descartadas logo em seguida.\n\nPara desenvolver o algoritmo da cifra de chave única, é utilizado um operador chamado 𝑿𝑶𝑹, também conhecido por ou exclusivo. Esse operador é usado para combinar dois valores binários com mesmo número de algarismos. Para cada algarismo, o resultado da operação é 0 se eles forem iguais entre si, e 1 se forem diferentes entre si. Ou seja:\n\n1 𝑋𝑂𝑅 0 =  1\n\n1 𝑋𝑂𝑅 1 =  0\n\n0 𝑋𝑂𝑅 1 =  1\n\n0 𝑋𝑂𝑅 0 =  0\n\nUma empresa de segurança cibernética usa o algoritmo de cifra de chave única para criptografar imagens sensíveis. Para um teste realizado, um analista júnior da empresa combinou duas imagens fornecidas em base decimal, 𝑨 = 𝟔 e 𝑩 = 𝟑, através de uma operação de soma, e então aplicou a criptografia utilizando uma chave 𝑪 = 𝟏𝟎𝟏𝟏𝟏.\n\nSabendo desses valores, qual é o resultado da operação (𝑨 + 𝑩) 𝑿𝑶𝑹 𝑪?",
       "options": [
         {
           "key": "A",
-          "text_md": "(15, 26, 25)."
+          "text_md": "11111"
         },
         {
           "key": "B",
-          "text_md": "(87, 35, 61)."
+          "text_md": "11110"
         },
         {
           "key": "C",
-          "text_md": "(87, 1214, 1510)."
+          "text_md": "00000"
         },
         {
           "key": "D",
-          "text_md": "(135, 206, 250)."
+          "text_md": "00111"
         },
         {
           "key": "E",
-          "text_md": "(152, 255, 102)."
+          "text_md": "10101"
         }
       ],
-      "correct_option": "D",
-      "solution_md": "PPáággiinnaa | 2 435"
+      "correct_option": "B",
+      "solution_md": "Solução: Podemos calcular 𝐴 + 𝐵 na base 10 para depois passar o resultado para base 2.\n𝐴 + 𝐵 = 6 + 3 = 9 = (1001)2\nPara utilizar o operador a quantidade de dígitos deve ser igual, ou seja, 𝐴 + 𝐵 = (01001)2.\nNote que entre 𝐴 + 𝐵 e 𝐶 apenas o quinto algarismo é igual, portanto, (𝐴 + 𝐵) 𝑋𝑂𝑅 𝐶 = 11110"
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q07",
+      "external_code": "INTELI-2025-Q26",
       "chapter_code": "CAP 13",
-      "block_number": 3,
+      "block_number": 4,
       "difficulty_tag": "dificil",
       "tags": [
         "CAP 13"
       ],
-      "statement_md": "No âmbito do desenvolvimento de jogos digitais, mais especificamente no que se refere ao level design dentro de games multijogadores, há uma preocupação em que o jogador evolua cada vez mais devagar, sendo necessários mais pontos de experiência a cada novo nível atingido. De modo simplório, pode-se afirmar que é mais fácil subir 5 níveis no início de um jogo do que subir 1 nível quando se está mais próximo do fim. Para isso, um bom método de evolução e capaz de romper com a linearidade de evolução é o uso do logaritmo para calcular a quantidade de experiência necessária para subir de nível.\n\nA título de exemplificação, considere uma função descrita como f(x) = x + x  log(x) , em que f(x) é a quantidade de experiência necessária para evoluir e x é o nível do jogador.\n\nDessa forma, pode-se afirmar que a diferença de experiência necessária para subir do nível 1 000 e para subir do nível 100 é de",
+      "statement_md": "A Inteli and Energy, uma startup no setor de energia renovável, está expandindo seu negócio de instalação de painéis solares em residências e empresas. A empresa prevê que a adoção dessa tecnologia irá crescer de forma exponencial nos próximos anos, devido à\ncrescente demanda por soluções sustentáveis e incentivos governamentais.\n\nOs analistas da startup estimam que o número de clientes que adotam seus serviços pode ser modelado pela função exponencial\n\n𝑁(𝑡) = 𝑁0 ∙ 𝑒𝑘𝑡\n\nonde, 𝑁(𝑡) é o número de clientes após 𝑡 anos, 𝑁0 é o número inicial de clientes, 𝑘 é uma constante e 𝑡 é o tempo medido em anos.\n\nSabendo que, inicialmente (𝒕 = 𝟎), o número de clientes era 𝟓𝟎𝟎 e que após um ano (𝒕 = 𝟏) existiam 𝟕𝟓𝟎 clientes, determine, dentre as opções abaixo, o menor período no qual o número de clientes é superior a 𝟐. 𝟎𝟎𝟎.\n\nConsidere: log 2 = 0,3010 e log 3 = 0,4771",
       "options": [
         {
           "key": "A",
-          "text_md": "900."
+          "text_md": "três anos"
         },
         {
           "key": "B",
-          "text_md": "2 700."
+          "text_md": "três anos e meio"
         },
         {
           "key": "C",
-          "text_md": "3 000."
+          "text_md": "quatro anos"
         },
         {
           "key": "D",
-          "text_md": "3 700."
+          "text_md": "quatro anos e meio"
         },
         {
           "key": "E",
-          "text_md": "9 000."
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": "PPáággiinnaa | 7 13"
-    },
-    {
-      "external_code": "INTELI-2025-Q50",
-      "chapter_code": "CAP 13",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 9",
-        "CAP 1"
-      ],
-      "statement_md": "Com o avanço dos softwares de IA, muito se tem discutido sobre o ensino de matemática na educação básica. O debate passa pelo tempo dispensado no ensino de cálculos e resolução de equações, quando atualmente, já existem ferramentas e modelos que fazem essas funções melhores do que um ser humano. (The Math is fix – Wolfram, Conrad)\n\nCom a existência dessas ferramentas, entende-se que a discussão poderia ser mais crítica e menos mecânica.  Por exemplo, como garantir que existe alguma solução, ou seja, que a ferramenta vai gerar uma resposta para o problema? Como estimar o tamanho da solução para interpretar se a solução dada é coerente?\n\nConsidere, por exemplo, a equação abaixo\n\n|log(3𝑥)| + 𝑥 = 0\n\nResolver esse tipo de equação de forma analítica, tentando “isolar” o x, não faria sentido dada a complexidade da equação. Sendo assim, o que podemos afirmar sobre esta equação?\n\nObs: log 𝑥 representa o logaritmo de 𝑥 na base 10.\n\nOpções:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "Não existe solução real"
-        },
-        {
-          "key": "B",
-          "text_md": "Existe exatamente uma solução real"
-        },
-        {
-          "key": "C",
-          "text_md": "Existem exatamente duas soluções reais"
-        },
-        {
-          "key": "D",
-          "text_md": "Existem exatamente 6 soluções reais"
-        },
-        {
-          "key": "E",
-          "text_md": "Existem infinitas soluções reais"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Pela condição de existência de logaritmos, 𝑥 > 0. Como |log(3𝑥)| ≥ 0, temos\n|log(3𝑥)| + 𝑥 > 0\nLogo, não existe solução real para a equação"
-    },
-    {
-      "external_code": "INTELI-2025-Q02",
-      "chapter_code": "CAP 13",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 1"
-      ],
-      "statement_md": "Uma corretora de valores utiliza modelos automatizados para estimar o preço de fechamento das ações ao longo do dia, através de funções matemáticas. Para a ação\nINTE3, o preço de fechamento 𝑷 é dado pela seguinte função:\n\n𝑃 = −0,01𝑣2 + 4𝑣 + 100,\n\nonde v é o volume de transações realizadas, em milhares de ações. Por exemplo, se em um dia foram realizadas 50 mil transações, o preço de fechamento estimado é de:\n\n𝑃 = −0,01 × 502 + 4 × 50 + 100 = 275,00\n\nSe o preço de fechamento ao final do dia foi estimado em 𝐑$ 𝟓𝟗, 𝟎𝟎, qual foi o volume de transações (em milhares de ações)?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "400"
-        },
-        {
-          "key": "B",
-          "text_md": "410"
-        },
-        {
-          "key": "C",
-          "text_md": "420"
-        },
-        {
-          "key": "D",
-          "text_md": "430"
-        },
-        {
-          "key": "E",
-          "text_md": "440"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Substituindo na expressão 𝑃 = 59 59 = −0,01𝑣2 + 4𝑣 + 100 ⇒\n⇒ 0,01𝑣2 − 4𝑣 − 41 = 0 ⇒\n⇒ 𝑣 = −10 ou 𝑣 = 410\nComo o volume de transações deve ser positivo, devemos ter 410 mil transações."
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q07",
-      "chapter_code": "CAP 13",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 13",
-        "CAP 2"
-      ],
-      "statement_md": "No universo de problemas da computação, existem aqueles considerados intratáveis, que são caracterizados por não admitirem um algoritmo eficiente, seja pelo tempo gasto para a execução completa do programa, seja pelo espaço necessário para gerá-lo.\n\nSuponha que um algoritmo possua seu tempo de execução regido de forma exponencial. Ademais, considere que, para uma entrada numérica , o tempo de execução T(n) do programa seja T(n) = 10n, dado em milissegundos. Devido ao rápido crescimento da função exponencial, se a entrada for consideravelmente grande, o período de execução do programa pode se tornar inviável.\n\nDessa forma, considerando uma entrada n = 9, pode-se afirmar que o período de execução do programa será de, aproximadamente,",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "2 dias."
-        },
-        {
-          "key": "B",
-          "text_md": "12 dias."
-        },
-        {
-          "key": "C",
-          "text_md": "28 dias."
-        },
-        {
-          "key": "D",
-          "text_md": "278 dias."
-        },
-        {
-          "key": "E",
-          "text_md": "11 574 dias."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2024-Q09",
-      "chapter_code": "CAP 9",
-      "block_number": 4,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9"
-      ],
-      "statement_md": "Um dos mecanismos de liberação de espaço de armazenamento em um celular é a busca por arquivos duplicados. Uma vez encontrado um arquivo duplicado, ele pode ser excluído para que todo o espaço que ele ocupa seja liberado.\n\nEsse processo pode ser demorado porque o software deve comparar cada arquivo com todos os outros do computador, verificando-se, assim, todos os pares de arquivos possíveis. Ademais, cada par de arquivos só precisa ser verificado uma única vez.\n\nDiante disso, considere que cada operação de comparação entre dois arquivos demanda 0,001 segundo. O tempo necessário para verificar todos os arquivos de um celular com 4.000 arquivos\né de aproximadamente:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "4 s"
-        },
-        {
-          "key": "B",
-          "text_md": "8 s"
-        },
-        {
-          "key": "C",
-          "text_md": "133 min"
-        },
-        {
-          "key": "D",
-          "text_md": "266 min"
-        },
-        {
-          "key": "E",
-          "text_md": "400 min"
+          "text_md": "cinco anos"
         }
       ],
       "correct_option": "C",
-      "solution_md": "Solução: Para formar todos os pares de arquivos possíveis uma única vez podemos utilizar combinação simples 4000! 4000 × 3999\n𝐶4000,2 = = = 7.998.000 3998! ∙ 2! 2\nCada par demora 0,001 s, assim o tempo necessário será: 7998 7.998.000 × 0,001 = 7998 s =  min = 133,3 min 60"
-    },
-    {
-      "external_code": "INTELI-2025-Q40",
-      "chapter_code": "CAP 9",
-      "block_number": 4,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9",
-        "CAP 6",
-        "CAP 7"
-      ],
-      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo 4 deles numéricos (algarismos de 0 até\n9) e 4 deles alfabéticos (26 letras maiúsculas e 26 letras minúsculas disponíveis).\n\nQual o número de hashes possíveis para que todos os caracteres numéricos sejam distintos e apareçam em ordem crescente?\n\nObservação: Uma sequência é dita crescente quando cada termo é maior que o termo anterior da sequência.\n\nExemplos de hashes válidos: AZ01C8d9, B15a8u9b, C0E1C6D7",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "14.700 × 524"
-        },
-        {
-          "key": "B",
-          "text_md": "70 × 524"
-        },
-        {
-          "key": "C",
-          "text_md": "210 × 524"
-        },
-        {
-          "key": "D",
-          "text_md": "104 × 524"
-        },
-        {
-          "key": "E",
-          "text_md": "1.440 × 524"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: I. Escolha da posição dos caracteres: 𝐶4 8!\n8 = = 70 4!4!\nII. Escolha dos algarismos: 1\n𝐶4 0!\n10 = = 210 6!4!\nIII. Ordem dos algarismos: 1 (ordem crescente)\nIV. Letras: 524\nTotal de hashes: 70 × 210 × 524 = 14.700 × 524"
-    },
-    {
-      "external_code": "INTELI-2025-Q46",
-      "chapter_code": "CAP 9",
-      "block_number": 4,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9",
-        "CAP 6",
-        "CAP 7"
-      ],
-      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo todos os caracteres um algarismo de 0 até 9.\n\nQual o número de hashes possíveis em que todos os caracteres aparecem em ordem não decrescente?\n\nObservação: Dizemos que uma sequência é não decrescente quando cada termo da sequência é maior ou igual ao termo imediatamente anterior.\n\nExemplos de hashes válidos: 00123345, 23456789, 22222222",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "6.400"
-        },
-        {
-          "key": "B",
-          "text_md": "12.870"
-        },
-        {
-          "key": "C",
-          "text_md": "14.550"
-        },
-        {
-          "key": "D",
-          "text_md": "16.280"
-        },
-        {
-          "key": "E",
-          "text_md": "24.310"
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "Solução: Basta definir quantas vezes aparece cada algarismo, uma vez que a ordem já está\ndefinida. Seja 𝑥𝑖  a quantidade de vezes que o algarismo 𝑖 aparece no hash, temos,\n𝑥0 + 𝑥1 + 𝑥2+. . . +𝑥9 = 8\nO número de soluções inteiras não-negativas dessa equação é: 𝑃9,8 17!\n17 = = 24.310 9!8!"
-    },
-    {
-      "external_code": "INTELI-2022-1-S1-Q15",
-      "chapter_code": "CAP 8",
-      "block_number": 4,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 8",
-        "CAP 10"
-      ],
-      "statement_md": "Uma possibilidade de codificação e decodificação de mensagens via software ocorre a partir do produto de matrizes. Primeiramente, no processo de codificação, converte-se a mensagem para o formato matricial, utilizando o quadro de referência para conversão de mensagens, e, posteriormente, multiplica-se uma matriz aleatória pela matriz obtida, obtendo-se, dessa forma, a matriz codificada.\nA matriz aleatória gerada é armazenada no sistema para que o processo de decodificação seja possível. A mensagem será\ndecodificada ao realizar o produto entre a matriz inversa da matriz aleatória e a matriz codificada.\n\nObserve este quadro de referência de conversão de mensagens:\n\nA B C D E F G H I J\n1 2 3 4 5 6 7 8 9 10\nK L M N O P Q R S T\n\n11 12 13 14 15 16 17 18 19 20\nU V W X Y Z\n21 22 23 24 25 26\n\nSe considerarmos a matriz aleatória como:\n\n,\n\na mensagem “LUXO” pode ser codificada da seguinte forma:\n\nL U X O\n12 21 24 15\n\nA partir disso, reescreve-se a mensagem no formato matricial:\n\nA codificação ocorrerá realizando o produto da matriz aleatória pela matriz que representa a mensagem a ser codificada, resultando na seguinte matriz codificada:\n\nPor fim, para decodificá-la, basta que o receptor da mensagem multiplique a matriz inversa da matriz aleatória pela matriz codificada.\n\nConsidere a matriz aleatória A e a matriz codificada B:\n\ne\n\nDiante disso, é correto afirmar que a mensagem codificada é",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "TIRO."
-        },
-        {
-          "key": "B",
-          "text_md": "FEED."
-        },
-        {
-          "key": "C",
-          "text_md": "DEUS."
-        },
-        {
-          "key": "D",
-          "text_md": "RITO."
-        },
-        {
-          "key": "E",
-          "text_md": "TRIO."
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": null
+      "solution_md": "Solução: Usando 𝑡 = 0: 𝑁(0) = 𝑁0 = 500\nUsando 3\n𝑡 = 1: 750 = 500 ∙ 𝑒𝑘 ⇒ 𝑒𝑘 =\n2\nQueremos 𝑁(𝑡) > 2.000 3 𝑡 3 𝑡\n2000 < 500 ∙ 𝑒𝑘𝑡 = 500 ∙ ( ) ⇒ 4 < ( ) 2 2 2 ∙ log 2 < 𝑡 ∙ (log 3 − log 2) ⇒ 2 ∙ 0,3010 < 𝑡 ∙ (0,4771 − 0,3010) ⇒\n⇒ 𝑡 > 3,418 anos"
     }
   ]
 }

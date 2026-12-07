@@ -166,8 +166,9 @@ CREATE INDEX IF NOT EXISTS idx_answers_flagged ON attempt_answers (attempt_id, f
   WHERE flagged_passada_2;
 
 -- --------------------------------------------------------------------------
-<<<<<<< HEAD
 -- user_topic_difficulties — domínio do aluno por assunto do edital.
+-- Base do "Simulado das Minhas Dificuldades" (Tarefa 2):
+--   mastery_streak < 3 → tópico ainda ativo (sangramento não dominado).
 -- V1 é anônimo; V2 substituirá user_id por auth.uid().
 -- --------------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS user_topic_difficulties (
@@ -182,6 +183,9 @@ CREATE TABLE IF NOT EXISTS user_topic_difficulties (
 );
 CREATE INDEX IF NOT EXISTS idx_user_topic_difficulties_active
   ON user_topic_difficulties (user_id, is_active, updated_at DESC);
+-- índice parcial pelos tópicos ainda sangrando (drill)
+CREATE INDEX IF NOT EXISTS idx_utd_active ON user_topic_difficulties (mastery_streak)
+  WHERE mastery_streak < 3;
 
 -- --------------------------------------------------------------------------
 -- Migração idempotente para instalações anteriores a esta versão.
@@ -201,25 +205,6 @@ ALTER TABLE questions ADD CONSTRAINT questions_difficulty_tag_check
   CHECK (difficulty_tag IS NULL OR difficulty_tag IN ('facil', 'media', 'dificil', 'extra_dificil'));
 ALTER TABLE exams DROP CONSTRAINT IF EXISTS exams_mode_check;
 ALTER TABLE exams ADD CONSTRAINT exams_mode_check CHECK (mode IN ('official', 'difficulty_drill'));
-=======
--- user_topic_difficulties — tópicos com dificuldade ativa do usuário
--- (Tarefa 2: base do "Simulado das Minhas Dificuldades")
---   mastery_streak < 3  → tópico ainda ativo (sangramento não dominado)
--- --------------------------------------------------------------------------
-CREATE TABLE IF NOT EXISTS user_topic_difficulties (
-  id                 UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  topic_tag          TEXT NOT NULL,                  -- 'CAP 1'..'CAP 18' | 'SUPLEMENTO'
-  error_count        INTEGER NOT NULL DEFAULT 0,     -- erros acumulados no tópico
-  attempt_count      INTEGER NOT NULL DEFAULT 0,     -- tentativas acumuladas no tópico
-  mastery_streak     INTEGER NOT NULL DEFAULT 0,     -- acertos consecutivos (>= 3 = dominado)
-  last_seen_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
-  created_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
-  UNIQUE (topic_tag)
-);
-
-CREATE INDEX IF NOT EXISTS idx_utd_active ON user_topic_difficulties (mastery_streak)
-  WHERE mastery_streak < 3;
->>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 
 -- --------------------------------------------------------------------------
 -- RLS — V1 roda com anon key e sem usuários: políticas permissivas para

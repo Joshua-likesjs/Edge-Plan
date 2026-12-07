@@ -1,0 +1,68 @@
+[
+  {
+    "code": "CAP 1",
+    "volume": 1,
+    "title": "Porcentagem e Variações",
+    "edital_topic": "Aritmética básica",
+    "real_exam_frequency": 1.0,
+    "theory_md": "### Contexto em Tecnologia e Negócios\nNo Processo Seletivo do Inteli, porcentagem aparece aplicada a **métricas de crescimento SaaS (MoM/YoY)**, **taxas de churn e retenção**, **conversão de funil**, **descontos progressivos** e **margem de erro de sensores/modelos**.\n\n### Fator de Atualização (Multiplicadores)\nEvite calcular a porcentagem separadamente para depois somar ou subtrair. Trabalhe sempre com o **fator multiplicativo** direto:\n- **Aumento de $p\\%$:** $V_{\\text{final}} = V_{\\text{inicial}} \\cdot \\left(1 + \\frac{p}{100}\\right)$\n- **Desconto de $p\\%$:** $V_{\\text{final}} = V_{\\text{inicial}} \\cdot \\left(1 - \\frac{p}{100}\\right)$\n- **Variações Sucessivas:** multiplique os fatores em cadeia: $V_n = V_0 \\cdot F_1 \\cdot F_2 \\cdots F_n$.",
+    "formulas_card_md": "$$\n\\text{Fator de Aumento: } F_+ = 1 + i \\qquad | \\qquad \\text{Fator de Desconto: } F_- = 1 - i \\quad \\left(i = \\frac{p}{100}\\right)\n$$\n$$\n\\text{Variação Percentual Relativa: } \\Delta\\% = \\frac{V_{\\text{final}} - V_{\\text{inicial}}}{V_{\\text{inicial}}} \\times 100\\%\n$$\n$$\n\\text{Reversão de Aumento } (+i): \\quad \\text{Desconto necessário} = \\frac{i}{1 + i}\n$$",
+    "traps_md": "- **Soma ingênua de taxas sucessivas:** Dois aumentos consecutivos de $20\\%$ **não** resultam em $+40\\%$, e sim em $1,20 \\times 1,20 = 1,44$ ($+44\\%$). Dois descontos de $20\\%$ resultam em $0,80 \\times 0,80 = 0,64$ ($-36\\%$).\n- **Simetria falsa na volta:** Se um servidor aumenta sua capacidade em $25\\%$ ($\\times 1,25$), para retornar ao patamar original a redução deve ser de $\\frac{0,25}{1,25} = 20\\%$, e **não** $25\\%$.\n- **Inversão da base de comparação:** Sempre coloque no denominador o valor de **referência** citado após *\"em relação a\"*.",
+    "sixty_sec_review_md": "1. Converta toda taxa $p\\%$ em decimal $i = p/100$ antes de operar.\n2. Aumentos e descontos em sequência **multiplicam-se**, nunca se somam.\n3. Para desfazer um aumento de $i$, divida pelo fator $(1+i)$.\n4. Confira na pergunta final se o enunciado pede o **valor final** ou apenas a **variação percentual líquida**."
+  },
+  {
+    "code": "CAP 2",
+    "volume": 1,
+    "title": "Proporcionalidade e Regra de Três",
+    "edital_topic": "Aritmética básica",
+    "real_exam_frequency": 1.0,
+    "theory_md": "### Contexto em Infraestrutura e Engenharia\nQuestões de **consumo energético de datacenters**, **vazão de processamento em servidores**, **escalabilidade de equipes** e **conversão de unidades** ($\\text{W} \\leftrightarrow \\text{kW}$, $\\text{MB/s} \\leftrightarrow \\text{GB/h}$) são clássicas no Bloco 1.\n\n### Grandezas Diretas vs. Inversas\n- **Diretamente Proporcionais:** $\\frac{A}{B} = k$ (ex.: número de servidores idênticos ativos e consumo total em $\\text{kWh}$).\n- **Inversamente Proporcionais:** $A \\cdot B = k$ (ex.: quantidade de núcleos processando em paralelo e tempo de execução de um lote fixo).",
+    "formulas_card_md": "$$\n\\text{Direta: } \\frac{x_1}{y_1} = \\frac{x_2}{y_2} \\qquad | \\qquad \\text{Inversa: } x_1 \\cdot y_1 = x_2 \\cdot y_2\n$$\n$$\n\\text{Regra de Três Composta (Processo / Entrega): } \\frac{\\text{Recursos}_1 \\cdot \\text{Tempo}_1}{\\text{Entrega}_1} = \\frac{\\text{Recursos}_2 \\cdot \\text{Tempo}_2}{\\text{Entrega}_2}\n$$",
+    "traps_md": "- **Inverter causa e efeito na Regra de Três Composta:** Mantenha sempre **recursos e tempo** (servidores, horas/dia, eficiência) no numerador e o **produto entregue** (dados processados, peças fabricadas) no denominador.\n- **Unidades incompatíveis:** A banca fornece potência em **Watts** e pede o resultado em **kW** ($1\\text{ kW} = 1000\\text{ W}$), ou fornece vazão por **minuto** e pede o total em **horas**.\n- **Substituição parcial de parque tecnológico:** Se $40$ de $200$ máquinas são trocadas por modelos mais eficientes, lembre-se de somar o consumo das $40$ novas com o das $160$ antigas.",
+    "sixty_sec_review_md": "1. Padronize todas as unidades (W/kW, min/h, MB/GB) antes de montar a proporção.\n2. Mais recursos trabalhando em paralelo = **menos tempo** (grandeza inversa).\n3. Em problemas de modernização parcial, separe o subgrupo substituído do subgrupo mantido."
+  },
+  {
+    "code": "CAP 3",
+    "volume": 1,
+    "title": "Estatística: Média, Mediana e Moda",
+    "edital_topic": "Estatística",
+    "real_exam_frequency": 1.0,
+    "theory_md": "### Contexto em Ciência de Dados e Product Analytics\nA banca avalia estatística descritiva aplicada a **tempo médio de engajamento por coorte**, **latência de APIs**, **distribuição salarial** e **leitura de gráficos/tabelas de frequência**.\n\n### Medidas de Tendência Central\n- **Média Aritmética Simples ($\\bar{x}$):** soma de todas as observações dividida pelo total $n$.\n- **Média Ponderada ($\\bar{x}_p$):** obrigatória quando os dados estão agrupados em turmas, planos ou faixas de tamanhos diferentes ($p_i$).\n- **Mediana ($M_d$):** elemento central após **ordenar** o rol. Se $n$ é par, é a média aritmética dos dois termos centrais.",
+    "formulas_card_md": "$$\n\\bar{x} = \\frac{\\sum_{i=1}^{n} x_i}{n} \\qquad | \\qquad \\bar{x}_p = \\frac{\\sum_{i=1}^{k} x_i \\cdot p_i}{\\sum_{i=1}^{k} p_i}\n$$\n$$\n\\text{Posição da Mediana (rol ordenado): } \\begin{cases} \\frac{n+1}{2} & \\text{se } n \\text{ é ímpar} \\\\ \\text{média de } \\frac{n}{2} \\text{ e } \\frac{n}{2}+1 & \\text{se } n \\text{ é par} \\end{cases}\n$$",
+    "traps_md": "- **Média das médias sem ponderar:** Se $200$ usuários têm média $30\\text{h}$ e $100$ usuários têm média $90\\text{h}$, a média global **não** é $\\frac{30+90}{2} = 60\\text{h}$, e sim $\\frac{200\\cdot 30 + 100\\cdot 90}{300} = 50\\text{h}$.\n- **Calcular mediana sem ordenar:** Nunca pegue o elemento central de uma lista desordenada.\n- **Confundir Moda com Frequência:** A moda é o **valor** da variável que mais se repete, não a quantidade de vezes que ele aparece.",
+    "sixty_sec_review_md": "1. Coortes ou grupos de tamanhos distintos exigem **média ponderada**.\n2. Para achar a **mediana**, ordene sempre os dados em ordem crescente primeiro.\n3. Se um outlier extremo entrar no conjunto, a **média** sofre forte distorção, mas a **mediana** permanece estável."
+  },
+  {
+    "code": "CAP 4",
+    "volume": 1,
+    "title": "Conjuntos e Diagramas de Venn",
+    "edital_topic": "Conjuntos",
+    "real_exam_frequency": 1.0,
+    "theory_md": "### Contexto em Growth Marketing e Banco de Dados\nMuito cobrado no Bloco 1 para modelar **interação de usuários com campanhas digitais**, **permissões simultâneas em sistemas** e **filtros lógicos de consulta**.\n\n### Princípio da Inclusão-Exclusão\nAo somar os totais individuais de dois ou três conjuntos, as regiões de sobreposição são somadas repetidamente e devem ser descontadas.",
+    "formulas_card_md": "$$\nn(A \\cup B) = n(A) + n(B) - n(A \\cap B)\n$$\n$$\nn(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(A \\cap C) - n(B \\cap C) + n(A \\cap B \\cap C)\n$$\n$$\n\\text{Nenhum} = n(U) - n(A \\cup B)\n$$",
+    "traps_md": "- **Confundir \"$n(A)$\" com \"APENAS $A$\":** Quando o texto informa que *$500$ usuários clicaram no Anúncio 1 e $200$ clicaram em ambos*, os $200$ já estão contidos nos $500$. Os que clicaram **apenas** no Anúncio 1 são $500 - 200 = 300$.\n- **Ignorar o complementar (\"Nenhum\"):** Frequentemente a pergunta pede exatamente quantos usuários ficaram fora de todos os círculos ($U - A \\cup B$).",
+    "sixty_sec_review_md": "1. Preencha o Diagrama de Venn sempre **de dentro para fora** (iniciando pela intersecção máxima).\n2. Subtraia a intersecção antes de preencher as áreas exclusivas de cada conjunto.\n3. Verifique se a soma de todas as regiões internas mais o exterior fecha $n(U)$."
+  },
+  {
+    "code": "CAP 5",
+    "volume": 1,
+    "title": "Sistemas de Equações Lineares",
+    "edital_topic": "Sistemas lineares",
+    "real_exam_frequency": 0.833,
+    "theory_md": "### Contexto em Alocação de Recursos e Balanceamento\nModela **precificação de planos**, **balanceamento de carga entre servidores**, **mistura de insumos** e **fluxo de redes**.\n\n### Discussão de Sistemas Lineares\n- **SPD (Possível e Determinado):** solução única ($\\det(A) \\neq 0$).\n- **SPI (Possível e Indeterminado):** infinitas soluções (linhas linearmente dependentes, $\\det(A) = 0$).\n- **SI (Impossível):** nenhuma solução (equações incompatíveis, $\\det(A) = 0$).",
+    "formulas_card_md": "$$\n\\begin{cases} a_1 x + b_1 y = c_1 \\\\ a_2 x + b_2 y = c_2 \\end{cases} \\implies \\text{Método da Adição ou Substituição}\n$$\n$$\n\\text{Sistema } n \\times n \\text{ sem solução única } (\\text{SPI ou SI}) \\iff \\det(A) = 0\n$$",
+    "traps_md": "- **Entregar a incógnita trocada:** Depois de resolver o sistema e encontrar $x$, releia a pergunta para checar se ela pede $y$, $x + y$ ou $|x - y|$.\n- **Escalonar sistema $3\\times 3$ com parâmetro $k$:** Quando o enunciado pedir o valor de $k$ para que o sistema **não tenha solução única**, não escalone — calcule direto o determinante da matriz dos coeficientes e iguale a zero ($\\det(A) = 0$).",
+    "sixty_sec_review_md": "1. Em sistemas $2\\times 2$, multiplique uma equação para cancelar uma incógnita pelo método da **adição**.\n2. Em sistemas $3\\times 3$ parametrizados, imponha $\\det(A) = 0$ para achar o ponto crítico.\n3. Confira sempre qual variável ou combinação a questão pede no final."
+  },
+  {
+    "code": "CAP 6",
+    "volume": 1,
+    "title": "Progressões: PA e PG",
+    "edital_topic": "Sequências",
+    "real_exam_frequency": 1.0,
+    "theory_md": "### Contexto em Algoritmos, Segurança e Crescimento\nPresente em 100% das provas do Inteli modelando detecção de fraudes com incrementos fixos (PA), crescimento exponencial de usuários (PG) e complexidade de laços de repetição.\n\n### PA vs. PG\n- Progressão Aritmética (PA): diferença constante entre termos consecutivos ($a_{n+1} - a_n = r$).\n- Progressão Geométrica (PG): razão constante entre termos consecutivos ($\frac{a_{n+1}}{a_n} = q$).",
+    "formulas_card_md": "$$\n\text{PA: } a_n = a_1 + (n - 1)\\cdot r \\qquad | \\qquad S_n = \frac{(a_1 + a_n)\\cdot n}{2}\n$$\n$$\n\text{PG: } a_n = a_1 \\cdot q^{n-1} \\qquad | \\qquad S_n = \frac{a_1(q^n - 1)}{q - 1} \\quad (q \neq 1)\n$$\n$$\n\text{Soma da PG Infinita } (|q| < 1): S_{\\infty} = \frac{a_1}{1 - q}\n$$",
+    "traps_md": "- Confundir o termo $a_n$ com a soma acumulada $S_n$: Na questão da Fintech (Prova 2027), o valor da 10ª transferência era $a_{10} = 370$ (distrator presente nas alternativas!), mas a pergunta pedia o total acumulado desviado ($S_{10} = 2350$).\n- Erro de contagem de índices ($n$): Do instante $t = 0$ ao instante $t = 10$ há $11$ termos, e não $10$.",
+    "sixty_sec_review_md": "1. Soma constante = PA; multiplicação constante = PG.\n2. Calcule $a_n$ primeiro antes de aplicar a fórmula da soma $S_n$.\n3. Verifique se a pergunta pede o valor no instante $n$ ($a_n$) ou o total acumulado até $n$ ($S_n$)."
+  }
+]

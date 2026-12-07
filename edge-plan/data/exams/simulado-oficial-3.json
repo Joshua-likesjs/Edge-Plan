@@ -7,77 +7,77 @@
   "duration_minutes": 90,
   "questions": [
     {
-      "external_code": "INTELI-2022-2-Q24",
-      "chapter_code": "CAP 3",
+      "external_code": "INTELI-2024-Q23",
+      "chapter_code": "CAP 2",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 3",
-        "CAP 5",
-        "CAP 2"
+        "CAP 2",
+        "CAP 6"
       ],
-      "statement_md": "A ideia de arcologia pode ser entendida como a construção de habitações humanas autossustentáveis e densamente povoadas. Seu desenvolvimento pode permitir acomodar confortavelmente grandes parcelas da população com economia de recursos e com padrão de vida superior ao atual, como mostra esta imagem:\n\nDisponível em: https://cuevadelobo.com/arcologias-y-ciudades-del-futuro/.\n\nAcesso em: 22 abr. 2022.\n\nConsidere que uma dessas habitações deva obedecer às seguintes regras: I) A área verde total será composta por uma parcela fixa de 100 000 m2 mais 2 m2 de área verde por humano residente.\nII) O custo de construção é de R$ 1 000,00 por metro quadrado de área verde e de R$ 80 000,00 por humano residente.\n\nA partir dessas informações e considerando um orçamento disponível de um bilhão de reais, o sistema de equações que permite calcular a área verde total (A) em metros quadrados e o número N de humanos residentes é\n\nA =100 002N",
+      "statement_md": "No hall de entrada do Inteli, Instituto de Tecnologia e Liderança, encontra-se um dos pontos mais procurados pelos visitantes para tirar fotos ou gravarem vídeos para suas mídias sociais.\n\nComo pode ser visto na foto, esta entrada consiste em dois lances de escadas e uma arquibancada, local onde os alunos podem acompanhar de um telão tudo que está acontecendo dentro do auditório.\n\nUma criança de 1 m encontra-se ao pé da escada, e deseja ouvir o som que sai da base do totem instalado ao final do primeiro lance de escadas. Esse lance de escadas tem 7 m de altura e 8 m de profundidade.\n\nA seguinte figura geométrica descreve a situação\n\n1 m\n\nEsta é uma vista lateral onde o triângulo ABC representa o primeiro lance de escadas. O\nsegmento 𝐴𝐷 = 1 m representa a criança ao pé da escada, e C é o ponto de onde parte o som do totem.\n\nQual o tempo, aproximadamente, que o som emitido pelo totem leva para chegar até à criança, em milissegundos, sabendo que o som se propaga em linha reta com velocidade de 343 m/s?",
       "options": [
         {
           "key": "A",
-          "text_md": ""
+          "text_md": "24"
         },
         {
           "key": "B",
-          "text_md": "1000 80000"
+          "text_md": "29"
         },
         {
           "key": "C",
-          "text_md": ""
+          "text_md": "37"
         },
         {
           "key": "D",
-          "text_md": ""
+          "text_md": "81"
         },
         {
           "key": "E",
-          "text_md": ""
-        }
-      ],
-      "correct_option": "E",
-      "solution_md": "● A área A deve ser calculada somando 100 000 ao produto de 2 metros quadrados pelo número N de habitantes.\n● A soma dos custos com área verde e habitação deve ser igual a 1 bilhão de reais, que é 1 000 000 000.\nAssim: A =100 000+ 2N\n\n1000A+80000N =1 000 000 000"
-    },
-    {
-      "external_code": "INTELI-2024-Q33",
-      "chapter_code": "CAP 3",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 3"
-      ],
-      "statement_md": "Um experimento realizado para testar um sistema de autenticação biométrica facial utilizou 5 pessoas. Entre essas pessoas, a média de idade foi de 21 anos; a mediana, 20 anos; e a moda, sendo um valor único, 26 anos.\n\nNessa situação, pode-se afirmar que a menor idade possível para um participante desse experimento foi de:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "13 anos"
-        },
-        {
-          "key": "B",
-          "text_md": "14 anos"
-        },
-        {
-          "key": "C",
-          "text_md": "18 anos"
-        },
-        {
-          "key": "D",
-          "text_md": "19 anos"
-        },
-        {
-          "key": "E",
-          "text_md": "21 anos"
+          "text_md": "200"
         }
       ],
       "correct_option": "B",
-      "solution_md": "Solução: Considere 𝑥, 𝑦, 𝑧, 𝑤 e 𝑞 as idades das 5 pessoas em ordem crescente. Uma vez que a quantidade de termos é ímpar, a mediana é o termo central, portanto z=20.\nComo a moda é 26 e existem dois termos acima de 20, é obrigatório que 𝑤 = 𝑞 = 26, caso contrário a sequência ou seria amodal (todos os termos apareceriam uma vez), ou a moda seria menor que 20, absurdo!\nUsando a média e os fatos anteriores\n𝑥 + 𝑦 + 20 + 26 + 26\n= 21 ⇒ 𝑥 + 𝑦 = 33 5\nO enunciado pede a menor idade possível de um dos participantes devemos, ou seja, 𝑥 mínimo e, portanto, 𝑦 máximo. Porém, 𝑦𝑚á𝑥 = 19 já que a sequência é unimodal e 𝑦 ≤ 𝑧.\nLogo, 𝑥𝑚í𝑛 = 14."
+      "solution_md": "Solução: Seja E o pé da perpendicular traçada por D.\n𝐸𝐷 = 𝐴𝐵 = 8 m e 𝐸𝐶 = 𝐶𝐵 − 𝐸𝐵 = 7 − 1 = 6 m, portando o triângulo ECD é pitagórico e 𝐶𝐷 = 10 m.\nA velocidade média é a razão entre deslocamento e tempo: ∆𝑠 10\n𝑉𝑚 = = ≅ 0,029 s = 29 ms.\n∆𝑡 343"
     },
     {
-      "external_code": "INTELI-2024-Q38",
+      "external_code": "INTELI-2024-Q49",
+      "chapter_code": "CAP 1",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 1",
+        "CAP 4"
+      ],
+      "statement_md": "Um complexo formado por 5 prédios receberá uma única antena de Wi-Fi, cujo sinal cobrirá\ntodo o conjunto. Essa antena será colocada no topo desse complexo e, sua cobertura circular, está identificada pela linha tracejada que contém exatamente quatro pontos do complexo, conforme mostra a planta baixa a seguir.\n\nOs prédios são quadrados, todos de lado 40 m. Nessas condições, qual é o percentual da área de cobertura de Wi-Fi ocupada pelo complexo de prédios?\nConsidere 𝜋 = 3,14.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "55%"
+        },
+        {
+          "key": "B",
+          "text_md": "47%"
+        },
+        {
+          "key": "C",
+          "text_md": "44%"
+        },
+        {
+          "key": "D",
+          "text_md": "40%"
+        },
+        {
+          "key": "E",
+          "text_md": "33%"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: Por simetria, a reta vertical a qual pertence a interseção de quatro prédios contêm o centro da circunferência e divide o lado do quadrado superior ao meio. Ligando este centro a dois vértices que pertencem a circunferência, temos a figura abaixo: Utilizando o Teorema de Pitágoras: 402 + (40 + 𝑥)2 = 𝑟2 ⇒ 3200 + 80𝑥 + 𝑥2 = 𝑟2 202 + (80 − 𝑥)2 = 𝑟2 ⇒ 6800 − 160𝑥 + 𝑥2 = 𝑟2\nSubtraindo as equações, −3600 + 240𝑥 = 0 ⇒ 𝑥 = 15 𝑚\n𝑟2 = 3200 + 80 × 15 + 152 = 3200 + 1200 + 225 = 4625 ⇒ 𝑟 = 5√185 m\nÁrea dos prédios: 5 × 402 = 8.000 m2\nÁrea de cobertura: 𝜋𝑟2 = 3,14 × 4625 = 14.522,5 m2 8.000\nPercentual: = 55% 14522,5"
+    },
+    {
+      "external_code": "INTELI-2024-Q39",
       "chapter_code": "CAP 1",
       "block_number": 1,
       "difficulty_tag": "facil",
@@ -113,108 +113,73 @@
       "solution_md": "Solução: A função cosseno oscila no intervalo [−1,1]. Como o sinal do cosseno em P é negativo, esta função será máxima se o cosseno for −1.\nNote que: cos𝜃 = −1 ⇒ 𝜃 = 𝜋 + 𝑘𝜋, 𝑘 ∈ ℤ. Assim,\n𝜋𝑥 − 3𝜋\n= 𝜋 + 𝑘𝜋 ⇒ 𝑥 = 11 + 𝑘, 𝑘 ∈ ℤ\n8\nComo 𝑥 representa um mês do ano, 𝑥 = 11 (novembro).\nSendo o cosseno −1, têm-se 𝑃𝑚á𝑥 = 5 + 3 = 8 centenas de reais, ou seja, o valor médio dos produtos pesquisados em novembro é R$ 800,00.\nPorém, 99% das pessoas estão dispostas a gastar até 2,5 ∙ 𝑃𝑚á𝑥 = 2,5 ∙ 800 = R$ 2.000,00.\nAssim, se o valor do produto passar de R$ 2.000,00 perdesse mais de 1% dos clientes."
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q13",
-      "chapter_code": "CAP 1",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 1"
-      ],
-      "statement_md": "Leia este texto e, em seguida, faça o que se pede.\n\nProcura por profissionais de tecnologia cresce 670% durante a pandemia\n\nA procura por profissionais de tecnologia cresceu cerca de 670% em 2020, em relação a 2019. Um dos profissionais mais procurados é o desenvolvedor, fundamental para o avanço da revolução tecnológica em curso.\n\n(...) No Brasil, durante o primeiro ano da pandemia, houve 85 mil novas vagas para quem lida com tecnologia.\n\n“Todas as empresas de tecnologia estão recrutando. Ao mesmo tempo, a gente também tem uma revisão do que é o formato de empresa do mundo de hoje”, diz o co-fundador da 99 Jobs, Eduardo Migliano.\n\nEssa revolução digital colocou os profissionais de tecnologia em um novo mundo. Entre as 10 profissões que mais cresceram no Brasil estão analista de sistemas, analista de suporte, analista de business\n\nintelligence e desenvolvedor.\n\nDisponível em: https://www.cnnbrasil.com.br/business/procura-por-profissionais-de-tecnologia-cresce-671-durante-a-pandemia/\nAcesso: 24 mar. 2022 (Adaptada).\n\nCom base nessas informações, o número de vagas abertas na área de tecnologia no ano de 2019, logo antes do início da pandemia, foi de, aproximadamente,",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "126."
-        },
-        {
-          "key": "B",
-          "text_md": "11 000."
-        },
-        {
-          "key": "C",
-          "text_md": "12 685."
-        },
-        {
-          "key": "D",
-          "text_md": "84 330."
-        },
-        {
-          "key": "E",
-          "text_md": "654 000."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2024-Q04",
-      "chapter_code": "CAP 3",
-      "block_number": 1,
-      "difficulty_tag": "facil",
-      "tags": [
-        "CAP 3",
-        "CAP 4",
-        "CAP 13"
-      ],
-      "statement_md": "Uma empresa de desenvolvimento de aplicativos mobile realizou uma pesquisa survey com o intuito de observar os tipos de aplicativos mais recorrentes nos celulares domésticos. Dessa forma, a partir dos dados coletados, foram obtidas as seguintes informações:\n\n• 120 participantes utilizam aplicativos de redes sociais; • 80 participantes utilizam aplicativos de jogos; • 60 participantes utilizam aplicativos de produção profissional; • 40 participantes utilizam aplicativos tanto de redes sociais quanto de jogos; • 30 participantes utilizam aplicativos tanto de redes sociais quanto de produção profissional; • 20 participantes utilizam aplicativos tanto de jogos quanto de produção profissional; • 10 participantes utilizam os três tipos de aplicativos.\n\nCom base nas respostas apresentadas, pode-se afirmar que o número de participantes que utilizou apenas um tipo de aplicativo corresponde a:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "110"
-        },
-        {
-          "key": "B",
-          "text_md": "160"
-        },
-        {
-          "key": "C",
-          "text_md": "180"
-        },
-        {
-          "key": "D",
-          "text_md": "240"
-        },
-        {
-          "key": "E",
-          "text_md": "360"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Seja A o conjunto das pessoas que utilizam aplicativos de redes sociais, B conjunto das pessoas que utilizam aplicativo de jogos e C conjunto das pessoas que utilizam aplicativos para produção profissional\nO Diagrama de Venn abaixo representa todas as informações do problema: Logo, o número de pessoas que utilizam apenas um dos aplicativos é: 60 +  30 +  20 = 110."
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q03",
+      "external_code": "INTELI-2024-Q13",
       "chapter_code": "CAP 4",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
         "CAP 4"
       ],
-      "statement_md": "Sabe-se que as publicidades online são exibidas para os usuários de acordo com as informações pessoais e com as preferências de busca. Recentemente, determinada profissional, responsável pela administração de um banco de dados publicitários, percebeu que seu acervo estava categorizado e configurado para exibição de acordo com duas características do usuário: sexo, masculino ou feminino, e idade, jovem ou sênior. A profissional, no entanto, notou que parte do acervo se encontrava em duplicidade, pois havia propagandas que possuíam requisitos de exibição tanto para idades quanto para sexos específicos.\n\nSabendo que existem 375 anúncios distintos nesse banco de dados, sendo 258 propagandas catalogadas de acordo com o sexo e 217 publicidades indexadas de acordo com a idade, pode-se afirmar que a quantidade de anúncios em duplicidade é igual a",
+      "statement_md": "Um jogo em Realidade Aumentada (RA), denominado “PARCEIROS”, simula dois avatares que fazem o papel de “parceiros” do jogador e o acompanham em um mapa real da região onde esse personagem se encontra. O jogador, com o uso de um celular ou tablet, ao abrir o jogo, tem o mapa da região que apresenta estes dois “parceiros” em algum local próximo.\n\nConsidere que a posição do jogador em um mapa com divisões em metros e cuja posição por coordenadas cartesianas seja (8, 26) e que as posições de seus “parceiros” em certo momento sejam (𝑘, −10) e (10, 𝑘), com 𝑘 variando no conjunto dos números reais.\n\nExistem dois momentos em que o jogador e os avatares estarão alinhados. Determine o valor de\n𝑘 onde esse alinhamento ocorrerá, considerando que o jogador e o avatar do 1º quadrante estarão o mais próximo possível.",
       "options": [
         {
           "key": "A",
-          "text_md": "21."
+          "text_md": "14"
         },
         {
           "key": "B",
-          "text_md": "41."
+          "text_md": "20"
         },
         {
           "key": "C",
-          "text_md": "50."
+          "text_md": "25"
         },
         {
           "key": "D",
-          "text_md": "82."
+          "text_md": "30"
         },
         {
           "key": "E",
-          "text_md": "100."
+          "text_md": "50"
         }
       ],
-      "correct_option": "E",
-      "solution_md": null
+      "correct_option": "A",
+      "solution_md": "Solução: Para que os três pontos estejam alinhados: 8 26 1\n| 𝑘 −10 1| = 0 ⇒ −80 + 260 + 𝑘2 + 100 − 8𝑘 − 26𝑘 = 0 ⇒ 𝑘2 − 34𝑘 + 280 = 0 10 𝑘 1\n⇒ 𝑘 = 14  ou  𝑘 = 20\nO avatar do 1º quadrante pode estar em (10, 14) ou (10, 20). Considerando estes dois pontos, o mais próximo do jogador de coordenadas (8, 26) será o (10, 20), ou seja, 𝑘 =  20."
+    },
+    {
+      "external_code": "INTELI-2022-1-Q20",
+      "chapter_code": "CAP 2",
+      "block_number": 1,
+      "difficulty_tag": "facil",
+      "tags": [
+        "CAP 2",
+        "CAP 6"
+      ],
+      "statement_md": "Uma das maneiras de reduzir o aquecimento excessivo de um processador é o underclocking, termo usado para descrever a redução proposital da velocidade de processamento.\nPor estar com problemas de aquecimento, um técnico decide reduzir a velocidade do processador de uma máquina para 80% de sua velocidade máxima. Considere que essa máquina necessita de 1 hora para que o processamento de determinada tarefa seja concluído na velocidade máxima.\n\nApós a redução adotada pelo técnico, o tempo de processamento dessa mesma tarefa passará a ser de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "12 minutos."
+        },
+        {
+          "key": "B",
+          "text_md": "48 minutos."
+        },
+        {
+          "key": "C",
+          "text_md": "1 hora e 12 minutos."
+        },
+        {
+          "key": "D",
+          "text_md": "1 hora e 15 minutos."
+        },
+        {
+          "key": "E",
+          "text_md": "1 hora e 25 minutos."
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "PágPiángian a2 410"
     },
     {
       "external_code": "INTELI-2024-Q03",
@@ -252,282 +217,355 @@
       "solution_md": "Solução: Seja 𝑎𝑛 o número de pessoas que recebem a notícia na interação 𝑛.\nPelo enunciado: 𝑎𝑛 = 2𝑎𝑛−1 e 𝑎1 = 100.\nA sequência é uma PG de razão de razão 2. Pela fórmula do termo geral: 𝑎𝑛 = 𝑞𝑛−1𝑎1 ⇒ 𝑎11 = 210 × 100 = 102.400."
     },
     {
-      "external_code": "INTELI-2024-Q13",
+      "external_code": "INTELI-2024-Q11",
       "chapter_code": "CAP 4",
       "block_number": 1,
       "difficulty_tag": "facil",
       "tags": [
-        "CAP 4"
-      ],
-      "statement_md": "Um jogo em Realidade Aumentada (RA), denominado “PARCEIROS”, simula dois avatares que fazem o papel de “parceiros” do jogador e o acompanham em um mapa real da região onde esse personagem se encontra. O jogador, com o uso de um celular ou tablet, ao abrir o jogo, tem o mapa da região que apresenta estes dois “parceiros” em algum local próximo.\n\nConsidere que a posição do jogador em um mapa com divisões em metros e cuja posição por coordenadas cartesianas seja (8, 26) e que as posições de seus “parceiros” em certo momento sejam (𝑘, −10) e (10, 𝑘), com 𝑘 variando no conjunto dos números reais.\n\nExistem dois momentos em que o jogador e os avatares estarão alinhados. Determine o valor de\n𝑘 onde esse alinhamento ocorrerá, considerando que o jogador e o avatar do 1º quadrante estarão o mais próximo possível.",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "14"
-        },
-        {
-          "key": "B",
-          "text_md": "20"
-        },
-        {
-          "key": "C",
-          "text_md": "25"
-        },
-        {
-          "key": "D",
-          "text_md": "30"
-        },
-        {
-          "key": "E",
-          "text_md": "50"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Para que os três pontos estejam alinhados: 8 26 1\n| 𝑘 −10 1| = 0 ⇒ −80 + 260 + 𝑘2 + 100 − 8𝑘 − 26𝑘 = 0 ⇒ 𝑘2 − 34𝑘 + 280 = 0 10 𝑘 1\n⇒ 𝑘 = 14  ou  𝑘 = 20\nO avatar do 1º quadrante pode estar em (10, 14) ou (10, 20). Considerando estes dois pontos, o mais próximo do jogador de coordenadas (8, 26) será o (10, 20), ou seja, 𝑘 =  20."
-    },
-    {
-      "external_code": "INTELI-2025-Q41",
-      "chapter_code": "CAP 10",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 10"
-      ],
-      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ser ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nNo entanto, o RGB não é o único formato de representação das cores. Um outro existente, amplamente utilizado em processamento de vídeo, é o YUV, correspondente a luminância (Y), crominância azul (U) e crominância vermelha (V).\n\nPara converter um pixel no formato RGB para YUV, aplica-se uma matriz de transformação, indicada abaixo:\n\n0,299 −0,147    0,615\n𝑌𝑈𝑉 = 𝑅𝐺𝐵 × [0,577 −0,289 −0,515]\n\n0,124 0,436 −0,100\n\nA partir da matriz de transformação acima, qual seriam as representações de um pixel preto (RGB [𝟎 𝟎 𝟎]) e branco (RGB [𝟐𝟓𝟓 𝟐𝟓𝟓 𝟐𝟓𝟓]) no formato YUV?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "preto: [0,299 −0,289 −0,100]; branco: [255 255 255]"
-        },
-        {
-          "key": "B",
-          "text_md": "preto: [0 0 0]; branco: [1 0 0]"
-        },
-        {
-          "key": "C",
-          "text_md": "preto: [0 0 0]; branco: [255 0 0]"
-        },
-        {
-          "key": "D",
-          "text_md": "preto: [1 0 0]; branco: [0 0 0]"
-        },
-        {
-          "key": "E",
-          "text_md": "preto: [0 0 0]; branco: [196 −55 122]"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução:  Pixel preto 0,299 −0,147    0,615\n𝑌𝑈𝑉 = [0 0 0] × [0,577 −0,289 −0,515] = [0 0 0] 0,124 0,436 −0,100\nPixel branco 0,299 −0,147    0,615\n𝑌𝑈𝑉 = [255 255 255] × [0,577 −0,289 −0,515] 0,124 0,436 −0,100"
-    },
-    {
-      "external_code": "INTELI-2022-1-S2-Q23",
-      "chapter_code": "CAP 9",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 9",
+        "CAP 4",
         "CAP 6"
       ],
-      "statement_md": "Como forma de economizar banda e transmitir mais rapidamente as mensagens, um aplicativo de mensagens usará códigos numéricos para identificar emojis.\n\nCada emoji será associado a um único número binário, cuja sequência está exemplificada a seguir:\n\nBase 10 1 2 3 4 5 6 7 8 9 10 ...\nBinário 1 10 11 100 101 110 111 1000 1001 1010 ...\n\nOs desenvolvedores preveem que o aplicativo tenha 100 emojis. Assim, eles devem escolher um tamanho de código que seja capaz de enumerar a quantidade correta de emojis – por exemplo, para 10 emojis, seria necessário um código de 4 dígitos.\n\nDessa forma, o número de dígitos do código utilizado para esse aplicativo deve ser, no mínimo, de",
+      "statement_md": "Um sistema de inteligência artificial começa seu aprendizado sem saber quase nada e precisa analisar vários acontecimentos em busca de relações de causa e consequência. Diante disso, considere que uma IA, ao analisar vídeos, tenta entender quedas e que, inicialmente, não entende que existe uma força gravitacional atuando.\n\nEssa IA analisará um conjunto de situações em que existe um “antes” e um “depois” em busca de analisar esta proposição:\n\nSE “corpo está no ar”, ENTÃO “corpo cai”.\n\nNeste quadro, a análise de vídeo está parcialmente concluída nas situações de I até IV:\n\nPara avaliar se a proposição é verdadeira, é necessário concluir a análise de vídeo:",
       "options": [
         {
           "key": "A",
-          "text_md": "4 dígitos."
+          "text_md": "da situação I."
         },
         {
           "key": "B",
-          "text_md": "6 dígitos."
+          "text_md": "das situações I ou III."
         },
         {
           "key": "C",
-          "text_md": "7 dígitos."
+          "text_md": "das situações I ou IV."
         },
         {
           "key": "D",
-          "text_md": "8 dígitos."
+          "text_md": "das situações II ou IV."
         },
         {
           "key": "E",
-          "text_md": "40 dígitos."
+          "text_md": "de todas as situações."
         }
       ],
       "correct_option": "C",
       "solution_md": null
     },
     {
-      "external_code": "INTELI-2025-Q18",
-      "chapter_code": "CAP 7",
-      "block_number": 2,
-      "difficulty_tag": "medio",
+      "external_code": "INTELI-2022-1-Q09",
+      "chapter_code": "CAP 3",
+      "block_number": 1,
+      "difficulty_tag": "facil",
       "tags": [
-        "CAP 7",
-        "CAP 9"
+        "CAP 3",
+        "CAP 8"
       ],
-      "statement_md": "Em computação, é muito comum desenvolver soluções baseadas em números binários.\nOs circuitos digitais são construídos utilizando essa base numérica, mas as aplicações vão muito além, cobrindo casos como redes neurais, manipulação de bits e criptografia.\nParticularmente em criptografia, uma aplicação de números binários é na chamada cifra de chave única ou cifra de uso único, uma técnica de criptografia que é considerada inquebrável. Nessa técnica, as chaves são usadas apenas uma vez e precisam ser descartadas logo em seguida.\n\nPara desenvolver o algoritmo da cifra de chave única, é utilizado um operador chamado 𝑿𝑶𝑹, também conhecido por ou exclusivo. Esse operador é usado para combinar dois valores binários com mesmo número de algarismos. Para cada algarismo, o resultado da operação é 0 se eles forem iguais entre si, e 1 se forem diferentes entre si. Ou seja:\n\n1 𝑋𝑂𝑅 0 =  1 1 𝑋𝑂𝑅 1 =  0 0 𝑋𝑂𝑅 1 =  1 0 𝑋𝑂𝑅 0 =  0\n\nUma empresa de segurança cibernética usa o algoritmo de cifra de chave única para criptografar imagens sensíveis. Uma imagem de teste, convertida em um número binário, possui valor 𝑨 =  𝟏𝟎𝟎𝟏𝟏. A chave usada para o teste foi 𝑩 =  𝟎𝟎𝟏𝟏𝟏.\n\nSabendo desses valores, qual é o resultado da operação 𝑨 𝑿𝑶𝑹 𝑩?",
+      "statement_md": "Uma jovem investidora, pensando em expandir seus negócios, decide estudar um pouco sobre criptomoedas. Essas moedas digitais são compradas e vendidas em todo o mundo por meio de um sistema eletrônico, no entanto seus valores são muito oscilantes ao longo do dia.\nPensando nisso, a investidora decidiu analisar os valores máximos atingidos por uma criptomoeda a cada duas horas ao longo de um dia.\n\nHora 2 4 6 8 10 12 14 16 18 20 22 24\nValor máximo da\n\ncriptomoeda em reais (R$) 6,68 6,62 6,55 6,54 6,62 6,66 6,74 6,65 6,86 6,94 6,92 6,98\n\nDiante dessas informações, a mediana dos valores máximos da criptomoeda apresentados nessa tabela corresponde a",
       "options": [
         {
           "key": "A",
-          "text_md": "00111"
+          "text_md": "R$ 6,62."
         },
         {
           "key": "B",
-          "text_md": "10011"
+          "text_md": "R$ 6,66."
         },
         {
           "key": "C",
-          "text_md": "11100"
+          "text_md": "R$ 6,67."
         },
         {
           "key": "D",
-          "text_md": "10100"
+          "text_md": "R$ 6,70."
         },
         {
           "key": "E",
-          "text_md": "10101"
+          "text_md": "R$ 6,73."
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2024-Q44",
+      "chapter_code": "CAP 7",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7"
+      ],
+      "statement_md": "Em uma feira de inovação tecnológica, há um setor que contém 6 estandes dispostos um ao lado do outro. Para apresentar seus produtos, 4 diferentes startups de educação deverão ocupar cada um desses 6 estandes disponíveis, de forma que cada uma dessas startups sempre tenha pelo menos uma outra ao seu lado.\n\nNo caso abaixo, por exemplo, ao lado de cada uma das startups, há outra de educação:\n\nNeste outro caso apresentado, a startup indicada pelo número 4 não possui uma outra ao seu lado e, desse modo, elas não poderão estar dispostas dessa forma:\n\nAlém disso, sabe-se que 6 pessoas estarão presentes no horário de abertura da feira.\n\nA quantidade de maneiras distintas das quatro startups serem dispostas nesse setor recebendo todas pelo menos um dos 6 visitantes no horário de abertura é.",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "224.640"
+        },
+        {
+          "key": "B",
+          "text_md": "9.360"
+        },
+        {
+          "key": "C",
+          "text_md": "1.560"
+        },
+        {
+          "key": "D",
+          "text_md": "720"
+        },
+        {
+          "key": "E",
+          "text_md": "6"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2025-Q34",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 9",
+        "CAP 7"
+      ],
+      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo 4 deles numéricos (algarismos de 0 até\n9) e 4 deles alfabéticos (26 letras maiúsculas e 26 letras minúsculas disponíveis).\n\nQual o número de hashes possíveis para que todos os caracteres alfabéticos maiúsculos apareçam antes de todos os caracteres alfabéticos minúsculos, e que algarismos e letras apareçam alternados dento do hash?\n\nExemplos de hashes válidos: A0Z0C8d1, 1B5a3u4b, C2E0C5D3",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "264 × 105"
+        },
+        {
+          "key": "B",
+          "text_md": "264 × 104"
+        },
+        {
+          "key": "C",
+          "text_md": "2 × 264 × 104"
+        },
+        {
+          "key": "D",
+          "text_md": "2 × 524 × 104"
+        },
+        {
+          "key": "E",
+          "text_md": "524 × 105"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: I. Para a posição das letras e dos números, temos, LNLNLNLN ou NLNLNLNL\n2 possibilidades\nII. Para a escolha dos números, temos, 104 possibilidades\nIII. Para a escolha dos algarismos temos: Seja 𝑘 o número de letras maiúsculas, 𝑘 ∈ {0, 1, 2, 3, 4}, teremos 4 − 𝑘 letras minúsculas\nNa escolha das letras: 26𝑘 × 264−𝑘 = 264. Como temos 5 possíveis valores de 𝑘, temos, 5 × 264  possibilidades\nTotal de hashes: 2 × 104 × 5 × 264 = 264 × 105"
+    },
+    {
+      "external_code": "INTELI-2025-Q52",
+      "chapter_code": "CAP 8",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Você submeteu uma nova mensagem ao algoritmo de análise e recebeu um resultado positivo. Qual é a probabilidade de a mensagem ser spam?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0,29"
+        },
+        {
+          "key": "B",
+          "text_md": "0,33"
+        },
+        {
+          "key": "C",
+          "text_md": "0,37"
+        },
+        {
+          "key": "D",
+          "text_md": "0,41"
+        },
+        {
+          "key": "E",
+          "text_md": "0,45"
         }
       ],
       "correct_option": "D",
-      "solution_md": "Solução: Comparando algarismo a algarismo vemos que, o segundo, o quarto e o quinto algarismos são iguais, enquanto o primeiro e terceiro diferentes.\nLembrando que para algarismos iguais o operador 𝑋𝑂𝑅 retorna 0, e para diferentes retorna 1 a sequência será: 10100"
+      "solution_md": "Solução: 𝑃(+ | 𝑠𝑝𝑎𝑚) × 𝑃(spam)\n𝑃(spam | +) = =\n𝑃(+) 80% × 15% 80 × 15\n𝑃(spam | +) = = ≅ 0,41 80% × 15% + 20% × (100 − 15)% 80 × 15 + 20 × 85"
     },
     {
-      "external_code": "INTELI-2022-1-S2-Q12",
-      "chapter_code": "CAP 10",
+      "external_code": "INTELI-2024-Q09",
+      "chapter_code": "CAP 9",
       "block_number": 2,
-      "difficulty_tag": "medio",
+      "difficulty_tag": "media",
       "tags": [
-        "CAP 10",
+        "CAP 9"
+      ],
+      "statement_md": "Um dos mecanismos de liberação de espaço de armazenamento em um celular é a busca por arquivos duplicados. Uma vez encontrado um arquivo duplicado, ele pode ser excluído para que todo o espaço que ele ocupa seja liberado.\n\nEsse processo pode ser demorado porque o software deve comparar cada arquivo com todos os outros do computador, verificando-se, assim, todos os pares de arquivos possíveis. Ademais, cada par de arquivos só precisa ser verificado uma única vez.\n\nDiante disso, considere que cada operação de comparação entre dois arquivos demanda 0,001 segundo. O tempo necessário para verificar todos os arquivos de um celular com 4.000 arquivos\né de aproximadamente:",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4 s"
+        },
+        {
+          "key": "B",
+          "text_md": "8 s"
+        },
+        {
+          "key": "C",
+          "text_md": "133 min"
+        },
+        {
+          "key": "D",
+          "text_md": "266 min"
+        },
+        {
+          "key": "E",
+          "text_md": "400 min"
+        }
+      ],
+      "correct_option": "C",
+      "solution_md": "Solução: Para formar todos os pares de arquivos possíveis uma única vez podemos utilizar combinação simples 4000! 4000 × 3999\n𝐶4000,2 = = = 7.998.000 3998! ∙ 2! 2\nCada par demora 0,001 s, assim o tempo necessário será: 7998 7.998.000 × 0,001 = 7998 s =  min = 133,3 min 60"
+    },
+    {
+      "external_code": "INTELI-2025-Q40",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 9",
+        "CAP 6",
+        "CAP 7"
+      ],
+      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo 4 deles numéricos (algarismos de 0 até\n9) e 4 deles alfabéticos (26 letras maiúsculas e 26 letras minúsculas disponíveis).\n\nQual o número de hashes possíveis para que todos os caracteres numéricos sejam distintos e apareçam em ordem crescente?\n\nObservação: Uma sequência é dita crescente quando cada termo é maior que o termo anterior da sequência.\n\nExemplos de hashes válidos: AZ01C8d9, B15a8u9b, C0E1C6D7",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "14.700 × 524"
+        },
+        {
+          "key": "B",
+          "text_md": "70 × 524"
+        },
+        {
+          "key": "C",
+          "text_md": "210 × 524"
+        },
+        {
+          "key": "D",
+          "text_md": "104 × 524"
+        },
+        {
+          "key": "E",
+          "text_md": "1.440 × 524"
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": "Solução: I. Escolha da posição dos caracteres: 𝐶4 8!\n8 = = 70 4!4!\nII. Escolha dos algarismos: 1\n𝐶4 0!\n10 = = 210 6!4!\nIII. Ordem dos algarismos: 1 (ordem crescente)\nIV. Letras: 524\nTotal de hashes: 70 × 210 × 524 = 14.700 × 524"
+    },
+    {
+      "external_code": "INTELI-2025-Q46",
+      "chapter_code": "CAP 9",
+      "block_number": 2,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 9",
+        "CAP 6",
+        "CAP 7"
+      ],
+      "statement_md": "Em um sistema de blockchain, cada bloco de dados é identificado por um hash único, que\né gerado usando um algoritmo criptográfico. Esses hashes são fundamentais para garantir a segurança e a integridade da rede. Suponha que um determinado blockchain utiliza um algoritmo que gera hashes de 8 caracteres, sendo todos os caracteres um algarismo de 0 até 9.\n\nQual o número de hashes possíveis em que todos os caracteres aparecem em ordem não decrescente?\n\nObservação: Dizemos que uma sequência é não decrescente quando cada termo da sequência é maior ou igual ao termo imediatamente anterior.\n\nExemplos de hashes válidos: 00123345, 23456789, 22222222",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "6.400"
+        },
+        {
+          "key": "B",
+          "text_md": "12.870"
+        },
+        {
+          "key": "C",
+          "text_md": "14.550"
+        },
+        {
+          "key": "D",
+          "text_md": "16.280"
+        },
+        {
+          "key": "E",
+          "text_md": "24.310"
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "Solução: Basta definir quantas vezes aparece cada algarismo, uma vez que a ordem já está\ndefinida. Seja 𝑥𝑖  a quantidade de vezes que o algarismo 𝑖 aparece no hash, temos,\n𝑥0 + 𝑥1 + 𝑥2+. . . +𝑥9 = 8\nO número de soluções inteiras não-negativas dessa equação é: 𝑃9,8 17!\n17 = = 24.310 9!8!"
+    },
+    {
+      "external_code": "INTELI-2022-2-Q01",
+      "chapter_code": "CAP 7",
+      "block_number": 3,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 7",
         "CAP 13",
         "CAP 1"
       ],
-      "statement_md": "Uma montadora produz computadores de três categorias diferentes: Profissional, Iniciante e Gamer. Em cada modelo, pode ser instalado um tipo de ventoinha de resfriamento, cujos tamanhos disponíveis podem ser estes três: P, M, G. A matriz [ventoinha – computador] indica a quantidade de unidades de ventoinhas instaladas em cada modelo:\n\nA quantidade Q de computadores produzidos em certo mês é dada por esta matriz [computador – quantidade]:\n\nO produto da matriz [ventoinha – computador] pela matriz [computador – quantidade] é:\n\nCom base nessas informações, pode-se afirmar que, nesse mês, a quantidade de unidades de computadores produzida por essa montadora foi",
+      "statement_md": "Os metaversos são espaços virtuais cujo objetivo é criar uma realidade por meio de um mundo virtual –\nusualmente – online, multijogador e compartilhado. Diante disso, uma ferramenta indispensável para esses espaços é a possibilidade de criar e personalizar determinado personagem, adicionando variedade, representatividade e unicidade no universo ficcional.\n\nAdemais, um projeto embrionário de um metaverso tem as seguintes possibilidades para personalização do personagem no ato de sua criação:\n\nTipo de personalização Quantidade de possibilidades\nCabelo 8\n\nCor dos olhos 5\nFormato de rosto 4\n\nBlusa 5\nCalça 8\n\nSapato 7\n\nConsiderando que os desenvolvedores decidam adicionar um novo tipo de personalização para que existam, no mínimo, 200 000 combinações distintas, qual a menor quantidade de possibilidades que deve haver para essa nova categoria?",
       "options": [
         {
           "key": "A",
-          "text_md": "120."
+          "text_md": "4 possibilidades."
         },
         {
           "key": "B",
-          "text_md": "150."
+          "text_md": "5 possibilidades."
         },
         {
           "key": "C",
-          "text_md": "200."
+          "text_md": "22 possibilidades."
         },
         {
           "key": "D",
-          "text_md": "470."
+          "text_md": "23 possibilidades."
         },
         {
           "key": "E",
-          "text_md": "493."
-        }
-      ],
-      "correct_option": "D",
-      "solution_md": null
-    },
-    {
-      "external_code": "INTELI-2024-Q12",
-      "chapter_code": "CAP 10",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 10",
-        "CAP 17",
-        "CAP 13"
-      ],
-      "statement_md": "O conectivo se p, então q obedece a seguinte tabela verdade:\n\np q p --> q\nV V V\nV F F\nF V V\nF F V\n\nRepare que uma implicação desse tipo só é falsa quando p é verdadeira, porém q não.\n\nNa situação I p é verdadeira (linhas 1 e 2 da tabela). Repare que nesse caso não temos como saber se a sentença é verdadeira, isso depende essencialmente da proposição q.\n\nNa situação IV q é falsa (linhas 2 e 4 tabela). Repare que nesse caso não temos como saber se a sentença é verdadeira, isso depende essencialmente da proposição p.\n\nNa situação II p é falsa (linhas 3 e 4 da tabela). Repare que nesses casos a sentença sempre é\nverdadeira, não sendo necessária nenhuma conclusão sobre q.\n\nNa situação III q é verdadeira (linhas 1 e 3 da tabela). Repare que nesses casos a sentença sempre\né verdadeira, não sendo necessária nenhuma conclusão sobre p.\n\nProcesso de Admissão 2024.1 – Instituto de Tecnologia e Liderança\n\nComo forma de manter o sigilo na troca de documentos de forma online entre a matriz de uma empresa e suas filiais, foi criado um código, reconhecido somente entre os usuários autorizados nessa tarefa.\n\nEsse código foi elaborado usando formas triangulares de tal maneira que cada uma representa os algarismos da base 4, seguindo o esquema a seguir:\n\nSempre que um arquivo precisa ser aberto, o sistema gera uma nova sequência com algumas dessas formas triangulares formando um número na base 4. O usuário, então, deve digitar seu valor correspondente na base 16 para poder abri-lo.\n\nAo executar a tarefa de abrir um novo arquivo, um usuário recebeu o seguinte código para decifrar:\n\nNesse caso, o número que o usuário deveria digitar para ter acesso ao arquivo é o:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "15"
-        },
-        {
-          "key": "B",
-          "text_md": "61"
-        },
-        {
-          "key": "C",
-          "text_md": "327"
-        },
-        {
-          "key": "D",
-          "text_md": "363"
-        },
-        {
-          "key": "E",
-          "text_md": "807"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: A figura representa a sequência 30213, lembrando que esta sequência está na base 4.\nPassando para a base 10, através da própria definição de bases de numeração: (30213)4 = 3 ∙ 44 + 0 ∙ 43 + 2 ∙ 42 + 1 ∙ 41 + 3 ∙ 40 = 807\nAgora passando para a base 16, utilizando divisões sucessivas: ou seja, 807 = (327)16"
-    },
-    {
-      "external_code": "INTELI-2024-Q24",
-      "chapter_code": "CAP 10",
-      "block_number": 2,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 10"
-      ],
-      "statement_md": "Para verificar os custos de novas tecnologias inseridas em seus carros elétricos, uma montadora fez um levantamento dos custos unitários, em reais, de tela LED, de alto-falantes e de sensor de estacionamento, indicados, respectivamente, em cada linha da matriz A abaixo:\n\n550\n𝐴 = [225]\n\n180\n\nA matriz B fornece a quantidade de telas LED, a de alto-falantes e a de sensores de estacionamento utilizados na fabricação de cada modelo – entrada, intermediário e completo –\nindicadas em cada linha e nessa ordem.  Mas veja que a quantidade de sensores de estacionamento para o modelo completo, representada por 𝑥, ainda não está definida.\n\n1 3 5\n𝐵 = [2 5 5]\n\n5 7 𝑥\n\nO gasto total com telas LED, alto-falantes e sensores de estacionamento para a fabricação de 500 veículos do modelo de entrada, 800 veículos do modelo intermediário e 1.000 veículos do modelo completo não pode passar de R$ 9.450.000,00. Nessa situação, o maior valor para 𝑥\ndeve ser:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "6"
-        },
-        {
-          "key": "B",
-          "text_md": "7"
-        },
-        {
-          "key": "C",
-          "text_md": "8"
-        },
-        {
-          "key": "D",
-          "text_md": "9"
-        },
-        {
-          "key": "E",
-          "text_md": "10"
-        }
-      ],
-      "correct_option": "C",
-      "solution_md": "Solução: O produto das duas matrizes resulta no custo de cada modelo por linha 1 3 5 550 1 × 550 + 3 × 225 + 5 × 180 2125 [2 5 5] [225] = [2 × 550 + 5 × 225 + 5 × 180] = [ 3125 ] 5 7 𝑥 180 5 × 550 + 7 × 225 + 𝑥 × 180 4325 + 180𝑥\nO produto dessa matriz pelo vetor linha que representa a quantidade de cada modelo resulta no custo total da empresa 2125 [500 800 1000] [ 3125 ] =\n4325 + 180𝑥\n= [500 × 2125 + 800 × 3125 + 1000 × (4325 + 180𝑥)] =\n= [7.887.500 + 180.000𝑥]\nAssim, 𝑥 satisfaz a seguinte inequação: 7.887.500 + 180.000𝑥 ≤ 9.450.000 ⟹ 𝑥 ≤ 8,6806.\nComo x é inteiro, 𝑥𝑀Á𝑋  =  8."
-    },
-    {
-      "external_code": "INTELI-2025-Q35",
-      "chapter_code": "CAP 10",
-      "block_number": 3,
-      "difficulty_tag": "medio",
-      "tags": [
-        "CAP 10"
-      ],
-      "statement_md": "Um pixel é uma unidade de uma imagem digital que representa um ponto de cor. Essa cor pode ser retratada usando diferentes formatos, sendo o mais comum o RGB, que indica proporções das cores vermelha (R), verde (G) e azul (B). Um pixel, então, pode ser ter sua cor apresentada como uma matriz 1 × 3, como abaixo:\n\npixel = [𝑅  𝐺  𝐵]\n\nCada elemento da matriz é um número que varia entre 0 e 255. Portanto, um pixel de cor [255 0 0] possui o máximo possível de vermelho e nenhum componente de verde ou azul. Um pixel de cor [0 0 0] não possui nenhum componente de cor, ou seja, está na cor preta. Já um pixel de cor [255 255 255] possui o máximo dos três componentes, aparecendo como branco no computador.\n\nUm uso bem comum em aplicativos de edição de imagem é o de filtros para intensificar determinadas cores. Os filtros são matrizes numéricas 3 × 3, que são aplicados a cada um dos pixels de uma imagem para gerar o resultado com o efeito desejado. Ou seja:\n\nnovo_pixel = pixel × filtro\n\nConsidere agora que você está desenvolvendo um novo filtro para uma rede social de imagens, que deve tornar a imagem mais quente. Imagens mais quentes possuem os componentes vermelho e verde mais acentuados (ou seja, maiores), enquanto o componente azul é mantido igual.\n\nDentre as opções abaixo, qual poderia ser usado para cumprir o objetivo do filtro?\n\n1,3 0,1 0,0\n\n[0,1 1,3 0,0] 0,0 0,0 1,0\n\n1,3 0,1 0,0 [0,1 1,3 0,5] 0,0 0,5 1,3\n\n0,8 0,0 0,0 [0,0 1,0 0,0] 0,0 0,0 1,0\n\n1,0 0,0 0,0 [0,0 1,3 0,0]",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "0,0 0,0 1,0"
-        },
-        {
-          "key": "B",
-          "text_md": "1,3 0,1 0,0"
-        },
-        {
-          "key": "C",
-          "text_md": "[0,1 1,3 0,0]"
-        },
-        {
-          "key": "D",
-          "text_md": "0,0 0,0 0,0"
-        },
-        {
-          "key": "E",
-          "text_md": "𝑎11 𝑎12 𝑎13"
+          "text_md": "41 possibilidades."
         }
       ],
       "correct_option": "B",
-      "solution_md": "Solução:  Seja novo_pixel = [𝑅′  𝐺′  𝐵′] = [𝑅  𝐺  𝐵] × [𝑎21 𝑎22 𝑎23] .\n𝑎31 𝑎32 𝑎33 1,3 0,1 0,0 [𝑅′ 𝐺′ 𝐵′] = [𝑅  𝐺  𝐵] × [0,1 1,3 0,0] = [1,3𝑅 + 0,1𝐵    0,1𝑅 + 1,3𝐺     𝐵] 0,0 0,0 1,0\nCONTINUA NA PÁGINA SEGUINTE"
+      "solution_md": "A quantidade de combinações é expressa pelo produto das quantidades de cada tipo de possibilidade. Portanto: 8.5.4.5.8.7. ___ ≥ 200 000\nDessa forma, tem-se que: 8.5.4.5.8.7. x ≥ 200 000 44 800 . 𝑥 ≥ 200 000\n𝑥 ≥ 4,46\nPortanto, como o número de possibilidades deve ser um valor inteiro, tem-se que x é, no mínimo, 5."
+    },
+    {
+      "external_code": "INTELI-2023-Q11",
+      "chapter_code": "CAP 18",
+      "block_number": 3,
+      "difficulty_tag": "dificil",
+      "tags": [
+        "CAP 18",
+        "CAP 13",
+        "CAP 1"
+      ],
+      "statement_md": "O número de vendas de carros elétricos vem crescendo muito nos últimos anos. Esse mercado, no entanto, ainda sofre com a desconfiança de consumidores que pretendem fazer viagens longas e que se preocupam com a baixa autonomia, demora na recarga e quantidade de postos de abastecimento.\n\nUm veículo que se destaca nesse quesito é o sedã Lucid Air, que percorre cerca de 840 km com uma recarga de bateria completa. Para competir com ele, uma startup norte-americana equipou um Tesla Model S com um protótipo de sua bateria e realizou testes de autonomia.\n\nSuponha que, para determinar essas autonomias, ambos os veículos deram voltas nesta pista:\n\nDespreze a largura da pista e use 3 como aproximação para . Considerando que o modelo Tesla Model S foi capaz de dar 148 voltas a mais que o Lucid Air, é possível concluir que, utilizando o protótipo de bateria da startup, a autonomia do\nTesla Model S durante o teste foi de",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 075 km."
+        },
+        {
+          "key": "B",
+          "text_md": "1 210 km."
+        },
+        {
+          "key": "C",
+          "text_md": "1 267 km."
+        },
+        {
+          "key": "D",
+          "text_md": "1 390 km."
+        },
+        {
+          "key": "E",
+          "text_md": "1 419 km."
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": null
     },
     {
       "external_code": "INTELI-2024-Q07",
@@ -565,278 +603,247 @@
       "solution_md": "Solução: Seja 𝑡 o número de horas que cada funcionário trabalha, 𝑗 o número de desenvolvedores júniores e 𝑠 o número de desenvolvedores sêniores. Do enunciado: 3𝑡𝑗 + 5𝑡𝑠 = 1900  (∗)\n{\n2𝑡𝑗 + 3𝑡𝑠 = 1200  (∗∗)\nEliminando o termo 𝑡𝑠, 5 ∙ (∗∗) − 3 ∙ (∗):  𝑡𝑗 = 300. Substituindo em (∗): 900 + 5𝑡𝑠 = 1900 ⇒ 𝑡𝑠 = 200\nSomando os dois valores obtidos e usando que o total de funcionários é 20: 𝑡𝑗 + 𝑡𝑠 = 500 ⇒ 𝑡(𝑗 + 𝑠) = 500 ⇒ 𝑡 × 20 = 500 ⇒ 𝑡 = 25"
     },
     {
-      "external_code": "INTELI-2025-Q30",
-      "chapter_code": "CAP 15",
+      "external_code": "INTELI-2024-Q43",
+      "chapter_code": "CAP 14",
       "block_number": 3,
       "difficulty_tag": "dificil",
       "tags": [
-        "CAP 15"
+        "CAP 14",
+        "CAP 2"
       ],
-      "statement_md": "Sua equipe está desenvolvendo um novo jogo de tiro em 2𝐷 em que o jogador só consegue enxergar o que o seu personagem enxergaria. Portanto, o jogo deve renderizar apenas os elementos de coordenadas (𝑥,  𝑦) que satisfizerem as seguintes condições:\n\n- O elemento se encontra sobre ou dentro de uma circunferência 𝐶1 de raio 5, com centro no personagem;\n\n- O elemento está dentro do campo de visão do personagem, região formada por duas semirretas que se originam no personagem e possuem um ângulo de 90 graus entre si.\n\nUm outro elemento importante no jogo é a linha de tiro do personagem. A linha de tiro é\nformada pela bissetriz das duas semirretas que compõem o seu campo de visão.\n\nEm um dado momento do jogo, o personagem está posicionado nas coordenadas (3,  2). A\nlinha de tiro é dada pela equação 𝑥 − 𝑦 − 1 = 0 (apontando para o primeiro quadrante de\n𝐶1). Sabendo que as alternativas abaixo correspondem a diferentes elementos do jogo, marque aquele que deve ser renderizado:",
+      "statement_md": "Imagine que você está trabalhando no desenvolvimento de um robô de entrega autônomo para uma empresa de logística. O robô foi programado para seguir uma série de instruções específicas para chegar ao seu destino. O trajeto é definido da seguinte forma:\n\n1. O robô parte do ponto inicial, onde sua bateria é carregada, e anda 9 metros em linha reta até o ponto de distribuição de comida.\n\n2. Em seguida, o robô vira 90 graus no sentido anti-horário e anda mais 12 metros em linha reta até o ponto de distribuição de bebidas.\n\n3. Após isso, o robô muda de direção, novamente girando no sentido anti-horário, de forma que o ângulo entre sua nova direção e o segmento que une a distribuidora de bebidas e o ponto de partida seja reto. Agora ele anda 8 metros até o local onde se encontra a parte administrativa da empresa, que aguarda pela comida e a bebida a serem entregues diariamente pelo robô.\n\nTodo esse deslocamento não seria necessário se os centros de distribuição de comida e bebida se encontrassem no mesmo local onde o robô carrega sua bateria. Neste caso, bastaria ele girar\n𝜃 no sentido anti-horário, onde 𝜃 é o ângulo entre as semirretas com origem no ponto inicial e que passam pelos pontos de distribuição de comida e pela administração, e ir diretamente até à\nequipe administrativa da empresa. Determine o cosseno deste ângulo 𝜃.\n\n1\n\n5\n\n1\n\n2\n\n8",
       "options": [
         {
           "key": "A",
-          "text_md": "(3, 8)"
+          "text_md": "25"
         },
         {
           "key": "B",
-          "text_md": "(4, 3)"
+          "text_md": "12"
         },
         {
           "key": "C",
-          "text_md": "(8, 5)"
+          "text_md": "65"
         },
         {
           "key": "D",
-          "text_md": "(4, −2)"
+          "text_md": "13"
         },
         {
           "key": "E",
-          "text_md": "(2, 3)"
+          "text_md": "85"
+        }
+      ],
+      "correct_option": "D",
+      "solution_md": "Solução: Considere o desenho ao lado, onde AB representa o deslocamento do ponto de recarga até o setor de distribuição de comida; BC até a distribuição de bebidas; CD até o setor administrativo. O segmento\nAC pode ser determinado pelo Teorema de Pitágoras no triângulo\nABC e AD no triângulo ACD.\nConsidere o triângulo retângulo CED obtido pelo prolongamento de BC e pela perpendicular a reta suporte de BC passando por D.\nUsando ângulos complementares, vemos que os ângulos indicados com a mesma cor são iguais. Portanto, os triângulos ABC e CDE são semelhantes.\n12 15 32 9 15 24\n= ⇒ 𝐷𝐸 = ;  = ⇒ 𝐸𝐶 =\n𝐷𝐸 8 5 𝐸𝐶 8 5 3\nSeja D’ a projeção ortogonal de D em AB, 𝐴𝐷′ = 𝐴𝐵 − 𝐵𝐷′ 2 13\n= 9 − =\n5 5 13/5 cos𝜃 = 𝐴𝐷′/𝐴𝐷 = = 13/85 17"
+    },
+    {
+      "external_code": "INTELI-2024-Q42",
+      "chapter_code": "CAP 1",
+      "block_number": 3,
+      "difficulty_tag": "extra_dificil",
+      "tags": [
+        "CAP 1",
+        "CAP 10"
+      ],
+      "statement_md": "Uma agência de publicidade controla o canal de um influenciador A, que posta um vídeo sobre tecnologia semanalmente, e está testando estratégias para promoção e aumento da audiência desse canal.\n\nAnalisando o comportamento de certo grupo que assiste vídeos de tecnologia, uma pesquisa identificou algumas informações, que estão descritas na seguinte matriz de transição: Estado Precedente\nA          O\n\n0,70 0,50 A\n𝑃 = [ ] Novo Estado\n\n0,30 0,50 O\n\nNela, vemos que 70% das pessoas do grupo que atualmente seguem o influenciador A querem ver um novo vídeo dele na próxima semana, enquanto 30% deles pretendem assistir o vídeo de outros canais, indicados por O, em valores aproximados.\n\nNa mesma matriz, ainda podemos ver que entre os que atualmente seguem outros influenciadores, indicados por O, cerca de 50% vão continuar com eles na próxima semana e 50% vão para o canal do influenciador A.\n\nNo início da pesquisa, também foi verificado que o canal A detém 30% dessa audiência e os demais, O, ficam com 70% desse grupo, fornecendo o seguinte vetor de estado inicial:\n\n𝑋0 0,30\n= [ ]\n\n0,70\n\nLogo, o vetor de estado depois da primeira semana 𝑋1 é dado pelo produto 𝑃 ∙ 𝑋0:\n\n0,70 0,50 0,30 0,56\n𝑋1 = 𝑃 ∙ 𝑋0 = [ ] ∙ [ ] = [ ]\n\n0,30 0,50 0,70 0,44\n\nIsso significa que, depois da primeira semana, espera-se que aproximadamente 56% das pessoas do grupo assistirão o vídeo do canal A e 44% assistirão os vídeos dos demais canais.\n\nContinuando com esse processo e análise, no qual 𝑋𝑛+1 = 𝑃 ∙ 𝑋𝑛  e sempre usando duas casas decimais após a vírgula, à medida que o tempo passa, se esse grupo em análise é formado por 160.000 pessoas, qual é o número mais próximo da quantidade esperada de expectadores para o vídeo do canal A depois da quarta semana, com base no vetor de estado 𝑋4?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "99.200"
+        },
+        {
+          "key": "B",
+          "text_md": "72.500"
+        },
+        {
+          "key": "C",
+          "text_md": "65.600"
+        },
+        {
+          "key": "D",
+          "text_md": "58.900"
+        },
+        {
+          "key": "E",
+          "text_md": "82.300"
         }
       ],
       "correct_option": "A",
-      "solution_md": "Solução: Como o coeficiente angular da bissetriz é 1, e o ângulo de visão do atirador é 90𝑜, as retas que definem o ângulo de visão serão paralelas aos eixos passando pelo ponto (3,2). Assim, a região renderizada deve ter 𝑥 > 3 e 𝑦 > 2.\nDeste modo, os pontos (3, 8), (4, −2) e (2, 3) não satisfazem.\nO ponto (8, 5) é externo ao círculo, basta calcular a distância até o ponto (3, 2).\n𝑑 = √(∆𝑥)2 + (∆𝑦)2\nPonto (8, 5): 𝑑 = √(8 − 3)2 + (5 − 2)2 = √34 > 5\nPor fim, note que o ponto (4, 3) tem 𝑥 > 3, 𝑦 > 2 e tem distância 𝑑 =\n√(4 − 3)2 + (3 − 2)2 = √2 < 5."
+      "solution_md": "Solução: Depois da segunda semana, o vetor de estado é\n0,70 0,50 0,56 0,61\n𝑋2 = 𝑃 ∙ 𝑋1 = [ ] ∙ [ ] = [ ] 0,30 0,50 0,44 0,39\nDepois da terceira semana, o vetor de estado é\n0,70 0,50 0,61 0\n𝑋3 = 𝑃 ∙ 𝑋2 ,62\n= [ ] ∙ [ ] = [ ] 0,30 0,50 0,39 0,38\nDepois da quarta semana, o vetor de estado é\n0,60 0,50 0,62 0,62\n𝑋4 = 𝑃 ∙ 𝑋4 = [ ] ∙ [ ] = [ ] 0,40 0,50 0,38 0,38\nAssim, o valor de expectadores para o vídeo A será: 0,62 × 160.000 = 99.200"
     },
     {
-      "external_code": "INTELI-2025-Q06",
-      "chapter_code": "CAP 13",
+      "external_code": "INTELI-2024-Q46",
+      "chapter_code": "CAP 1",
       "block_number": 3,
+      "difficulty_tag": "extra_dificil",
+      "tags": [
+        "CAP 1",
+        "CAP 10"
+      ],
+      "statement_md": "Uma agência de publicidade controla os canais de dois influenciadores, A e B, que postam um vídeo sobre tecnologia semanalmente, e está testando estratégias para promoção e aumento da audiência desses canais.\n\nAnalisando o comportamento de certo grupo que assiste a vídeos de tecnologia, uma pesquisa identificou algumas informações, que estão descritas na seguinte matriz de transição: Estado Precedente\nA          B          O\n\n0,30 0,50 0,40 A\n𝑃 = [0,30 0,30 0,30] B Novo Estado\n\n0,40 0,20 0,30 O\n\nNela, vemos que 30% das pessoas que atualmente seguem o influenciador A querem ver um novo vídeo dele na próxima semana, enquanto 30% pretendem assistir ao vídeo do influenciador B e 40% vão para outros canais, indicados por O, em valores aproximados.\n\nNa mesma matriz, entre os que seguem o influenciador B, cerca de 30% vão continuar vendo o próximo vídeo dele, enquanto 50% têm interesse em ir para o canal A e 20% vão mudar para outros canais, indicados por O.\n\nPor último, entre os que atualmente seguem outros influenciadores, O, cerca de 30% vão continuar com eles na próxima semana, 40% vão migrar para o A e 30% vão para o B.\n\nNo início da pesquisa, também foi verificado que o canal A detém 47% dessa audiência, o canal\nB detém 28% e os demais, O, ficam com 25% desse grupo, fornecendo o seguinte vetor de estado inicial:\n\n0,47\n𝑋0 = [0,28]\n\n0,25\n\nLogo, o vetor de estado depois da primeira semana 𝑋1 é dado pelo produto 𝑃 ∙ 𝑋0:\n\n0,30 0,50 0,40 0,47 0,38\n𝑋1 = 𝑃 ∙ 𝑋0 = [0,30 0,30 0,30] ∙ [0,28] = [0,30]\n\n0,40 0,20 0,30 0,25 0,32\n\nIsso significa que, depois da primeira semana, aproximadamente 38% das pessoas do grupo assistirão ao vídeo do canal A, 30% assistirão ao vídeo do canal B e 32% assistirão aos vídeos dos demais canais, O.\n\nContinuando com esse processo e análise, no qual 𝑋𝑛+1 = 𝑃 ∙ 𝑋𝑛  e sempre usando duas casas decimais após a vírgula, à medida que o tempo passa, se esse grupo em análise é formado por 160.000 pessoas, qual é o número mais próximo da quantidade esperada de espectadores para o vídeo do canal A depois da quarta semana, com base no vetor de estado 𝑋4?",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "71.700"
+        },
+        {
+          "key": "B",
+          "text_md": "62.400"
+        },
+        {
+          "key": "C",
+          "text_md": "52.600"
+        },
+        {
+          "key": "D",
+          "text_md": "86.800"
+        },
+        {
+          "key": "E",
+          "text_md": "41.500"
+        }
+      ],
+      "correct_option": "B",
+      "solution_md": "Solução: Depois da segunda semana, o vetor de estado é\n0,30 0,50 0,40 0,47 0,38\n𝑋2 = 𝑃 ∙ 𝑋1 = [0,30 0,30 0,30] ∙ [0,28] = [0,30] 0,40 0,20 0,30 0,25 0,32\nDepois da terceira semana, o vetor de estado é\n0,30 0,50 0,40 0,38 0,39\n𝑋3 = 𝑃 ∙ 𝑋2 = [0,30 0,30 0,30] ∙ [0,30] = [0,30] 0,40 0,20 0,30 0,32 0,31\nDepois da quarta semana, o vetor de estado é\n0,30 0,50 0,40 0,39 0,39\n𝑋4 = 𝑃 ∙ 𝑋3 = [0,30 0,30 0,30] ∙ [0,30] = [0,30] 0,40 0,20 0,30 0,31 0,31\nAssim, o valor de expectadores para o vídeo A será: 0,39 × 160.000 = 62.400"
+    },
+    {
+      "external_code": "INTELI-2022-1-Q15",
+      "chapter_code": "CAP 8",
+      "block_number": 4,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 8",
+        "CAP 10"
+      ],
+      "statement_md": "Uma possibilidade de codificação e decodificação de mensagens via software ocorre a partir do produto de matrizes. Primeiramente, no processo de codificação, converte-se a mensagem para o formato matricial, utilizando o quadro de referência para conversão de mensagens, e, posteriormente, multiplica-se uma matriz aleatória pela matriz obtida, obtendo-se, dessa forma, a matriz codificada.\nA matriz aleatória gerada é armazenada no sistema para que o processo de decodificação seja possível. A mensagem será\ndecodificada ao realizar o produto entre a matriz inversa da matriz aleatória e a matriz codificada.\n\nObserve este quadro de referência de conversão de mensagens:\n\nA B C D E F G H I J\n1 2 3 4 5 6 7 8 9 10\nK L M N O P Q R S T\n\n11 12 13 14 15 16 17 18 19 20\nU V W X Y Z\n21 22 23 24 25 26\n\nSe considerarmos a matriz aleatória como:\n\n,\n\na mensagem “LUXO” pode ser codificada da seguinte forma:\n\nL U X O\n12 21 24 15\n\nA partir disso, reescreve-se a mensagem no formato matricial:\n\nA codificação ocorrerá realizando o produto da matriz aleatória pela matriz que representa a mensagem a ser codificada, resultando na seguinte matriz codificada:\n\nPor fim, para decodificá-la, basta que o receptor da mensagem multiplique a matriz inversa da matriz aleatória pela matriz codificada.\n\nConsidere a matriz aleatória A e a matriz codificada B:\n\ne\n\nDiante disso, é correto afirmar que a mensagem codificada é",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "TIRO."
+        },
+        {
+          "key": "B",
+          "text_md": "FEED."
+        },
+        {
+          "key": "C",
+          "text_md": "DEUS."
+        },
+        {
+          "key": "D",
+          "text_md": "RITO."
+        },
+        {
+          "key": "E",
+          "text_md": "TRIO."
+        }
+      ],
+      "correct_option": "A",
+      "solution_md": null
+    },
+    {
+      "external_code": "INTELI-2022-1-Q23",
+      "chapter_code": "CAP 8",
+      "block_number": 4,
+      "difficulty_tag": "media",
+      "tags": [
+        "CAP 8"
+      ],
+      "statement_md": "Determinada empresa de tecnologia, em multiparceria publicitária com algumas marcas de hardware, realizará o sorteio virtual de um computador. No ato da inscrição, recebe-se um Ticket de participação, entretanto, se o participante cumprir determinadas condições, receberá mais Tickets, elevando sua probabilidade de seleção.\n\nAs condições são as seguintes:\n\nCondição Quantidade de recebidos\n\nSeguir a página da empresa nas redes sociais + 4\nSeguir a página da marca do Processador nas redes sociais + 1\nSeguir a página da marca da Placa Mãe nas redes sociais + 1\nSeguir a página da marca da Placa de Vídeo nas redes sociais + 1\nSeguir a página da marca da Memória RAM nas redes sociais + 1\nSeguir a página da marca da Fonte nas redes sociais + 1\n\nConsiderando-se que a probabilidade de um participante, que cumpriu todas as condições após se inscrever, ganhar o sorteio é de 0,005%, é correto afirmar que a quantidade total de Tickets distribuídos é igual a",
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 800."
+        },
+        {
+          "key": "B",
+          "text_md": "2 000."
+        },
+        {
+          "key": "C",
+          "text_md": "20 000."
+        },
+        {
+          "key": "D",
+          "text_md": "180 000."
+        },
+        {
+          "key": "E",
+          "text_md": "200 000."
+        }
+      ],
+      "correct_option": "E",
+      "solution_md": "PágPiángian a2 446"
+    },
+    {
+      "external_code": "INTELI-2025-Q02",
+      "chapter_code": "CAP 13",
+      "block_number": 4,
       "difficulty_tag": "dificil",
       "tags": [
         "CAP 13",
         "CAP 1"
       ],
-      "statement_md": "Um IPO, ou Oferta Pública Inicial, é um evento em que uma empresa inicia a negociação das suas ações em uma bolsa de valores. Uma startup altamente inovadora estava há um ano desenvolvendo um produto no estado da arte, e finalmente anunciou o seu IPO na\nBolsa de Valores de São Paulo, a B3. A oferta das ações foi realizada inicialmente a um preço de R$ 30 por ação e Pedro, um jovem investidor brasileiro, resolveu tomar a decisão de adquirir 10 mil ações dessa startup.\n\nNo entanto, meses depois do IPO, foi identificado que a nova tecnologia desenvolvida pela empresa, tão antecipada pelo mercado, não foi bem-sucedida em cumprir os seus objetivos de negócio. Em uma questão de dias, as ações despencaram, chegando a um décimo do seu valor inicial. O CEO foi substituído, e um plano de ação foi traçado para que a empresa voltasse a subir na bolsa. Neste momento, com a ação em baixa, Pedro resolveu adquirir mais 5 mil ações da startup.\n\nPara que Pedro recupere todo o seu valor investido, a ação deve voltar a subir e chegar a pelo menos",
+      "statement_md": "Uma corretora de valores utiliza modelos automatizados para estimar o preço de fechamento das ações ao longo do dia, através de funções matemáticas. Para a ação\nINTE3, o preço de fechamento 𝑷 é dado pela seguinte função:\n\n𝑃 = −0,01𝑣2 + 4𝑣 + 100,\n\nonde v é o volume de transações realizadas, em milhares de ações. Por exemplo, se em um dia foram realizadas 50 mil transações, o preço de fechamento estimado é de:\n\n𝑃 = −0,01 × 502 + 4 × 50 + 100 = 275,00\n\nSe o preço de fechamento ao final do dia foi estimado em 𝐑$ 𝟓𝟗, 𝟎𝟎, qual foi o volume de transações (em milhares de ações)?",
       "options": [
         {
           "key": "A",
-          "text_md": "R$ 20"
+          "text_md": "400"
         },
         {
           "key": "B",
-          "text_md": "R$ 21"
+          "text_md": "410"
         },
         {
           "key": "C",
-          "text_md": "R$ 22"
+          "text_md": "420"
         },
         {
           "key": "D",
-          "text_md": "R$ 23"
+          "text_md": "430"
         },
         {
           "key": "E",
-          "text_md": "R$ 24"
+          "text_md": "440"
         }
       ],
       "correct_option": "B",
-      "solution_md": "Solução: Investimento total 1\nR$ 30 × 10.000 + × R$ 30 × 5.000 = R$ 315.000 10\nNúmero de ações adquiridas ao final: 10.000 + 5.000 = 15.000\nValor por ação para retorno de investimento\nR$ 315.000\n= R$ 21 15.000"
+      "solution_md": "Solução: Substituindo na expressão 𝑃 = 59 59 = −0,01𝑣2 + 4𝑣 + 100 ⇒\n⇒ 0,01𝑣2 − 4𝑣 − 41 = 0 ⇒\n⇒ 𝑣 = −10 ou 𝑣 = 410\nComo o volume de transações deve ser positivo, devemos ter 410 mil transações."
     },
     {
-      "external_code": "INTELI-2022-1-S3-Q04",
-      "chapter_code": "CAP 17",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 17",
-        "CAP 2"
-      ],
-      "statement_md": "Nos smartphones modernos, é comum a implementação de uma placa onboard de controle de carregamento integrada que liga e desliga. O intuito dessa placa é evitar sobrecargas e prevenir, principalmente quando o usuário deixa o celular carregando durante a noite, o desgaste da bateria e, consequentemente, a redução da vida útil dela. Dessa forma, é cabível a inclusão de um software que analisa o comportamento do usuário para melhor administrar os ciclos de carregamento do aparelho durante a noite.\n\nPara isso, um programador desenvolveu um algoritmo que registra os horários em que o usuário conectou o celular para carregar e os horários em que ele acordou para interromper o carregamento, conforme apresentado neste quadro:\n\nHorário de conexão Horário de interrupção para carregamento do carregamento\n\nsegunda-feira 21h30 05h30 terça-feira 23h20 08h20\n\nquarta-feira 00h18 06h18 quinta-feira 22h 06h sexta-feira 00h 05h\n\nCom isso, pode-se afirmar que os ciclos – de liga e desliga – devem considerar um tempo médio de carregamento igual a",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "6 horas."
-        },
-        {
-          "key": "B",
-          "text_md": "7 horas e 12 minutos."
-        },
-        {
-          "key": "C",
-          "text_md": "8 horas."
-        },
-        {
-          "key": "D",
-          "text_md": "10 horas e 50 minutos."
-        },
-        {
-          "key": "E",
-          "text_md": "16 horas e 48 minutos."
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "PágPiángain 4a | 7"
-    },
-    {
-      "external_code": "INTELI-2024-Q19",
-      "chapter_code": "CAP 17",
-      "block_number": 3,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 17"
-      ],
-      "statement_md": "Cidades inteligentes são totalmente providas de tecnologias com a finalidade de melhorar a eficiência no consumo de energia e propiciar melhor qualidade de vida aos cidadãos.\n\nPor meio de um projeto ambicioso, pretende-se construir três dessas cidades, uma próxima a outra. Considere que em um mapa cartográfico, com distâncias dadas em quilômetros, as posições dessas futuras cidades foram indicadas pelas coordenadas 𝐴(𝑚, 13), 𝐵(6, 11) e\n𝐶(24, 𝑚).\n\nPara que os pontos indicados estejam alinhados e a distância entre 𝐴 e 𝐶 seja de 11√5 quilômetros, o valor de 𝑚 precisa ser igual a:",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1 km"
-        },
-        {
-          "key": "B",
-          "text_md": "2 km"
-        },
-        {
-          "key": "C",
-          "text_md": "12 km"
-        },
-        {
-          "key": "D",
-          "text_md": "15 km"
-        },
-        {
-          "key": "E",
-          "text_md": "35 km"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Para que os três pontos estejam alinhados: 𝑚 13 1\n| 6 11 1| = 0 ⇒ 11𝑚 + 312 + 6𝑚 − 264 − 𝑚2 − 78 = 0 ⇒ 𝑚2 − 17𝑘 + 30 = 0 24 𝑚 1\n⇒ 𝑚 = 2  ou  𝑚 = 15\nUsando a distância entre os pontos A e C: 𝑑(𝐴, 𝐶) = √(∆𝑥)2  + (∆𝑦)2 = √(𝑚 − 24)2 + (13 − 𝑚)2 = 11√5\n𝑚2 − 48𝑚 + 576 + 169 − 26𝑚 + 𝑚2 = 605 ⇒\n⇒ 2𝑚2 − 74𝑚 + 140 = 0 ⇒ 𝑚2 − 37𝑚 + 70 = 0 ⇒ 𝑚 = 35  ou  𝑚 = 2.\nComo ambas as condições devem ser satisfeitas, então 𝑚 = 2."
-    },
-    {
-      "external_code": "INTELI-2025-Q32",
-      "chapter_code": "CAP 14",
+      "external_code": "INTELI-2025-Q60",
+      "chapter_code": "CAP 8",
       "block_number": 4,
-      "difficulty_tag": "dificil",
+      "difficulty_tag": "extra_dificil",
       "tags": [
-        "CAP 14"
+        "CAP 8"
       ],
-      "statement_md": "Certo dia, o robô foi enviado para o centro de distribuição 𝐷, porém, seu operador identificou rapidamente um erro, já que o objeto desejado estava guardado em 𝐶. Esse operador então emitiu um comando para que o robô mudasse sua trajetória da seguinte forma:\n\nSeguir sobre a reta 𝑦 = 3𝑥 até um ponto 𝐶′ tal que 𝐶′𝐶 seja perpendicular a reta 𝑦 = 2𝑥.\nSeguir na direção 𝐶’𝐶.\n\nPara isso ser possível, determine a tangente do ângulo ∠𝐶′𝐶𝐷.\n\n2 3",
+      "statement_md": "Considere, por exemplo, um cenário em que você está desenvolvendo um modelo Naive\nBayes para um projeto de detecção de spam em uma caixa de mensagens de um novo aplicativo. Para isso, foi desenvolvido um algoritmo que retorna positivo, P, caso uma nova mensagem seja spam, negativo, N, caso a mensagem não seja spam, e inconclusivo, I, caso o algoritmo não consiga chegar a um resultado. Você aplicou o algoritmo em uma série de mensagens e obteve os seguintes resultados para diferentes características que a mensagem poderia ter:\n\nContém link Contém\nResultado Total\n\nincorporado? imagem?\nPositivo 60 40 80\nNegativo 60 100 400\n\nInconclusivo 5 5 20\nTotal 125 145 500\n\nVocê submeteu uma nova mensagem, que contém um link incorporado e uma imagem, ao algoritmo. Qual seria o resultado mais provável fornecido pelo algoritmo?",
       "options": [
         {
           "key": "A",
-          "text_md": "1"
+          "text_md": "Negativo"
         },
         {
           "key": "B",
-          "text_md": "2"
+          "text_md": "Há chances iguais de ser negativo ou positivo"
         },
         {
           "key": "C",
-          "text_md": "1"
+          "text_md": "Inconclusivo"
         },
         {
           "key": "D",
-          "text_md": "3"
+          "text_md": "Há chances iguais de ser inconclusivo"
         },
         {
           "key": "E",
-          "text_md": "7"
+          "text_md": "Positivo"
         }
       ],
-      "correct_option": "B",
-      "solution_md": "Solução: ∠𝐶′𝐶𝐷 e ∠𝑅𝐶𝐴 são complementares.\n∠𝑅𝐶𝐴 e ∠𝐶𝑅𝐴 são complementares.\nLogo, ∠𝐶′𝐶𝐷 = ∠𝐶𝑅𝐴, donde tan ∠𝐶′𝐶𝐷 = tan ∠𝐶𝑅𝐴 = 2\nUma vez que 𝑅 ⃡  𝐶   é representada por 𝑦 = 2𝑥."
-    },
-    {
-      "external_code": "INTELI-2025-Q13",
-      "chapter_code": "CAP 16",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 16"
-      ],
-      "statement_md": "Um desenvolvedor de jogos está otimizando a taxa de quadros por segundo (FPS) de um novo jogo de realidade virtual. Durante os testes de desempenho, ele mede a taxa de quadros e precisa calcular a duração de cada quadro para determinar a eficiência gráfica do jogo.\n\nConsiderando que:\n\n• 1 frame por segundo FPS representa a quantidade de quadros exibidos por segundo.\n\nDurante um teste específico, o desenvolvedor observa que o jogo atinge uma taxa de 240 FPS.\n\nQual é a duração, aproximadamente, de cada quadro em milissegundos (ms/frame) para essa configuração?",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1,5"
-        },
-        {
-          "key": "B",
-          "text_md": "4,17"
-        },
-        {
-          "key": "C",
-          "text_md": "6,25"
-        },
-        {
-          "key": "D",
-          "text_md": "8,33"
-        },
-        {
-          "key": "E",
-          "text_md": "9,25"
-        }
-      ],
-      "correct_option": "B",
-      "solution_md": "Solução: Basta fazer uma regra de três simples 240 quadrados       1 segundo 1 quadrados       𝑡 segundos 1 1000\n𝑡 =  s =  ms = 4,17 ms 240 240"
-    },
-    {
-      "external_code": "INTELI-2025-Q38",
-      "chapter_code": "CAP 14",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 14"
-      ],
-      "statement_md": "Determine a tangente do ângulo entre as trajetórias até os centros de distribuição 𝐶 e 𝐵, ou seja, a tangente de ∠𝐶𝑅𝐵\n\n2 3",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "1"
-        },
-        {
-          "key": "B",
-          "text_md": "2"
-        },
-        {
-          "key": "C",
-          "text_md": "1"
-        },
-        {
-          "key": "D",
-          "text_md": "3"
-        },
-        {
-          "key": "E",
-          "text_md": "7"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: Vamos usar a fórmula de tangente da soma ou da diferença\n𝑡𝑔𝛼±𝑡𝑔𝛽\n𝑡𝑔(𝛼 ± 𝛽) =  (considerando as condições de existência) 1∓𝑡𝑔𝛼∙𝑡𝑔𝛽\nNo problema, tan ∠𝐵𝑅𝐴 = 1 (𝑅 ⃡  𝐵   é a reta 𝑦 = 𝑥) e tan ∠𝐶𝑅𝐴 = 2 (𝑅 ⃡  𝐶   é a reta 𝑦 = 2𝑥).\n∠𝐶𝑅𝐵 = ∠𝐶𝑅𝐴 − ∠𝐵𝑅𝐴 ⇒\ntan ∠𝐶𝑅𝐴 − tan ∠𝐵𝑅𝐴 2 − 1 1\n⇒ tan ∠𝐶𝑅𝐵 = = =\n1 + tan ∠𝐶𝑅𝐴 ∙ tan ∠𝐵𝑅𝐴 1 + 2 ∙ 1 3"
-    },
-    {
-      "external_code": "INTELI-2025-Q57",
-      "chapter_code": "CAP 14",
-      "block_number": 4,
-      "difficulty_tag": "dificil",
-      "tags": [
-        "CAP 14"
-      ],
-      "statement_md": "Em uma empresa de tecnologia, o prédio de pesquisa e desenvolvimento (𝐶1) tem formato circular e centro 𝑂, podendo ser descrito pela equação 𝑥2 + 𝑦2 = 16. Dentro deste prédio encontra-se o laboratório (𝐶2), também em formato circular com centro em 𝐷, sendo descrito pela equação (𝑥 − 2)2 + (𝑦 − 2)2 = 1\n\nUma estrada (𝑡) de acesso foi construída externamente ao prédio, sendo tangente a este no ponto 𝐶 = 2√2 ∙ (1, 1).\n\nA partir do centro administrativo da empresa, localizado no centro do prédio de pesquisa e desenvolvimento, traçam-se duas rotas de acesso, tangentes ao laboratório. Essas rotas, se prolongadas, chegariam na estrada nos pontos A e B.\n\nDetermine a área delimitada pelo triângulo OAB.\n\n4√7 16√7\n\n7",
-      "options": [
-        {
-          "key": "A",
-          "text_md": "3√7"
-        },
-        {
-          "key": "B",
-          "text_md": "7"
-        },
-        {
-          "key": "C",
-          "text_md": "√7"
-        },
-        {
-          "key": "D",
-          "text_md": "7"
-        },
-        {
-          "key": "E",
-          "text_md": "√7"
-        }
-      ],
-      "correct_option": "A",
-      "solution_md": "Solução: A figura abaixo representa a situação descrita no problema, pois a distância entre os centros é\n𝑑(𝑂, 𝐷) = √(2 − 0)2 + (2 − 0)2 = 2√2 < 3\n= 𝑅 − 𝑟\nSeja 𝐸 o ponto de tangência da reta 𝐴𝑂 em 𝐶2.\nComo 𝐷 = 2 ∙ (1,1) e 𝐶 = 2√2 ∙ (1, 1), devemos ter 𝑂, 𝐶 e 𝐷 colineares.\nSendo 𝐶 o ponto de tangência da reta 𝑡 em 𝐶1 e 𝑂 o centro de 𝐶1, temos ∠𝑂𝐶𝐴 = 90°.\nSendo 𝐸 o ponto de tangência de 𝐴𝑂 em 𝐶2 e 𝐷 o centro de 𝐶2, temos ∠𝑂𝐸𝐷 = 90°\nMarcando os ângulos vemos que Δ𝑂𝐷𝐸~Δ𝑂𝐴𝐶.\n𝐷𝐸 𝑂𝐷 1 2√2 𝑏2 8√7\n= ⇒ = ⇒ 2𝑏2 = + 16 ⇒ 𝑏 =\n𝐴𝐶 𝑂𝐴 𝑏/2 2 4 7\n√𝑏\n+ 16 4 8√7\n𝑏ℎ ∙ 4 6 7\n𝑆 = = 7 1 √\n=\n2 2 7"
+      "correct_option": "E",
+      "solution_md": "Solução: Usando a expressão do enunciado\nPositivo: 𝑃(link | +) × 𝑃(imagem | +) × 𝑃(+)\n𝑃(+| link, imagem) = =\n𝑃(link, imagem) 60 40 80\n× × 0,06\n𝑃(+| link, imagem) = 80 80 500 =\n𝑃(link, imagem) 𝑃\nNegativo: 𝑃(link | −) × 𝑃(imagem | −) × 𝑃(−)\n𝑃(−| link, imagem) = =\n𝑃(link, imagem) 60 100 400\n× ×\n𝑃(−| link, imagem) = 400 400 500 0,03\n=\n𝑃(link, imagem) 𝑃\nInconclusivo\n𝑃(link |i) × 𝑃(imagem |i) × 𝑃(𝑖)\n𝑃(𝑖| link, imagem) = =\n𝑃(link, imagem) 5 5 20\n× ×\n𝑃(𝑖| link, imagem) = 20 20 500 0,0025\n=\n𝑃(link, imagem) 𝑃"
     }
   ]
 }

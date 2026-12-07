@@ -40,7 +40,7 @@ interface ExamRunnerProps {
     slug: string;
     title: string;
     duration_minutes: number;
-    mode?: 'official' | 'difficulty_drill';
+    mode?: 'fixed' | 'official' | 'difficulty_drill';
     allow_discard?: boolean;
   };
   /** Questões SEM gabarito (correct_option removido no servidor). */
@@ -86,11 +86,11 @@ export default function ExamRunner({
   blockConfig,
   mode = 'real',
   questionIds,
-  allowDiscard = true,
+  allowDiscard: allowDiscardProp = true,
 }: ExamRunnerProps) {
   const router = useRouter();
   const isTreino = mode === 'treino';
-  const allowDiscard = !isTreino && (exam.allow_discard ?? exam.mode !== 'difficulty_drill');
+  const allowDiscard = allowDiscardProp && !isTreino && (exam.allow_discard ?? exam.mode !== 'difficulty_drill');
 
   // ---- Estado principal ---------------------------------------------
   // Respostas por questão (não persistido até finalizar — V1).
@@ -560,29 +560,6 @@ export default function ExamRunner({
           </ul>
 
           {/* Ações da questão */}
-<<<<<<< HEAD
-          <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
-            {allowDiscard && answer.is_discarded ? (
-              <button
-                type="button"
-                onClick={() => setAnswer(currentQuestion.id, { is_discarded: false })}
-                className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
-              >
-                <XCircle className="h-4 w-4" aria-hidden />
-                Desfazer descarte
-              </button>
-            ) : allowDiscard ? (
-              <button
-                type="button"
-                onClick={() => discardQuestion(currentQuestion.id)}
-                className="inline-flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-4 py-2 text-sm font-medium text-red-600 hover:border-red-400"
-              >
-                <XCircle className="h-4 w-4" aria-hidden />
-                Não quero responder esta questão
-              </button>
-            ) : null}
-          </div>
-=======
           {allowDiscard && (
             <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-4">
               {answer.is_discarded ? (
@@ -606,7 +583,6 @@ export default function ExamRunner({
               )}
             </div>
           )}
->>>>>>> 5e4817a94e0c4e98430376ec2f78e57d213d8ea4
 
           {/* Badge de descarte */}
           {answer.is_discarded && (
